@@ -1,0 +1,33 @@
+# Release Schedule
+
+This page is a time table for future releases. It is used to track dates and volunteers for 
+each release.
+
+Date        | GeoTools        | GeoServer        | Responsible         | Note
+------------|-----------------|------------------|---------------------|---------------------------
+2015-02-18  | 11.5            | 2.5.5            | &nbsp;              | Maintenance
+2015-01-18  | 12.2            | 2.6.2            | &nbsp;              | Stable
+2014-12-18  | 11.4            | 2.5.4            | &nbsp;              | Maintenance
+2014-11-18  | 12.1            | 2.6.1            | &nbsp;              | Stable 
+2014-10-18  | 11.3            | 2.5.3            | &nbsp;              | Maintenance 
+2014-09-18  | 12.0            | 2.6.0            | &nbsp;              | Stable 
+2014-09-03  | 12-RC2          | 2.6-RC2          | &nbsp;              | Only important/safe fixes
+2014-08-18  | 12-RC1          | 2.6-RC1          | &nbsp;              | Only important/safe fixes
+2014-08-18  | 10.8            | 2.4.8            | &nbsp;              | Maintenance  
+2014-07-18  | 12-beta         | 2.6-beta         | &nbsp;              | Feature freeze starts 
+2014-07-18  | 11.2            | 2.5.2            | &nbsp;              | Stable  
+2014-06-18  | 10.7            | 2.4.7            | &nbsp;              | Maintenance
+2014-05-18  | 11.1            | 2.5.1            |                     | Stable  
+2014-04-16  | 10.6            | 2.4.6            | Ben Caradoc-Davies  | Maintenance 
+2014-03-18  | 11.0            | 2.5.0            | Ian Turton          | Stable
+2014-03-02  | 11-RC2          | 2.5-RC2          | Ian Turton          | Only important/safe fixes 
+2014-02-27  | 10.5            | 2.4.5            | Justin Deoliveira   | Stable 
+2014-02-18  | 11-RC1          | 2.5-RC1          | Jody Garnett        | Only important/safe fixes
+2014-01-18  | 11-beta         | 2.5-beta         | Andrea Aime         | Feature freeze starts
+2014-01-18  | 10.4            | 2.4.4            | Justin Deoliveira   | Stable
+2013-12-18  | 10.3            | 2.4.3            | Jody Garnett        | Stable
+2013-11-18  | 10.2            | 2.4.2            | Andrea Aime         | Stable
+2013-10-18  | 10.1            | 2.4.1            | Ben Caradoc-Davies  | Stable
+2013-09-18  | 10.0            | 2.4.0            | Justin Deoliveira   | Stable
+2013-09-02  | 10-RC2          | 2.4-RC2          | Justin Deoliveira   | Only important/safe fixes
+2013-08-18  | 10-RC1          | 2.4-RC1          | Andrea Aime         | Only important/safe fixes
