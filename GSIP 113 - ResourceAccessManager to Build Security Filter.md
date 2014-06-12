@@ -112,7 +112,7 @@ Ben Caradoc Davies:
 Christian Mueller:
 Gabriel Roldan: +1
 Jody Garnett: +1
-Jukka Rahkonen:
+Jukka Rahkonen: +0
 Justin Deoliveira: +1
 Phil Scadden:
 Simone Giannecchini:
