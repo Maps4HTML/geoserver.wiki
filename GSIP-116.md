@@ -68,7 +68,7 @@ Project Steering Committee:
 * Christian Mueller +1
 * Gabriel Roldán: 
 * Jody Garnett: +1
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1
 * Justin Deoliveira: 
 * Phil Scadden: 
 * Simone Giannecchini: 
