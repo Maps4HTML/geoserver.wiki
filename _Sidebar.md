@@ -1,2 +1,3 @@
 [Home](Home) <br/>
-[Proposals](Proposals)
+[Proposals](Proposals) <br/>
+[Release Schedule](Release-Schedule)
