@@ -15,9 +15,9 @@ Mauro Bartolomeoli
 
 2.6.x.
 
-#### State
+#### Status
 
-Under Discussion
+Completed
 
 Motivation
 ----------
