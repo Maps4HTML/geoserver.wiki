@@ -116,7 +116,7 @@ A new capability will be added. No backwards compatibility issues.
 Voting
 ------
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime:
 * Ben Caradoc Davies:
 * Christian Mueller:
