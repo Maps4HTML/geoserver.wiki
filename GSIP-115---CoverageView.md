@@ -116,16 +116,16 @@ A new capability will be added. No backwards compatibility issues.
 Voting
 ------
 
-Alessio Fabiani:
-Andrea Aime:
-Ben Caradoc Davies:
-Christian Mueller:
-Gabriel Roldan:
-Jody Garnett:
-Jukka Rahkonen: +1
-Justin Deoliveira:
-Phil Scadden:
-Simone Giannecchini: +1
+* Alessio Fabiani:
+* Andrea Aime:
+* Ben Caradoc Davies:
+* Christian Mueller:
+* Gabriel Roldan:
+* Jody Garnett:
+* Jukka Rahkonen: +1
+* Justin Deoliveira:
+* Phil Scadden: +1
+* Simone Giannecchini: +1
 
 Links
 -----
