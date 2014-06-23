@@ -117,7 +117,7 @@ Voting
 ------
 
 * Alessio Fabiani: +1
-* Andrea Aime:
+* Andrea Aime: +1
 * Ben Caradoc Davies:
 * Christian Mueller:
 * Gabriel Roldan:
