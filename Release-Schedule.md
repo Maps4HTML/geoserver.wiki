@@ -16,8 +16,8 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 2014-08-18  | 10.8            | 2.4.8            | &nbsp;              | Maintenance  
 2014-07-18  | 12-beta         | 2.6-beta         | &nbsp;              | Feature freeze starts 
 2014-07-18  | 11.2            | 2.5.2            | &nbsp;              | Stable  
-2014-06-18  | 10.7            | 2.4.7            | &nbsp;              | Maintenance
-2014-05-18  | 11.1            | 2.5.1            |                     | Stable  
+2014-06-18  | 10.7            | 2.4.7            | Jody Garnett        | Maintenance
+2014-05-18  | 11.1            | 2.5.1            | Andrea & Jody       | Stable  
 2014-04-16  | 10.6            | 2.4.6            | Ben Caradoc-Davies  | Maintenance 
 2014-03-18  | 11.0            | 2.5.0            | Ian Turton          | Stable
 2014-03-02  | 11-RC2          | 2.5-RC2          | Ian Turton          | Only important/safe fixes 
