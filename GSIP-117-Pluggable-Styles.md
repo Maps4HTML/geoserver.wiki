@@ -68,8 +68,9 @@ pair parameters will be supported for GetMap requests:
  was not used to prevent confusion with the existing "STYLES" key value pair. 
 * [STYLE_BODY](https://github.com/jdeolive/geoserver/blob/style-plug/src/wms/src/main/java/org/geoserver/wms/GetMapRequest.java#L179) - The equivalent of "SLD_BODY".
 * [STYLE_FORMAT](https://github.com/jdeolive/geoserver/blob/style-plug/src/wms/src/main/java/org/geoserver/wms/GetMapRequest.java#L216) - Format identifier.
+* [STYLE_VERSION](https://github.com/jdeolive/geoserver/blob/style-plug/src/wms/src/main/java/org/geoserver/wms/GetMapRequest.java#L189) - Format version.
 
-The "SLD" and "SLD_BODY" parameters will continue to be supported and will be 
+The "SLD", "SLD_BODY", and "SLD_VERSION" parameters will continue to be supported and will be 
 treated as aliases for the more generic equivalents. 
 
 ### Web UI
