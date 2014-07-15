@@ -95,6 +95,9 @@ parsed style object the style contents is streamed out directly from disk.
 
 ## Feedback
 
+* Have StyleHandler work directly with Styles, rather than StyledLayerDescriptor.
+* Stream styles on PUT/POST in addition to GET to preserve style formatting.  
+
 ## Backwards Compatibility
 
 All changes proposed for this proposal are 100% backwards compatible. 
