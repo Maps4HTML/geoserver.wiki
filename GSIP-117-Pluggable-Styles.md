@@ -111,9 +111,9 @@ Project Steering Committee:
 * Ben Caradoc-Davies:
 * Christian Mueller:
 * Gabriel Roldán: 
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
-* Justin Deoliveira:
+* Justin Deoliveira: +1
 * Phil Scadden: 
 * Simone Giannecchini: 
 
