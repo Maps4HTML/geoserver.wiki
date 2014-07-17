@@ -107,7 +107,7 @@ All changes proposed for this proposal are 100% backwards compatible.
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies:
 * Christian Mueller:
 * Gabriel Roldán: 
