@@ -18,7 +18,7 @@ the same new Coverage View
 
 #### State
 
-Choose one of: Under Discussion, **In Progress**, Completed, Rejected,
+Choose one of: Under Discussion, In Progress, **Completed**, Rejected,
 Deferred
 
 Motivation
