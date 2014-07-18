@@ -114,7 +114,7 @@ Project Steering Committee:
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Justin Deoliveira: +1
-* Phil Scadden: 
+* Phil Scadden: +1
 * Simone Giannecchini: 
 
 
