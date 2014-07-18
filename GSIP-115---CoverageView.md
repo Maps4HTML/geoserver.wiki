@@ -133,4 +133,4 @@ Voting
 ##Links
 * [email discussion](http://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CAJaHrDy59GUHGzwQowSjqHi8iWxPJeJL6fmvQWtbPptaBc8v9g%40mail.gmail.com/#msg32354770)
 * [pull request](https://github.com/geoserver/geoserver/pull/620)
-* [jira issue](https://jira.codehaus.org/browse/GEOS-6543)
+* [GEOS-6543](https://jira.codehaus.org/browse/GEOS-6543)
