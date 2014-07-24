@@ -11,7 +11,7 @@ Active Proposals
 
 These proposals have been accepted, and now include a JIRA number to track their progress
 
-* [GSIP 106 - ResourceStore API](GSIP 106 - ResourceStore API)
+* [GSIP 106 - ResourceStore API](GSIP 106)
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
