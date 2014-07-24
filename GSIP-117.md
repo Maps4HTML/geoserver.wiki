@@ -14,7 +14,7 @@ This proposal is for GeoServer 2.6-beta.
 #### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
