@@ -30,6 +30,10 @@ wiki](http://wiki.osgeo.org/wiki/Incubation_Committee) ):
 * [GeoServer Provenance Review](GeoServer Provenance Review)
 * [GeoServer Incubation Checklist](GeoServer Incubation Checklist)
 
+Working documents:
+
+* [Expectations and Examples](Expectations and Examples)
+
 Motivation
 ----------
 
