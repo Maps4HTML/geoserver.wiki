@@ -20,14 +20,15 @@ Discussion is complete, incubation process started with the submission
 of the:
 
 Preflight:
-* [OSGEO incubation questionnaire]
+
+* [OSGEO incubation questionnaire](OSGEO incubation questionnaire )
 * OSGEO Trac [ticket 423](http://trac.osgeo.org/osgeo/ticket/423) .
 
 Incubation documents (view able from [OSGeo
 wiki](http://wiki.osgeo.org/wiki/Incubation_Committee) ):
-* [GeoServer Incubation Status]
-* [GeoServer Provenance Review]
-* [GeoServer Incubation Checklist]
+* [GeoServer Incubation Status](GeoServer Incubation Status)
+* [GeoServer Provenance Review](GeoServer Provenance Review)
+* [GeoServer Incubation Checklist](GeoServer Incubation Checklist)
 
 Motivation
 ----------
@@ -74,62 +75,77 @@ Andrea
 {panel}
 
 Proposal updated 2012 to reflect new incubation checklist:
-* (/) Get direction from PSC
-* (/) Review incubation process:
+
+* [x] Get direction from PSC
+* [x] Review incubation process:
 *\*
 [http://www.osgeo.org/incubator/process/process.html](http://www.osgeo.org/incubator/process/process.html)
-* (/) Apply for the incubation process
-*\* (/) Fill in the [OSGEO incubation questionnaire]
-*\* (/) Create a TRAC issue: [ticket
+* [x] Apply for the incubation process
+
+  * [x] Fill in the [OSGEO incubation questionnaire]
+  * [x] Create a TRAC issue: [ticket
 423](http://trac.osgeo.org/osgeo/ticket/423) 
 * Wait for the incbation committee to accept us and assign a mentor
-*\* (/) Landon Blake has contacted us, and will review above materials
-*\* (/) Go over graduation requirements with mentor and ask any
+  * [x] Landon Blake has contacted us, and will review above materials
+  * [x] Go over graduation requirements with mentor and ask any
 questions we have
+
 * Incubation progress
-*\* (/) AA: Initial code providence review leading into initial
+  
+  * [x] AA: Initial code providence review leading into initial
 application
-*\* (/) JG: License
+  * [x] JG: License
 [clarification](http://docs.geoserver.org/latest/en/user/introduction/license.html)
 for docs (also [geotools
 license](http://docs.geotools.org/latest/userguide/welcome/license.html)
 page).
+
 * Initial pass of [GeoServer Provenance Review] done by OSGeo FOSS4G-Au
 code sprint!
-*\* Short list issues in JIRA, not required to fix!
-*\* Thanks!
+
+  * Short list issues in JIRA, not required to fix!
+  * Thanks!
+
 * Code sprint held at FOSSS4G-au
-*\* (/) [GeoServer Provenance Review] completed!
+
+  * [x] [GeoServer Provenance Review] completed!
+
 * Short list of issues raised during review
-*\* (/) 90% handled by Jody shortly after they were discovered
-*\* (/) Documentation License? Handled by GSIP - changed to CCbyA
-*\* (/) Data review is stuck on a few old datasets (states, tasmania).
+
+  * [x] 90% handled by Jody shortly after they were discovered
+  * [x] Documentation License? Handled by GSIP - changed to CCbyA
+  * [x] Data review is stuck on a few old datasets (states, tasmania).
 Now sourced.
 * Review [OSGeo Graduation
 Checklist](http://www.osgeo.org/incubator/process/project_graduation_checklist.html)
 :
-*\* (/) JG: Open
-*\* (/) JG: Copyright and License
-*\* (/) JG: Process (github, jira, GSIP, meetings and email)
-*\* (/) JG: Documentation (user docs, developer docs with release
+  * [x] JG: Open
+  * [x] JG: Copyright and License
+  * [x] JG: Process (github, jira, GSIP, meetings and email)
+  * [x] JG: Documentation (user docs, developer docs with release
 procedure)
-*\* (/) JG: Release Procedure (defined procedure, automated testing,
+  * [x] JG: Release Procedure (defined procedure, automated testing,
 and CITE testing)
-*\* (!) Board: need a project officer when we get that far
-*\* (/) IT: Marketing IanT has filled in the OSGeo-Live page
-*\* (/) JG: Testing
-*\* (/) SAC: Need to set up
+  * [ ] Board: need a project officer when we get that far
+  * [x] IT: Marketing IanT has filled in the OSGeo-Live page
+  * [x] JG: Testing
+  * [x] SAC: Need to set up
 [http://geoserver.osgeo.org](http://geoserver.osgeo.org) redirect? No
 direct link is fine…
+
 * Confirm with mentor we are ready
-*\* (/) Quickly create a [GeoServer Incubation Status]
+  * [x] Quickly create a [GeoServer Incubation Status]
+
 * Graduation
-*\* (/) Be on hand to answer questions from the incubation committee
-*\* (/) Select a PSC member represent the project to the OSGeo board:
+
+  * [x] Be on hand to answer questions from the incubation committee
+  * [x] Select a PSC member represent the project to the OSGeo board:
 Andrea (who already follows the board list) has accepted the nomination
+
 * Post Grad
-*\* Update Logo
-*\* Blog Anouncement
+
+  * [x] Update Logo
+  * [x] Blog Anouncement
 
 Feedback
 --------
