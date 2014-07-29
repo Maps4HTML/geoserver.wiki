@@ -152,16 +152,16 @@ Feedback
 Voting
 ------
 
-Andrea Aime: +1
-Alessio Fabiani: +1 
-Justin Deoliveira: +1
-Jody Garnett: +1
-Simone Giannecchini: +1
-Rob Atkinson: +1
+* Andrea Aime: +1
+* Alessio Fabiani: +1 
+* Justin Deoliveira: +1
+* Jody Garnett: +1
+* Simone Giannecchini: +1
+* Rob Atkinson: +1
 
 Links
 -----
 
-JIRA Task
-Email Discussion
-Wiki Page
+* JIRA Task
+* Email Discussion
+* Wiki Page
