@@ -45,34 +45,30 @@ Proposal
 --------
 
 From email:
-{panel}
-Hi,
-looking at the OSGEO thread it would seem all of the current PSC members
-have voted positively:
 
-…
 
-The PSC has thus showed full will to go on with the OSGEO incubation.
-Congratulations!
+    Hi,
+    looking at the OSGEO thread it would seem all of the current PSC members
+    have voted positively:
 
-Now, time to more on. This wiki page:
-[http://www.osgeo.org/incubator](http://www.osgeo.org/incubator)
+    The PSC has thus showed full will to go on with the OSGEO incubation.
+    Congratulations!
 
-describes the steps one needs to take in order to incubate.
+    Now, time to more on. This wiki page:
+    [http://www.osgeo.org/incubator](http://www.osgeo.org/incubator)
 
-I looked at the principles here:
-[http://www.osgeo.org/incubator/process/principles.html](http://www.osgeo.org/incubator/process/principles.html)
-it seems to me we already satisfy most if not all of them, pending for
-example a more careful review of our IP situation.
+    describes the steps one needs to take in order to incubate.
 
-I guess the first step is to compile the questionnaire and find a
-project mentor.
+    I looked at the principles here: [http://www.osgeo.org/incubator/process/principles.html](http://www.osgeo.org/incubator/process/principles.html)
+    it seems to me we already satisfy most if not all of them, pending for
+    example a more careful review of our IP situation.
 
-What about compiling the questionnaire as a page on the wiki?
+    I guess the first step is to compile the questionnaire and find a project mentor.
 
-Cheers
-Andrea
-{panel}
+    What about compiling the questionnaire as a page on the wiki?
+
+    Cheers
+    Andrea
 
 Proposal updated 2012 to reflect new incubation checklist:
 
