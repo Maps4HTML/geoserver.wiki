@@ -16,7 +16,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
 * [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
-* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP 116)
+* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
