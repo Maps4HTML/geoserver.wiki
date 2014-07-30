@@ -4,7 +4,7 @@ Proposals Under Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 114 - PathMapper extension point to control REST file upload locations](GSIP 114 - PathMapper extension point to control REST file upload locations)
-* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP 116)
+* [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP 118)
 
 Active Proposals
 ================
@@ -16,6 +16,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
 * [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
+* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP 116)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
