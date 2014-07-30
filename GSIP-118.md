@@ -14,11 +14,11 @@ This proposal is for GeoServer 2.6.
 
 #### State
 
-* [x] Under Discussion
-* [x] In Progress
+* [x] Under Discussion (replaces [GSIP-118](GSIP-118) )
+* [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-* [x] Deferred - see [GSIP-118](GSIP-118)
+* [ ] Deferred 
 
 Motivation
 ----------
