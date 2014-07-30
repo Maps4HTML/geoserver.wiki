@@ -1,4 +1,4 @@
-GSIP 116 - Use Apache Style Contributor Agreement
+GSIP 118 - Use OSGeo Corporate/Individual License
 =================
 
 Overview
