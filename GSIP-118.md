@@ -15,7 +15,7 @@ This proposal is for GeoServer 2.6.
 #### State
 
 * [x] Under Discussion (replaces [GSIP-118](GSIP-118) )
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred 
@@ -79,15 +79,15 @@ Voting
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1 
 * Ben Caradoc-Davies: +1
-* Christian Mueller 
-* Gabriel Roldán: 
+* Christian Mueller: +1 
+* Gabriel Roldán: +1
 * Jody Garnett: +1
-* Jukka Rahkonen: 
-* Justin Deoliveira: 
-* Phil Scadden: 
-* Simone Giannecchini: 
+* Jukka Rahkonen: +1
+* Justin Deoliveira: +1 
+* Phil Scadden: +1
+* Simone Giannecchini: +1
 
 Committers:
 
