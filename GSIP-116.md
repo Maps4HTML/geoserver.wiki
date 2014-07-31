@@ -63,7 +63,7 @@ Voting
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Christian Mueller +1
 * Gabriel Roldán: 
@@ -71,7 +71,7 @@ Project Steering Committee:
 * Jukka Rahkonen: +1
 * Justin Deoliveira: +1
 * Phil Scadden: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
 Committers:
 
@@ -383,5 +383,4 @@ Schedule B
    [Identification of optional concurrent software grant.  Would be
     left blank or omitted if there is no concurrent software grant.]
 ````
-
 
