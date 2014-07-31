@@ -82,7 +82,7 @@ Project Steering Committee:
 * Andrea Aime: +1 
 * Ben Caradoc-Davies: +1
 * Christian Mueller: 
-* Gabriel Roldán: 
+* Gabriel Roldán: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Justin Deoliveira:
