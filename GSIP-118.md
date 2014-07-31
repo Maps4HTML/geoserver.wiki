@@ -35,7 +35,7 @@ Proposal
 --------
 
 1. Add an agenda item to the OSGeo board and ensure they are aware of the plan
-2. Ask OpenPlans to sign a corporate_contributor.txt listing GeoServer in schedule B
+2. :white_check_mark: Ask OpenPlans to sign a corporate_contributor.txt listing GeoServer in schedule B
 3. Update the developers guide license information
 4. Update http://geoserver.org/license/
 5. Ask OSGeo secretary to compare list of GeoServer committers on GitHub to license agreements on hand. Contacting individuals as needed to request paperwork.
