@@ -83,7 +83,7 @@ Project Steering Committee:
 * Ben Caradoc-Davies: +1
 * Christian Mueller 
 * Gabriel Roldán: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Justin Deoliveira: 
 * Phil Scadden: 
