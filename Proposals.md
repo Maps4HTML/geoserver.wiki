@@ -4,7 +4,6 @@ Proposals Under Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 114 - PathMapper extension point to control REST file upload locations](GSIP 114 - PathMapper extension point to control REST file upload locations)
-* [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
 
 Active Proposals
 ================
@@ -16,7 +15,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
 * [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
-* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116)
+* [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
@@ -144,6 +143,6 @@ during the submission process.
 * [GSIP 70 - Reduce CatalogFacade API](GSIP 70 - Reduce CatalogFacade API)
 * [GSIP 81 - GetLegendGraphic as text (JSON)](GSIP 81 - GetLegendGraphic as text (JSON))
 * [GSIP 95 - GetLegendGraphics BBOX and SRS parameter](GSIP 95 - GetLegendGraphics BBOX and SRS parameter)
-
+* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116) (replaced by [GSIP-118](GSIP-118)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
