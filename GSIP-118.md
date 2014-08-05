@@ -85,7 +85,7 @@ Project Steering Committee:
 * Gabriel Roldán: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
-* Justin Deoliveira:
+* Justin Deoliveira: +1
 * Phil Scadden: +1
 * Simone Giannecchini: +1
 
