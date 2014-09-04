@@ -10,13 +10,8 @@ Active Proposals
 
 These proposals have been accepted, and now include a JIRA number to track their progress
 
-* [GSIP 106 - ResourceStore API](GSIP 106)
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
-* [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
-* [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
-* [GSIP 117 - Pluggable Styles](GSIP-117)
-* [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -113,6 +108,11 @@ public release.
 * [GSIP 107 - Extended Release Schedule](GSIP 107 - Extended Release Schedule)
 * [GSIP 109 - Customizable dimension default values for WMS layers](GSIP 109 - Customizable dimension default values for WMS layers)
 * [GSIP 110 - Promoting the Printing community module to extension](GSIP 110 - Promoting the Printing community module to extension)
+* [GSIP 106 - ResourceStore API](GSIP 106)
+* [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
+* [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
+* [GSIP 117 - Pluggable Styles](GSIP-117)
+* [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
 
 If you get a chance please update the proposal overview excerpt to
 include a link to the public release.
