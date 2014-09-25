@@ -33,67 +33,67 @@ distributed to end-users).
 
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/app-schema](https://github.com/geoserver/geoserver/tree/master/src/extension/app-schema)]
-    ([GEOS~~5407](https://jira.codehaus.org/browse/GEOS~~5407)) - NGC
+    ([GEOS-5407](https://jira.codehaus.org/browse/GEOS-5407)) - NGC
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/arcsde](https://github.com/geoserver/geoserver/tree/master/src/extension/arcsde)]
-    ([GEOS~~5408](https://jira.codehaus.org/browse/GEOS~~5408)) - NGC
+    ([GEOS-5408](https://jira.codehaus.org/browse/GEOS-5408)) - NGC
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/charts](https://github.com/geoserver/geoserver/tree/master/src/extension/charts)]
-    ([GEOS~~5409](https://jira.codehaus.org/browse/GEOS~~5409)) - NGC
+    ([GEOS-5409](https://jira.codehaus.org/browse/GEOS-5409)) - NGC
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/control-flow](https://github.com/geoserver/geoserver/tree/master/src/extension/control-flow)]
-    ([GEOS~~5410](https://jira.codehaus.org/browse/GEOS~~5410)) - Karin
+    ([GEOS-5410](https://jira.codehaus.org/browse/GEOS-5410)) - Karin
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/db2](https://github.com/geoserver/geoserver/tree/master/src/extension/db2)]
-    ([GEOS~~5406](https://jira.codehaus.org/browse/GEOS~~5406)) - JG
+    ([GEOS-5406](https://jira.codehaus.org/browse/GEOS-5406)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/excel](https://github.com/geoserver/geoserver/tree/master/src/extension/excel)]
-    ([GEOS~~5411](https://jira.codehaus.org/browse/GEOS~~5411)) - Adam
+    ([GEOS-5411](https://jira.codehaus.org/browse/GEOS-5411)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/feature-pregeneralized](https://github.com/geoserver/geoserver/tree/master/src/extension/feature-pregeneralized)]
-    ([GEOS~~5412](https://jira.codehaus.org/browse/GEOS~~5412)) - Adam
+    ([GEOS-5412](https://jira.codehaus.org/browse/GEOS-5412)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/gdal](https://github.com/geoserver/geoserver/tree/master/src/extension/gdal)]
-    ([GEOS~~5413](https://jira.codehaus.org/browse/GEOS~~5413)) - Adam
+    ([GEOS-5413](https://jira.codehaus.org/browse/GEOS-5413)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/geosearch](https://github.com/geoserver/geoserver/tree/master/src/extension/geosearch)]
-    ([GEOS~~5414](https://jira.codehaus.org/browse/GEOS~~5414)) - Adam
+    ([GEOS-5414](https://jira.codehaus.org/browse/GEOS-5414)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/h2](https://github.com/geoserver/geoserver/tree/master/src/extension/h2)]
-    ([GEOS~~5415](https://jira.codehaus.org/browse/GEOS~~5415)) - Karin
+    ([GEOS-5415](https://jira.codehaus.org/browse/GEOS-5415)) - Karin
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/imagemap](https://github.com/geoserver/geoserver/tree/master/src/extension/imagemap)]
-    ([GEOS~~5416](https://jira.codehaus.org/browse/GEOS~~5416)) - Karin
+    ([GEOS-5416](https://jira.codehaus.org/browse/GEOS-5416)) - Karin
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/imagemosaic-jdbc](https://github.com/geoserver/geoserver/tree/master/src/extension/imagemosaic-jdbc)]
-    ([GEOS~~5417](https://jira.codehaus.org/browse/GEOS~~5417)) - Adam
+    ([GEOS-5417](https://jira.codehaus.org/browse/GEOS-5417)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/jp2k](https://github.com/geoserver/geoserver/tree/master/src/extension/jp2k)]
-    ([GEOS~~5418](https://jira.codehaus.org/browse/GEOS~~5418)) - Adam
+    ([GEOS-5418](https://jira.codehaus.org/browse/GEOS-5418)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/mysql](https://github.com/geoserver/geoserver/tree/master/src/extension/mysql)]
-    ([GEOS~~5419](https://jira.codehaus.org/browse/GEOS~~5419)) - Adam
+    ([GEOS-5419](https://jira.codehaus.org/browse/GEOS-5419)) - Adam
 -   :white_check_mark: :heavy_exclamation_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/ogr](https://github.com/geoserver/geoserver/tree/master/src/extension/ogr)]
-    ([GEOS~~5420](https://jira.codehaus.org/browse/GEOS~~5420)) - Adam
+    ([GEOS-5420](https://jira.codehaus.org/browse/GEOS-5420)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/oracle](https://github.com/geoserver/geoserver/tree/master/src/extension/oracle)]
-    ([GEOS~~5421](https://jira.codehaus.org/browse/GEOS~~5421)) - Adam
+    ([GEOS-5421](https://jira.codehaus.org/browse/GEOS-5421)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/querylayer](https://github.com/geoserver/geoserver/tree/master/src/extension/querylayer)]
-    ([GEOS~~5422](https://jira.codehaus.org/browse/GEOS~~5422)) - Adam
+    ([GEOS-5422](https://jira.codehaus.org/browse/GEOS-5422)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/sqlserver](https://github.com/geoserver/geoserver/tree/master/src/extension/sqlserver)]
-    ([GEOS~~5424](https://jira.codehaus.org/browse/GEOS~~5424)) - Adam
+    ([GEOS-5424](https://jira.codehaus.org/browse/GEOS-5424)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/teradata](https://github.com/geoserver/geoserver/tree/master/src/extension/teradata)]
-    ([GEOS~~5425](https://jira.codehaus.org/browse/GEOS~~5425)) - Adam
+    ([GEOS-5425](https://jira.codehaus.org/browse/GEOS-5425)) - Adam
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/validation](https://github.com/geoserver/geoserver/tree/master/src/extension/validation)]
-    ([GEOS~~5426](https://jira.codehaus.org/browse/GEOS~~5426)) - Adam
+    ([GEOS-5426](https://jira.codehaus.org/browse/GEOS-5426)) - Adam
 -   :white_check_mark: :heavy_exclamation_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/extension/wps](https://github.com/geoserver/geoserver/tree/master/src/extension/wps)]
-    ([GEOS~~5427](https://jira.codehaus.org/browse/GEOS~~5427)) - Karin
+    ([GEOS-5427](https://jira.codehaus.org/browse/GEOS-5427)) - Karin
     -   :white_check_mark:
         [GEOS–5469](https://jira.codehaus.org/browse/GEOS-5469)
         WPS JAIToolsRangeConverterFactory uses GeoTools LGPL header
@@ -102,12 +102,12 @@ distributed to end-users).
 
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/gwc](https://github.com/geoserver/geoserver/tree/master/src/gwc)]
-    ([GEOS~~5428](https://jira.codehaus.org/browse/GEOS~~5428)) - Karin
+    ([GEOS-5428](https://jira.codehaus.org/browse/GEOS-5428)) - Karin
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/main](https://github.com/geoserver/geoserver/tree/master/src/main)]
-    ([GEOS~~5429](https://jira.codehaus.org/browse/GEOS~~5429)) - Karin
+    ([GEOS-5429](https://jira.codehaus.org/browse/GEOS-5429)) - Karin
     -   :white_check_mark:
-        [GEOS~~5470](https://jira.codehaus.org/browse/GEOS-5470)
+        [GEOS-5470](https://jira.codehaus.org/browse/GEOS-5470)
         SetCharacterEncodingFilter provided under Apache License 2.0 
         **\* GZIPResponseStream freely use commercially and
         non-commercially
@@ -123,50 +123,50 @@ distributed to end-users).
 
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/platform](https://github.com/geoserver/geoserver/tree/master/src/platform)]
-    ([GEOS~~5432](https://jira.codehaus.org/browse/GEOS~~5432)) - Karin
+    ([GEOS-5432](https://jira.codehaus.org/browse/GEOS-5432)) - Karin
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/release](https://github.com/geoserver/geoserver/tree/master/src/release)]
-    ([GEOS~~5433](https://jira.codehaus.org/browse/GEOS~~5433)) - Karin
+    ([GEOS-5433](https://jira.codehaus.org/browse/GEOS-5433)) - Karin
     -   :white_check_mark:
-        [GEOS~~5456](https://jira.codehaus.org/browse/GEOS-5456)
+        [GEOS-5456](https://jira.codehaus.org/browse/GEOS-5456)
         The file **Browser.java** was provided by Andrea with an unusual
         header
 * :white_check_mark:~~ Karin / JG
 
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/restconfig](https://github.com/geoserver/geoserver/tree/master/src/restconfig)]
-    ([GEOS~~5435](https://jira.codehaus.org/browse/GEOS~~5435)) - JG
+    ([GEOS-5435](https://jira.codehaus.org/browse/GEOS-5435)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/security/jdbc](https://github.com/geoserver/geoserver/tree/master/src/security/jdbc)]
-    ([GEOS~~5438](https://jira.codehaus.org/browse/GEOS~~5438)) - JG
+    ([GEOS-5438](https://jira.codehaus.org/browse/GEOS-5438)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/security/ldap](https://github.com/geoserver/geoserver/tree/master/src/security/ldap)]
-    ([GEOS~~5440](https://jira.codehaus.org/browse/GEOS~~5440)) - JG
+    ([GEOS-5440](https://jira.codehaus.org/browse/GEOS-5440)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/wcs](https://github.com/geoserver/geoserver/tree/master/src/wcs)]
-    ([GEOS~~5443](https://jira.codehaus.org/browse/GEOS~~5443)) - JG
+    ([GEOS-5443](https://jira.codehaus.org/browse/GEOS-5443)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/wcs1\_0](https://github.com/geoserver/geoserver/tree/master/src/wcs1_0)]
-    ([GEOS~~5447](https://jira.codehaus.org/browse/GEOS~~5447)) - JG
+    ([GEOS-5447](https://jira.codehaus.org/browse/GEOS-5447)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/wcs1\_1](https://github.com/geoserver/geoserver/tree/master/src/wcs1_1)]
-    ([GEOS~~5451](https://jira.codehaus.org/browse/GEOS~~5451)) - JG
+    ([GEOS-5451](https://jira.codehaus.org/browse/GEOS-5451)) - JG
     -   :white_check_mark:
-        [GEOS~~5459](https://jira.codehaus.org/browse/GEOS-5459)
+        [GEOS-5459](https://jira.codehaus.org/browse/GEOS-5459)
         TimePeriodTypeBinding and TimeSequenceTypeBinding from GeoTools
         LGPL
 * :white_check_mark:~~ JG
 
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/web/core](https://github.com/geoserver/geoserver/tree/master/src/web/core)]
-    ([GEOS~~5439](https://jira.codehaus.org/browse/GEOS~~5439)) - JG
+    ([GEOS-5439](https://jira.codehaus.org/browse/GEOS-5439)) - JG
     -   :white_check_mark: Large number of missing headers
 
 -   :white_check_mark: :heavy_exclamation_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/web/demo](https://github.com/geoserver/geoserver/tree/master/src/web/demo)]
-    ([GEOS~~5441](https://jira.codehaus.org/browse/GEOS~~5441)) - JG
+    ([GEOS-5441](https://jira.codehaus.org/browse/GEOS-5441)) - JG
     -   :heavy_exclamation_mark:
-        [GEOS~~5458](https://jira.codehaus.org/browse/GEOS-5458)
+        [GEOS-5458](https://jira.codehaus.org/browse/GEOS-5458)
         demo cities and TM*WORLD*BORDERS sample data needs license
         check
 * :white_check_mark: 
@@ -174,18 +174,18 @@ distributed to end-users).
 
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/web/wcs](https://github.com/geoserver/geoserver/tree/master/src/web/wcs)]
-    ([GEOS~~5445](https://jira.codehaus.org/browse/GEOS~~5445))
+    ([GEOS-5445](https://jira.codehaus.org/browse/GEOS-5445))
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/web/wfs](https://github.com/geoserver/geoserver/tree/master/src/web/wfs)]
-    ([GEOS~~5446](https://jira.codehaus.org/browse/GEOS~~5446))
+    ([GEOS-5446](https://jira.codehaus.org/browse/GEOS-5446))
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/web/wms](https://github.com/geoserver/geoserver/tree/master/src/web/wms)]
-    ([GEOS~~5448](https://jira.codehaus.org/browse/GEOS~~5448)) - JG
+    ([GEOS-5448](https://jira.codehaus.org/browse/GEOS-5448)) - JG
 -   :white_check_mark: :heavy_check_mark:
     [[https://github.com/geoserver/geoserver/tree/master/src/wfs](https://github.com/geoserver/geoserver/tree/master/src/wfs)]
-    ([GEOS~~5449](https://jira.codehaus.org/browse/GEOS~~5449)) - JG
+    ([GEOS-5449](https://jira.codehaus.org/browse/GEOS-5449)) - JG
     -   :white_check_mark:
-        [GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+        [GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
         XMLSchemaTranslator and others generated by Refractions
 *~~ LM
     -   :white_check_mark:
@@ -246,7 +246,7 @@ The priority is the data bundled with our application:
 
 -   [https://github.com/geoserver/geoserver/tree/master/data/release](https://github.com/geoserver/geoserver/tree/master/data/release)
     -   :white_check_mark:
-        "GEOS~~5466“:[http://jira.codehaus.org/browse/GEOS-5466](http://jira.codehaus.org/browse/GEOS-5466)
+        "GEOS-5466“:[http://jira.codehaus.org/browse/GEOS-5466](http://jira.codehaus.org/browse/GEOS-5466)
         Check release data license
         **\* ARC Sample "Data provided by GeoSolutions with distribution
         permissions"
@@ -347,25 +347,25 @@ missing headers, :negative_squared_cross_mark: fix me):
 **validation**
 * :white_check_mark:
 extension/validation/src/main/java/org/vfny/geoserver/config/validation/ArgumentConfig.java
-([GEOS~~5426](https://jira.codehaus.org/browse/GEOS~~5426))
+([GEOS-5426](https://jira.codehaus.org/browse/GEOS-5426))
 * :white_check_mark:
 extension/validation/src/main/java/org/vfny/geoserver/config/validation/ValidationConfig.java
-([GEOS~~5426](https://jira.codehaus.org/browse/GEOS~~5426))
+([GEOS-5426](https://jira.codehaus.org/browse/GEOS-5426))
 * :white_check_mark:
 extension/validation/src/main/java/org/vfny/geoserver/global/GeoValidator.java
-([GEOS~~5426](https://jira.codehaus.org/browse/GEOS~~5426))
+([GEOS-5426](https://jira.codehaus.org/browse/GEOS-5426))
 
 **imagemap**
 * :white_check_mark:
 extension/imagemap/src/main/java/org/vfny/geoserver/wms/responses/map/htmlimagemap/Decimator.java
 - modified from GeoTools LGPL
-([GEOS~~5416](https://jira.codehaus.org/browse/GEOS~~5416))
+([GEOS-5416](https://jira.codehaus.org/browse/GEOS-5416))
 
 **wps**
 * :white_check_mark:
 extension/wps/wps-core/src/main/java/org/geoserver/wps/ppio/JAIToolsRangeConverterFactory.java
 - GeoTools LGPL Header
-([GEOS~~5469](https://jira.codehaus.org/browse/GEOS~~5469))
+([GEOS-5469](https://jira.codehaus.org/browse/GEOS-5469))
 * :white_check_mark:
 extension/wps/wps-core/src/main/java/org/geoserver/wps/resource/CoverageResource.java
 - missing header
@@ -379,26 +379,26 @@ missing header
 
 **main**
 * :white_check_mark: main/test/org/vfny/geoserver/config/ValidationTest.java -
-[GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+[GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
 *
 main/src/main/java/org/vfny/geoserver/global/xml/NameSpaceElement.java~~
-[GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+[GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
 *
 main/src/main/java/org/vfny/geoserver/global/xml/GMLSchemaTranslator.java~~
-[GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+[GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
 *
 main/src/main/java/org/vfny/geoserver/global/xml/XMLSchemaTranslator.java~~
-[GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+[GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
 *
 main/src/main/java/org/vfny/geoserver/global/xml/NameSpaceTranslatorFactory.java~~
-[GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+[GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
 *
 main/src/main/java/org/vfny/geoserver/global/xml/NameSpaceTranslator.java~~
-[GEOS~~5455](https://jira.codehaus.org/browse/GEOS-5455)
+[GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455)
 *
 main/src/main/java/org/vfny/geoserver/filters/SetCharacterEncodingFilter.java~~
 Apache License Version 2.0
-([GEOS~~5470](https://jira.codehaus.org/browse/GEOS~~5470))
+([GEOS-5470](https://jira.codehaus.org/browse/GEOS-5470))
 * :white_check_mark: main/src/main/java/org/geoserver/jai/JAIInfo.java - seems fine?
 * :white_check_mark: main/src/main/java/org/geoserver/filters/GZIPFilter.java
 [GEOS–5460](https://jira.codehaus.org/browse/GEOS-5460)
@@ -440,16 +440,16 @@ empty header
 
 **wfs**
 * :white_check_mark: wfs/src/main/java/org/geoserver/wfs/xml/NameSpaceElement.java
-([GEOS~~5455](https://jira.codehaus.org/browse/GEOS~~5455))
+([GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455))
 * :white_check_mark: wfs/src/main/java/org/geoserver/wfs/xml/GMLSchemaTranslator.java
-([GEOS~~5455](https://jira.codehaus.org/browse/GEOS~~5455))
+([GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455))
 * :white_check_mark: wfs/src/main/java/org/geoserver/wfs/xml/XMLSchemaTranslator.java
-([GEOS~~5455](https://jira.codehaus.org/browse/GEOS~~5455))
+([GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455))
 * :white_check_mark:
 wfs/src/main/java/org/geoserver/wfs/xml/NameSpaceTranslatorFactory.java
-([GEOS~~5455](https://jira.codehaus.org/browse/GEOS~~5455))
+([GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455))
 * :white_check_mark: wfs/src/main/java/org/geoserver/wfs/xml/NameSpaceTranslator.java
-([GEOS~~5455](https://jira.codehaus.org/browse/GEOS~~5455))
+([GEOS-5455](https://jira.codehaus.org/browse/GEOS-5455))
 * :white_check_mark: wfs/src/main/java/org/geoserver/wfs/JoinExtractingVisitor.java -
 missing header
 
@@ -460,23 +460,23 @@ missing header
 * :white_check_mark:
 wms/src/test/java/org/geoserver/wms/decoration/ScaleRatioDecorationTest.java
 - GeoTools LGPL header
-([GEOS~~5468](https://jira.codehaus.org/browse/GEOS~~5468))
+([GEOS-5468](https://jira.codehaus.org/browse/GEOS-5468))
 * :white_check_mark:
 wms/src/test/java/org/geoserver/wms/map/quantize/ColorIndexerTest.java -
 GeoTools LGPL header
-([GEOS~~5468](https://jira.codehaus.org/browse/GEOS~~5468))
+([GEOS-5468](https://jira.codehaus.org/browse/GEOS-5468))
 * :white_check_mark:
 wms/src/test/java/org/geoserver/wms/wms*1*1\_1/LayerGroupWorkspaceTest.java
 - missing header
 * :white_check_mark:
 wms/src/main/java/org/geoserver/wms/map/quantize/ColorIndexerCRIF.java -
 GeoTools LGPL header
-([GEOS~~5468](https://jira.codehaus.org/browse/GEOS~~5468))
+([GEOS-5468](https://jira.codehaus.org/browse/GEOS-5468))
 * :white_check_mark:
 wms/src/main/java/org/geoserver/wms/map/quantize/ColorIndexerOpImage.java
 - GeoTools LGPL header
-([GEOS~~5468](https://jira.codehaus.org/browse/GEOS~~5468))
+([GEOS-5468](https://jira.codehaus.org/browse/GEOS-5468))
 * :white_check_mark:
 wms/src/main/java/org/geoserver/wms/map/quantize/ColorIndexerDescriptor.java
 - GeoTools LGPL
-([GEOS~~5468](https://jira.codehaus.org/browse/GEOS~~5468))
+([GEOS-5468](https://jira.codehaus.org/browse/GEOS-5468))
