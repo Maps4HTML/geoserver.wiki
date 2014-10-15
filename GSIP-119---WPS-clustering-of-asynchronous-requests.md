@@ -150,6 +150,7 @@ public class ProcessStatusTracker {
    * build filters)
   List<ExecutionStatus> list(Filter filter);
 }
+````
 
 The status tracker will use a pluggable storage implementation to store and share the state among the various nodes::
 
@@ -177,6 +178,36 @@ public class ProcessStatusStore {
 ````
 
 Obviously, given the interfaces above, a simple way to implement a ProcessStatusStore is to wrap a GeoTools DataStore, and this is the likely path that will be taken for a in memory implementation that will be used for stand-alone WPS servers, and a database based implementation used across a cluster.
+
+### ProcessArtifactsStore
+
+The ``ProcessArtifactStore`` interface will be used to store and retrieve any artifact related to a given process. The interface will look as follows:
+
+````
+/** 
+ * Handles all the artifacts for a given process
+ */
+public interface ProcessArtifactsStore {
+   /**
+    * Retrieves a Resource matching the specified artifactName. The resource will be UNDEFINED if the 
+    * artifact is missing, and will be created on demand at the first access
+    */
+   Resource getArtifact(String executionId, String artifactName);
+
+   /**
+    * Clears all the artifacts associated to a given executionId
+    */
+   void clear(String executionId);
+   
+}
+````
+
+The default implementation will be based on a ``FileSystemResourceStore`` pointing at the ``$GEOSERVER_DATA_DIR/tmp/wps`` folder, with an option to point it to another folder (which will be specified as a new WPSInfo metadata entry), which will suit clustering against a shared data directory, but also a model where each node has its own data directory, provided the location of a shared folder is configured in WPSInfo.
+
+### Status/artifact expiration
+
+The current code already expires asynchronous process related artifacts after a configurable timeout, assuming everything is on the file system. The new version of the same will perform expiration based on the same timeout, but will clean up also the execution status storage accordingly to maintain consistency.
+
 
 Feedback
 --------
