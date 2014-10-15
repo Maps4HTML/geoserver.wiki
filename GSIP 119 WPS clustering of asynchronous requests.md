@@ -37,7 +37,7 @@ Proposal overview
 
 The proposal aims at breaking the above limitation and allow status requests to be answered from nodes other than the one that's running the request, this demands for a shared repository of process execution status.
 
-Moreover, the nodes need to be able to return the final WPS response, which need to the returned to the status request once all the outputs and the response itself are ready.
+Moreover, the nodes need to be able to return the final WPS response, which needs to the returned to the status request once all the outputs and the response itself are ready.
 The response files can be very large, thus a shared large object store is also needed to handle all of the artifacts associated to a certain process execution
 
 While the status store could be the same as the process artifacts one, we propose to roll two separate interfaces due to the significant difference in access modes and stored object size:
@@ -46,7 +46,6 @@ While the status store could be the same as the process artifacts one, we propos
 
 Detailed presentation of changes
 --------------------------------
-
 The following diagram shows the proposed changes, please [follow this link for a full resolution image](gsip-119.png)
 
 ![image](gsip-119-small.png)
