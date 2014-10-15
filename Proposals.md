@@ -3,6 +3,8 @@ Proposals Under Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 119 WPS clustering of asynchronous requests](GSIP 119 WPS clustering of asynchronous requests)
+
 Active Proposals
 ================
 
