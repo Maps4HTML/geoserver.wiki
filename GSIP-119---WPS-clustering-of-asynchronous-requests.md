@@ -33,8 +33,8 @@ WPS is the notable exception to the rule, it allows asynchronous requests with t
 
 For the above to work, currently the GeoServer running the request needs to be polled, limiting the usage of WPS asynch requests to clusters that are using sticky sessions, which in turn limits scalability and ability to evenly distribute the load.
 
-Proposal
---------
+Proposal overview
+-----------------
 
 The proposal aims at breaking the above limitation and allow status requests to be answered from nodes other than the one that's running the request, this demands for a shared repository of process execution status.
 
@@ -45,7 +45,8 @@ While the status store could be the same as the process artifacts one, we propos
 * The status store will store small structured objects (the execution statuses) and will be accessed frequently both in read and write modes
 * The artifacts stores will contain potentially very large binary/text files, and will be normally only read and written to once per file.
 
-### Overview of the proposed changes
+Detailed presentation of changes
+--------------------------------
 
 The following diagram shows the proposed changes, please [follow this link for a full resolution image](gsip-119.png)
 
