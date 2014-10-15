@@ -14,7 +14,8 @@ GeoServer 2.7.0
 
 #### State
 
-* [x] Under Discussion
+* [x] Being written
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
@@ -47,7 +48,8 @@ While the status store could be the same as the process artifacts one, we propos
 Overview of the proposed changes
 ################################
 
-The following diagram shows the proposed changes
+The following diagram shows the proposed changes, please [follow this link for a full resolution image](gsip-119.png)
+
 ![image](gsip-119-small.png)
 
 Feedback
