@@ -48,8 +48,7 @@ Overview of the proposed changes
 ################################
 
 The following diagram shows the proposed changes
-
-
+![image](gsip-119-small.png)
 
 Feedback
 --------
