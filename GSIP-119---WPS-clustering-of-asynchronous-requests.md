@@ -14,8 +14,7 @@ GeoServer 2.7.0
 
 #### State
 
-* [x] Being written
-* [ ] Under Discussion
+* [x] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
