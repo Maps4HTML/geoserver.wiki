@@ -3,8 +3,6 @@ Proposals Under Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 114 - PathMapper extension point to control REST file upload locations](GSIP 114 - PathMapper extension point to control REST file upload locations)
-
 Active Proposals
 ================
 
@@ -110,9 +108,11 @@ public release.
 * [GSIP 110 - Promoting the Printing community module to extension](GSIP 110 - Promoting the Printing community module to extension)
 * [GSIP 106 - ResourceStore API](GSIP 106)
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
+* [GSIP 114 - PathMapper extension point to control REST file upload locations](GSIP 114 - PathMapper extension point to control REST file upload locations)
 * [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 * [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
+
 
 If you get a chance please update the proposal overview excerpt to
 include a link to the public release.
