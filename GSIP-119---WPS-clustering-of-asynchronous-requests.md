@@ -121,11 +121,62 @@ public class ProcessEvent implements Cloneable {
 
 The ``ExecutionStatus`` class is already available in the current code base, and will be also the information being stored in the shared status repository. In order to make it more useful, some extra information will be added into it, such as a GeoServer node identifier, the user that initiated the call, whether the processs execution is asynchronous or chained.
 
+One of the advantages of introducing this interface is that it will be available also for other usages, such as monitoring, or for example to add vendor extensions to the protocol such as notifying the user when a asynch process is completed via e-mail.
+
 ### Node identifier
 
 Several clustering related works are depending on a notion of a node identifier for each GeoServer in the cluster. Often this is coupled with a shared data directory, meaning the node identifier cannot be written in the standard configuration.
 
 This proposal will make use of the ``GEOSERVER_NODE_OPTS`` system variable [already used by the GUI](http://docs.geoserver.org/stable/en/user/production/identify.html) to show a node id in every web interface page to identify the node, and if that is missing, will fall back to the host name/host address.
+
+### Status tracking and storage
+
+The status will be tracked by a ``ProcessStateTracker`` class, which will implement the ``ProcessListener`` interface to be notified of process progress. The tracker will create and update the status of the various processes autonomously, and will offer some query methods to the parties interested in getting information about them.
+
+````
+/**
+ * Autonomously tracks the status of processes running in this node, and allows querying for 
+ * status of processes running either on this node, or on other nodes
+ */
+public class ProcessStatusTracker {
+  
+  /**
+   * Retrieves the status of a particular process by executionId
+   */
+  ExecutionStatus get(executionId);
+
+  /**
+   * Lists all the statues matching the specified OGC filter (use the ExecutionStatus bean properties to
+   * build filters)
+  List<ExecutionStatus> list(Filter filter);
+}
+
+The status tracker will use a pluggable storage implementation to store and share the state among the various nodes::
+
+````
+/**
+ * Stores and allows retrieval of execution status information for the various running and recently 
+ * completed processes
+ */
+public class ProcessStatusStore {
+   /**
+    * Saves or updates a given process status 
+    */
+   void save(ExecutionStatus status);
+
+   /**
+    * Clears process statuses matching a certain condition
+    */
+   void remove(Filter filter);
+
+   /**
+    * Retrieves process statuses based on a given condition
+    */
+   List<ExecutionStatus> list(Filter filter);
+}
+````
+
+Obviously, given the interfaces above, a simple way to implement a ProcessStatusStore is to wrap a GeoTools DataStore, and this is the likely path that will be taken for a in memory implementation that will be used for stand-alone WPS servers, and a database based implementation used across a cluster.
 
 Feedback
 --------
