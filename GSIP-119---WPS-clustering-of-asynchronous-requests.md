@@ -45,12 +45,87 @@ While the status store could be the same as the process artifacts one, we propos
 * The status store will store small structured objects (the execution statuses) and will be accessed frequently both in read and write modes
 * The artifacts stores will contain potentially very large binary/text files, and will be normally only read and written to once per file.
 
-Overview of the proposed changes
-################################
+### Overview of the proposed changes
 
 The following diagram shows the proposed changes, please [follow this link for a full resolution image](gsip-119.png)
 
 ![image](gsip-119-small.png)
+
+### ProcessListener
+
+The ProcessListener interface provides a way for plugins to listen to the progress of a process through its lifecycle:
+
+````
+/**
+ * An interface to monitor a process execution.
+ * The methods will be called by different threads when working on asynchronous processes,
+ * so the usage of thread locals to keep state about an execution is discouraged,
+ */
+public interface ProcessListener {
+
+    /**
+     * Called right before the process is submitted into the {@link ProcessManager}
+     * 
+     * @param event
+     */
+    void submitted(ProcessEvent event) throws WPSException;
+
+    /**
+     * Reports progress of the process. Not to be confused with the Java based process implementation 
+     * progress tracking, this also includes input parsing and output encoding
+    void progress(ProcessEvent event) throws WPSException;
+
+    /**
+     * Called when the process successfully executed and the output is succesfully written out to
+     * the caller (or stored on disk, for asynchronous calls)
+     * 
+     * @param event
+     */
+    void completed(ProcessEvent event) throws WPSException;
+
+    /**
+     * Called when the process is getting cancelled by the client/administrator
+     * 
+     * @param event
+     */
+    void cancelled(ProcessEvent event) throws WPSException;
+
+    /**
+     * Called when the process failed to execute. This method should not throw further exceptions.
+     */
+    void failed(ProcessEvent event);
+}
+````
+
+The above interface [was discussed already during 2012 on geoserver-devel](http://osgeo-org.1560.x6.nabble.com/A-new-extension-point-for-the-WPS-module-process-lifecycle-listener-td4979017.html) and it got resurrected in this proposal because tracking and exposing the status of a process across a cluster requires some sort of process status awareness (plus of course some way to store the information).
+
+The ``ProcessEvent`` object holds togheter simple status information plus other bits that can be of interest for listeners, such as access to the original request, inputs, outputs and exceptions (which will be filled as the process lifecycle moves on):
+
+````
+/**
+ * The context of an event triggered in a {@link ProcessListener}
+ */
+public class ProcessEvent implements Cloneable {
+
+    ExecutionStatus status,
+
+    Map<String, Object> inputs;
+
+    Map<String, Object> outputs;
+
+    Throwable error;
+    
+    ...
+}
+````
+
+The ``ExecutionStatus`` class is already available in the current code base, and will be also the information being stored in the shared status repository. In order to make it more useful, some extra information will be added into it, such as a GeoServer node identifier, the user that initiated the call, whether the processs execution is asynchronous or chained.
+
+### Node identifier
+
+Several clustering related works are depending on a notion of a node identifier for each GeoServer in the cluster. Often this is coupled with a shared data directory, meaning the node identifier cannot be written in the standard configuration.
+
+This proposal will make use of the ``GEOSERVER_NODE_OPTS`` system variable [already used by the GUI](http://docs.geoserver.org/stable/en/user/production/identify.html) to show a node id in every web interface page to identify the node, and if that is missing, will fall back to the host name/host address.
 
 Feedback
 --------
