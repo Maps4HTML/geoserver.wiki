@@ -209,6 +209,65 @@ The default implementation will be based on a ``FileSystemResourceStore`` pointi
 
 The current code already expires asynchronous process related artifacts after a configurable timeout, assuming everything is on the file system. The new version of the same will perform expiration based on the same timeout, but will clean up also the execution status storage accordingly to maintain consistency.
 
+### Tracking input decoding/output decoding
+
+The overall time spent running a process can be subdivided in three stages:
+* Decoding the inputs
+* Executing the process
+* Encoding the outputs
+
+Each of the three phases can take significant time, and it's hard to predict on a process by process basis what the expected percentage of time will be used by each. Regardless, the progress method of ProcessListener will have to report a overall progress percentage to be show to the WPS client and the admin.
+
+The subdivision will necessarily be arbitrary, and will be setup as follows:
+* 30% to decoding the inputs, if the inputs contain any expensive to parse input, in particular, if any input is complex and needs to run though a PPIO to be decoded, 1% otherwise
+* 30% to encoding out outputs, if the outputs contain any complex output that needs a PPIO to be encoded, 1% otherwise
+* The remaining percentage will be associated to the actual process execution
+
+Tracking the input decoding will be easy, as we need to pass a map of parsed Java objects to the process, and if the process has any raw input, its decoding will be tracked as part of the process execution itself.
+Tracking the output encoding is tricky, as that can be done in three different ways:
+* Raw output, where the output is directly streamed back to the client. This mode can be used only for synchronous requests, but for admin management purposes, it is interesting to also see the state of synchronous processes 
+* Have each output saved into a separate file, and back-linked to from the actual WPS response, in this case the outputs are written
+* Output embedded in the XML response, which is performed by using XML encoder delegates as part of the normal XML encoding of the EMF object describing the response
+
+Given the complexities of this phase, in case of complex outputs the progress will be set to 70% when the encoding starts, and will jump to 100% when the full response encoding is complete.
+
+### Changes to the ``ProcessManager`` interface
+
+In the current implementation the ``ProcessManager`` has two submit methods, and one method to get the status of requests:
+
+````
+public interface ProcessManager {
+
+    ...
+
+    Map<String, Object> submitChained(String executionId, Name processName,
+            Map<String, Object> inputs) throws ProcessException;
+
+
+    void submit(String executionId, Name processName, Map<String, Object> inputs, boolean background)
+            throws ProcessException;
+
+    ExecutionStatus getStatus(String executionId);
+}
+````
+
+This follows the WPS model, where the progress is not automatically notified to the client, but is instead pooled from the client given a ``executionId``. However, in order to share the information between nodes, we have to move from a polling model to a notification one, so the above methods will be modified to receive a ProgressListener instead:
+
+
+````
+public interface ProcessManager {
+
+    ...
+
+    Map<String, Object> submitChained(String executionId, Name processName,
+            Map<String, Object> inputs, ProgressListener listener) throws ProcessException;
+
+
+    void submit(String executionId, Name processName, Map<String, Object> inputs, boolean background,
+                ProgressListener listener) throws ProcessException;
+}
+````
+
 
 Feedback
 --------
