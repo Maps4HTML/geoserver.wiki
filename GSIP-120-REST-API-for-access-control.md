@@ -23,7 +23,7 @@ GeoServer 2.7.0
 Motivation
 ----------
 
-Give a possibility to configure access control with a REST API.
+Give a possibility to configure access control using a REST API.
 
 Proposal overview
 -----------------
@@ -38,6 +38,35 @@ Those three files are managed by the admin GUI. This proposal is about adding a 
 
 Detailed presentation of changes
 --------------------------------
+
+### URIs
+
+* /security/accesscontrol/layers
+* /security/accesscontrol/services
+* /security/accesscontrol/rest
+
+### Supported formats
+
+* XML 
+* JSON
+
+There is an existing XML format for Java property files. The standard layer.properties encoded in XML looks like:
+
+ 
+    <?xml version="1.0" encoding="UTF-8" ?> 
+    <properties> 
+      <entry key="*.*.r">*</entry> 
+      <entry key="*.*">*</entry> 
+    </properties> 
+ 
+The same example in JSON:
+
+    {
+    "*.*.r": "*",
+    "*.*.w": "*"
+    }
+
+Comments in the property files are NOT touched.
 
 
 Feedback
@@ -68,6 +97,5 @@ Committers:
 
 Links
 -----
-
 
 
