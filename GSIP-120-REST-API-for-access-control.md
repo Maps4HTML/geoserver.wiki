@@ -30,7 +30,7 @@ Proposal overview
 
 GeoServer uses three Java property files to store access control rules.
 
-* layers.properties for access control rules for individual layers
+* layers.properties for access control rules for layers
 * services.properties for access control rules for services
 * rest.properties for access control rules for REST requests
 
@@ -50,7 +50,7 @@ Detailed presentation of changes
 * XML 
 * JSON
 
-There is an existing XML format for Java property files. The standard layer.properties encoded in XML looks like:
+There is a standardized XML format for Java property files. The standard layer.properties encoded in XML looks like:
 
  
     <?xml version="1.0" encoding="UTF-8" ?> 
@@ -67,6 +67,42 @@ The same example in JSON:
     }
 
 Comments in the property files are NOT touched.
+
+### Reading
+The rules can be read using the HTTP GET method. All rules are returned, no filter technique is applied.
+Return codes:
+
+* 200 if the request is ok
+* 403 if the user has no administrative privileges.
+
+### Adding a set of rules
+Rules can be added by using the HTTP POST method.
+Return codes:
+
+* 201 if all rules can be added
+* 400 if the request cannot be parsed (malformed syntax)
+* 403 if the user has no administrative privileges.
+* 409 (conflict) if only one rule already exists, the whole transaction is aborted
+
+### Modifying as set of rules
+
+Rules can be modified by using the HTTP PUT method.
+Return codes:
+
+* 200 if all rules can be modified
+* 400 if the request cannot be parsed (malformed syntax)
+* 403 if the user has no administrative privileges.
+* 409 (conflict) if only one rule does not exist, the whole transaction is aborted
+
+### Deleting a set of rules
+
+Rules can be deleted by using the HTTP DELETE method.
+Return codes:
+
+* 200 if all rules can be deleted
+* 400 if the request cannot be parsed (malformed syntax)
+* 403 if the user has no administrative privileges.
+* 409 (conflict) if only one rule does not exist, the whole transaction is aborted
 
 
 Feedback
