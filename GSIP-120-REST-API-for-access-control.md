@@ -41,9 +41,9 @@ Detailed presentation of changes
 
 ### URIs
 
-* /security/accesscontrol/layers
-* /security/accesscontrol/services
-* /security/accesscontrol/rest
+* /security/acl/layers
+* /security/acl/services
+* /security/acl/rest
 
 ### Supported formats
 
@@ -86,7 +86,7 @@ Return codes:
 
 ### Modifying as set of rules
 
-Rules can be modified by using the HTTP PUT method.
+Rules can be modified by using the HTTP PUT method. The request body contains the modified rules.
 Return codes:
 
 * 200 if all rules can be modified
