@@ -84,7 +84,7 @@ Return codes:
 * 403 if the user has no administrative privileges.
 * 409 (conflict) if only one rule already exists, the whole transaction is aborted
 
-### Modifying as set of rules
+### Modifying a set of rules
 
 Rules can be modified by using the HTTP PUT method. The request body contains the modified rules.
 Return codes:
