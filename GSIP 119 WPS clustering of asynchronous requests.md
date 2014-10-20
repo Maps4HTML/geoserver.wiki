@@ -266,6 +266,19 @@ public interface ProcessManager {
 }
 ````
 
+ProcessStatePage
+----------------
+
+The ProcessStatePage will be used to monitor the state of processes currently running in the server, reporting most of the informations available in the execution status class as a sort-able and filter-able table:
+* state (eventually as an icon, alternatively text)
+* node
+* user
+* process name
+* synchronous or asynchronous
+* progress (status message will be available as a hover on the progress percentage)
+* whether the process is performing chained execution, or not
+
+The filtering will be based on a text match just like any other GeoServer table.
 
 Feedback
 --------
