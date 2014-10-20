@@ -253,6 +253,6 @@ use where possible
 File Events
 ===========
 
-1.  (/) Platform FileWatcher
-2.  (/) Security FileWatcher
-3.  :warning: GeoServerTeamplateLoader - looks to be complicated
+* [x] Platform FileWatcher
+* [x]Security FileWatcher
+* [ ] :warning: GeoServerTeamplateLoader - looks to be complicated
