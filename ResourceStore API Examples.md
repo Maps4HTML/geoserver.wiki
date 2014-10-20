@@ -1,16 +1,12 @@
-ResourceStore API Examples
-==========================
+# ResourceStore API Examples
 
 Examples of using the ResourceStore API and utility classes.
-
-{toc}
 
 See [Resource API Transition Plan] for examples based on updating
 utility classes such as GeoserverDataDirectory, GeoServerDataDirectory,
 SecurityManager and more…
 
-General Examples
-----------------
+## General Examples
 
 The following examples provide a feel for how the ResourceStore API is
 used in practice:
@@ -87,8 +83,7 @@ Migrated:
     schemaFile = catalog.getResourceLoader().get( Paths.path("workspaces",prefix,store,name,"schema.xsd") ).file();
     ftSchema = Schemas.parse(schemaFile.getAbsolutePath(), locators, null);
 
-GeoServerResourceLoader Cut and Paste Examples
-----------------------------------------------
+## GeoServerResourceLoader Cut and Paste Examples
 
 The following examples can be used during refactoring (or accomplished
 by inlining the appropriate method).
