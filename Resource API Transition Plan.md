@@ -204,9 +204,9 @@ And a relative path coming out of StyleInfo:
 
     String path = Paths.path("styles",style.getFilename());
 
-1.  (/) Changed testData add style to ignore relative paths when
+1.  :white_check_mark: Changed testData add style to ignore relative paths when
     determining the target filename.
-2.  (/) Added Paths.convert ( path, filename ) to allow for relative
+2.  :white_check_mark: Added Paths.convert ( path, filename ) to allow for relative
     filenames (as long as they stay inside the data directory)
 
 org.vfny.geoserver.global.GeoserverDataDirectory
