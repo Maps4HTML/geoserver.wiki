@@ -1,14 +1,8 @@
-ResourceStore Design
-====================
-
 The **ResourceStore** and **Resource** interfaces allow stream access to
 GeoServer configuration. This addition allows the management of
 configuration files.
 
-{toc}
-
-Design
-======
+# Design
 
 GeoServer data directory plays host to the following kinds of files:
 
@@ -23,8 +17,7 @@ GeoServer data directory plays host to the following kinds of files:
 This design if focused on making config file use easier to code, test
 and manage.
 
-ResourceStore
--------------
+## ResourceStore
 
 The **ResourceStore** interface used for managed files:
 
@@ -45,8 +38,7 @@ Anything more complicated will be handled by a utility class:
 -   Files: utility methods for file management (similar to ImageIO and
     security lock classes)
 
-Resource
---------
+## Resource
 
 The **Resource** interface used to interact with resources at a file by
 file level:
@@ -94,8 +86,7 @@ directory.
 
 Additional examples are provided in the migration plan below.
 
-Resources
----------
+## Resources
 
 GeoServerResourceLoader and GeoServerDataDirectory contain a lot of
 duplicate functionality, often following a naming convention to
@@ -117,8 +108,7 @@ ResourceStore API:
       static File search(Resource, long);
     }
 
-Paths
------
+## Paths
 
 The remaining complexity of GeoServerResourceLoader and
 GeoSeverDataDirectory comes from filename manipulation. There are also a
@@ -134,11 +124,9 @@ fair number of examples where code assumes unix style “/” separators.
       static String convert(String);
       static String convert(String, String);
 
-Integration Plan
-================
+# Integration Plan
 
-GeoServerResourceLoader
------------------------
+## GeoServerResourceLoader
 
 GeoServerResourceLoader is responsible for isolating GeoServer modules
 from file access:
@@ -157,7 +145,7 @@ from file access:
 
 Integration:
 
-* (/) In GeoServer 2.4 resource access is handled by
+* [x] In GeoServer 2.4 resource access is handled by
 GeoServerResourceLoader:
 
     class GeoServerResourceLoader {
@@ -167,7 +155,7 @@ GeoServerResourceLoader:
       ...
     }
 
-* (/) Inject ResourceStore from the application context and update
+* [x] Inject ResourceStore from the application context and update
 GeoServerResourceLoader to delegate to ResourceStore.
 
     class GeoServerResourceLoader {
@@ -180,7 +168,7 @@ GeoServerResourceLoader to delegate to ResourceStore.
       ...
     }
 
-* (/) Provide easy access to ResourceStore methods:
+* [x] Provide easy access to ResourceStore methods:
 
     class GeoServerResourceLoader implements ResourceStore {
       setResourceStore(ResourceStore);
@@ -213,8 +201,7 @@ Resource instead).
       ...
     }
 
-org.geoserver.config.GeoServerDataDirectory
--------------------------------------------
+## org.geoserver.config.GeoServerDataDirectory
 
 The **GeoServerDataDirectory** is an example that just uses
 GeoServerResourceLoader to get a directory location, and then proceeds
@@ -296,8 +283,7 @@ Update this interface to allow access to Resource:
        @deprecate public void copyToSecurityDir(InputStream, String)
     }
 
-org.vfny.geoserver.global.GeoserverDataDirectory
-------------------------------------------------
+### org.vfny.geoserver.global.GeoserverDataDirectory
 
 This class is actually used to access GEOSERVER\_HOME ((predating the
 split to an external GEOSERVER\_DATA directory).
@@ -315,8 +301,7 @@ split to an external GEOSERVER\_DATA directory).
       File findConfigFile(String)
     }
 
-GeoServerSecurityManager
-------------------------
+### GeoServerSecurityManager
 
 **GeoServerSecurityManager** makes use of **GeoServerDataDirectory** to
 locate a working directory.
@@ -373,18 +358,15 @@ Note it may be worth just providing static constants for the above
 
 {tip}
 
-Support Files
--------------
+### Support Files
 
 There are a few cases where we may need to look at how GeoTools can use
 use Resource:
 
--   SLD reference to Icons and Fonts
-    -   Preprocess the SLD and ensure required Resources have been
-        extracted to a File
-    -   Or preprocess the SLD to use an “internal” base URL, and
-        register a URLHandler to look up the resource (works for
-        dynamically determined icon references)
+* [x] SLD reference to Icons and Fonts
+  
+  * [x] reference directory styles (asking it to check and unpack all directory contents)
+  * [ ] Preprocess the SLD and ensure required Resources have been extracted to a File (this is done when moving style between workspaces)
+  * [ ] Or preprocess the SLD to use an “internal” base URL, and register a URLHandler to look up the resource (works for dynamically determined icon references)
 
--   Referencing use of grid shift files
-
+* [ ] Referencing use of grid shift files
