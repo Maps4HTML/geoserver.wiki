@@ -1,5 +1,3 @@
-# ResourceStore API Examples
-
 Examples of using the ResourceStore API and utility classes.
 
 See [Resource API Transition Plan] for examples based on updating
