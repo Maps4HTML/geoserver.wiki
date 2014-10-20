@@ -204,10 +204,8 @@ And a relative path coming out of StyleInfo:
 
     String path = Paths.path("styles",style.getFilename());
 
-1.  :white_check_mark: Changed testData add style to ignore relative paths when
-    determining the target filename.
-2.  :white_check_mark: Added Paths.convert ( path, filename ) to allow for relative
-    filenames (as long as they stay inside the data directory)
+* [x] Changed testData add style to ignore relative paths when determining the target filename.
+* [x] Added Paths.convert ( path, filename ) to allow for relative filenames (as long as they stay inside the data directory)
 
 org.vfny.geoserver.global.GeoserverDataDirectory
 ================================================
@@ -231,7 +229,8 @@ GeoServerResoruceLoader
 * [x] Replace GeoserverDataDirectory.getResourceLoader () with
 GeoServerExtensions.bean (GeoServerResource)
 * [x] Feedback: Make GeoServerExtensions easier to use
-*\* Introduced GeoServerExtensionsHelper
+
+  * Introduced GeoServerExtensionsHelper
 
 GeoServerSecurityManager
 ========================
@@ -241,18 +240,19 @@ GeoServerSecurityManager
 * Transition GeoServerSecurityManager direct file access with Resource
 use where possible
 * Checklist (106 references)
-*\* SecurityManager.getSecurityRoot () - 18 items
-*\* getRoleRoot () - 14 items
-*\* getPasswordPolicyRoot - 3 items
-*\* getUserGroupRoot - 13 items
-*\* getAuthRoot - 3 items
-*\* getFilterRoot - 5 items
-*\* getRoot - 3 items
-*\* getMasterPasswordProviderRoot - 5 items
+  
+  * SecurityManager.getSecurityRoot () - 18 items
+  * getRoleRoot () - 14 items
+  * getPasswordPolicyRoot - 3 items
+  * getUserGroupRoot - 13 items
+  * getAuthRoot - 3 items
+  * getFilterRoot - 5 items
+  * getRoot - 3 items
+  * getMasterPasswordProviderRoot - 5 items
 
 File Events
 ===========
 
 * [x] Platform FileWatcher
-* [x]Security FileWatcher
+* [x] Security FileWatcher
 * [ ] :warning: GeoServerTeamplateLoader - looks to be complicated
