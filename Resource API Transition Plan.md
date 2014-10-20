@@ -11,32 +11,32 @@ Planning
 ========
 
 GeoServerResourceLoader
-* (/) Update internals of GeoServerResourceLoader
-* (/) Add Resource access methods to GeoServerResourceLoader
-* (/) Remove use of GeoServerResourceLoader search locations
+* [x] Update internals of GeoServerResourceLoader
+* [x] Add Resource access methods to GeoServerResourceLoader
+* [x] Remove use of GeoServerResourceLoader search locations
 *\* WEB\_INF/web.xml file access
 
 GeoServerDataDirectory and GeoServerSecurityManager
-* (/) Update internals of GeoServerDataDirectory
+* [x] Update internals of GeoServerDataDirectory
 *\* Already uses GeoServerResourceLoader
 *\* Update methods to use Resource internally
-* (/) Add Resource access methods to GeoServerDataDirectory
-* (/) Update internals of GeoServerSecurityManager to use Resource
+* [x] Add Resource access methods to GeoServerDataDirectory
+* [x] Update internals of GeoServerSecurityManager to use Resource
 * Add Resource access methods to GeoServerSecurityManager
 
 File interaction:
-* (/) Research
+* [x] Research
 *\* Review use org.geoserver.platform.FileWatcher
 *\* Review use org.geoserver.security.file.FileWatcher
 *\* Review GWC LockProvider
-* (/) Port LockProvider and integrate with ResourceStore
+* [x] Port LockProvider and integrate with ResourceStore
 *\* Bridge from GeoServer LockProvider to GWC LockProvider
-* (/) Port FileWatcher implementations to use events
+* [x] Port FileWatcher implementations to use events
 *\* Update internals of platform FileWatcher so subclasses continue to
 function unchanged
 *\* Update internals of security FileWatcher so subclasses continue to
 function unchanged
-* (/) Update security to use Resource and Resource events directly
+* [x] Update security to use Resource and Resource events directly
 rather than FileWatcher
 
 Update GeoServer codebase module by module
@@ -50,10 +50,10 @@ Resource
 GeoServerResourceLoader
 =======================
 
-* (/) Update internals of GeoServerResourceLoader
+* [x] Update internals of GeoServerResourceLoader
 *\* This “migrates” the codebase to use ResourceStore for lookup
-* (/) Introduce methods for Resource access
-* (/) Remove use of GeoServerResourceLoader search locations
+* [x] Introduce methods for Resource access
+* [x] Remove use of GeoServerResourceLoader search locations
 *\* GeoServerExtensions.file ( path ) provided for access to
 servletContext
 *\* Fix GeoServerJ2eeRoleService access of WEB*INF/web.xml
@@ -226,18 +226,18 @@ It is also used to resolve file references:
        entry.setValue(DataUtilities.fileToURL(fixedPath).toExternalForm());
     }
 
-* (/) Replace each reference to GeoserverDataDirectory with
+* [x] Replace each reference to GeoserverDataDirectory with
 GeoServerResoruceLoader
-* (/) Replace GeoserverDataDirectory.getResourceLoader () with
+* [x] Replace GeoserverDataDirectory.getResourceLoader () with
 GeoServerExtensions.bean (GeoServerResource)
-* (/) Feedback: Make GeoServerExtensions easier to use
+* [x] Feedback: Make GeoServerExtensions easier to use
 *\* Introduced GeoServerExtensionsHelper
 
 GeoServerSecurityManager
 ========================
 
-* (/) Update internals of GeoServerSecurityManager to use Resource
-* (/) Add Resource access methods to GeoServerSecurityManager
+* [x] Update internals of GeoServerSecurityManager to use Resource
+* [x] Add Resource access methods to GeoServerSecurityManager
 * Transition GeoServerSecurityManager direct file access with Resource
 use where possible
 * Checklist (106 references)
@@ -255,5 +255,4 @@ File Events
 
 1.  (/) Platform FileWatcher
 2.  (/) Security FileWatcher
-3.  (!) GeoServerTeamplateLoader - looks to be complicated
-
+3.  :warning: GeoServerTeamplateLoader - looks to be complicated
