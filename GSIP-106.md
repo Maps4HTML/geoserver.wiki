@@ -143,16 +143,17 @@ State here any backwards compatibility issues.
 -   file access: community modules that do not update to the new API may
     break if used on a node that has not unpacked the appropriate file.
 
-Regressions noted during [Resource API Transition Plan]:
-* Simplification: GeoServerResourceLoader search locations removed (as
+Regressions noted during [Resource-API-Transition-Plan](Resource-API-Transition-Plan):
+
+* [x] Simplification: GeoServerResourceLoader search locations removed (as
 it was only used once)
-* Regression: GeoServerJ2eeRoleService access WEB-INF/web.xml no longer
+* [x] Regression: GeoServerJ2eeRoleService access WEB-INF/web.xml no longer
 uses GeoServerResourceLoader.find (“web.xml”) due to removal of search
 locations
-* Simplification: Relative path used to unpack test resources no longer
+* [x] Simplification: Relative path used to unpack test resources no longer
 used directly as target filename (example: styles/../temperature.sld now
 unpack to styles/temperature.sld)
-* GeoServerDataDirectory findDataFile and findDataDir behaved in an
+* [x] GeoServerDataDirectory findDataFile and findDataDir behaved in an
 inconsistent fashion depending on the presence of the “data” folder.
 These methods now operate in a consistent fashion.
 
