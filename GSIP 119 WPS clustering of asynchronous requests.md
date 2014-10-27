@@ -207,7 +207,7 @@ The default implementation will be based on a ``FileSystemResourceStore`` pointi
 
 The current code already expires asynchronous process related artifacts after a configurable timeout, assuming everything is on the file system. The new version of the same will perform expiration based on the same timeout, but will clean up also the execution status storage accordingly to maintain consistency.
 
-### Tracking input decoding/output decoding
+### Tracking input decoding/output encoding
 
 The overall time spent running a process can be subdivided in three stages:
 * Decoding the inputs
