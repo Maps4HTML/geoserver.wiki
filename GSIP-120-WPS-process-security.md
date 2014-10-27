@@ -146,6 +146,8 @@ User interface wise the current list of process groups available at the end of t
 
 ![Process access table](gsip120-process-table.png)
 
+The role editor will provide auto-completion to ease correct entering of values, without disallowing quick copy and paste of role lists from one process definition to the other
+
 Feedback
 --------
 
