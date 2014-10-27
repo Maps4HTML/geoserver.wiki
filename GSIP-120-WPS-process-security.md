@@ -162,8 +162,8 @@ Voting
 
 Project Steering Committee:
 
-* Alessio Fabiani 
-* Andrea Aime 
+* Alessio Fabiani +1
+* Andrea Aime +1
 * Ben Caradoc-Davies
 * Christian Mueller
 * Gabriel Roldán
