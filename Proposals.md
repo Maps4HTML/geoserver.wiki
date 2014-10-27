@@ -3,7 +3,6 @@ Proposals Under Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 119 WPS clustering of asynchronous requests](GSIP 119 WPS clustering of asynchronous requests)
 * [GSIP 120 REST API for access control](GSIP 120 REST API for access control)
 
 Active Proposals
@@ -12,6 +11,7 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
+* [GSIP 119 WPS clustering of asynchronous requests](GSIP 119 WPS clustering of asynchronous requests)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
