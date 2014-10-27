@@ -176,4 +176,6 @@ Project Steering Committee:
 Links
 -----
 
-* [Email Discussion]()
+* [Email Discussion - 1](http://osgeo-org.1560.x6.nabble.com/Securing-WPS-processes-td5169093.html)
+* [Email Discussion - 2](http://osgeo-org.1560.x6.nabble.com/PSC-GSIP-120-WPS-process-security-td5169701.html)
+* [Jira ticket](http://jira.codehaus.org/browse/GEOS-6736)
