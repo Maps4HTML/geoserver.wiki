@@ -76,7 +76,7 @@ Configuration and GUI
 
 Currently the process availability is configured in the WPS page and stored in the WPSInfo metadata map as the ``ProcessGroupInfo`` bean:
 
-``
+````
 public interface ProcessGroupInfo extends Info, Cloneable {
 
     /**
@@ -127,20 +127,20 @@ public interface ProcessGroupInfo extends Info, Cloneable {
     ProcessGroupInfo clone();
 
 }
-``
+````
 
 We propose the following changes to this bean:
 * A list of roles that can access the factory will be attached to the group (by default, "*" will be used to signify "all users")
 * The "filtered processes" list will be replaced by a list of ``ProcessAccessInfo`` beans:
 
-``
+````
 public class ProcessAccessInfo extends Info, Cloneable {
   
    boolean isEnabled();
 
    List<String> getRoles();
 }
-``
+````
 
 User interface wise the current list of process groups available at the end of the WPS page will be moved into a *Processes* page under *Security*, and table based editing of roles will be added to the existing GUI.
 
