@@ -52,11 +52,11 @@ Detailed presentation of changes
 
 The XML format contains of a set of "rule" elements. Each rule element has an attribute "resource" describing the resource to protect. The value of the "rule" element is a comma delimited list of role names or the asterisk. The standard layer.properties encoded in XML looks like:
 
-   <?xml version="1.0" encoding="UTF-8"?>
-   <rules>
+    <?xml version="1.0" encoding="UTF-8"?>
+    <rules>
      <rule resource="*.*.r">*</rule>
      <rule resource="*.*.w">*</rule>
-   </rules>
+    </rules>
  
 The same example in JSON:
 
@@ -64,8 +64,6 @@ The same example in JSON:
     "*.*.r": "*",
     "*.*.w": "*"
     }
-
-Comments in the property files are NOT touched.
 
 ### Reading
 The rules can be read using the HTTP GET method. All rules are returned, no filter technique is applied.
@@ -78,8 +76,8 @@ Return codes:
 Rules can be added by using the HTTP POST method.
 Return codes:
 
-* 201 if all rules can be added
-* 400 if the request cannot be parsed (malformed syntax)
+* 200 if all rules can be added
+* 500 for an internal server error (e.g malformed syntax in the request body) 
 * 403 if the user has no administrative privileges.
 * 409 (conflict) if only one rule already exists, the whole transaction is aborted
 
@@ -89,7 +87,7 @@ Rules can be modified by using the HTTP PUT method. The request body contains th
 Return codes:
 
 * 200 if all rules can be modified
-* 400 if the request cannot be parsed (malformed syntax)
+* 500 for an internal server error (e.g malformed syntax in the request body) 
 * 403 if the user has no administrative privileges.
 * 409 (conflict) if only one rule does not exist, the whole transaction is aborted
 
@@ -99,7 +97,7 @@ Rules can be deleted by using the HTTP DELETE method.
 Return codes:
 
 * 200 if all rules can be deleted
-* 400 if the request cannot be parsed (malformed syntax)
+* 500 for an internal server error (e.g malformed syntax in the request body) 
 * 403 if the user has no administrative privileges.
 * 409 (conflict) if only one rule does not exist, the whole transaction is aborted
 
