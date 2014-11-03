@@ -50,14 +50,13 @@ Detailed presentation of changes
 * XML 
 * JSON
 
-There is a standardized XML format for Java property files. The standard layer.properties encoded in XML looks like:
+The XML format contains of a set of "rule" elements. Each rule element has an attribute "resource" describing the resource to protect. The value of the "rule" element is a comma delimited list of role names or the asterisk. The standard layer.properties encoded in XML looks like:
 
- 
-    <?xml version="1.0" encoding="UTF-8" ?> 
-    <properties> 
-      <entry key="*.*.r">*</entry> 
-      <entry key="*.*">*</entry> 
-    </properties> 
+   <?xml version="1.0" encoding="UTF-8"?>
+   <rules>
+     <rule resource="*.*.r">*</rule>
+     <rule resource="*.*.w">*</rule>
+   </rules>
  
 The same example in JSON:
 
