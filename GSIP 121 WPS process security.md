@@ -1,4 +1,4 @@
-GSIP 120 - WPS process security
+GSIP 121 - WPS process security
 ===============================
 
 Overview
