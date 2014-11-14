@@ -1,5 +1,5 @@
-GSIP 122 - Dismissing WPS process execution (in WPS 1.0)
-========================================================
+GSIP 122 - Dismissing WPS process execution
+===========================================
 
 Overview
 --------
