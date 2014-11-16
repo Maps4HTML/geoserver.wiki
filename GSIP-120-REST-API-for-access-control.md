@@ -91,16 +91,25 @@ Return codes:
 * 403 if the user has no administrative privileges.
 * 409 (conflict) if only one rule does not exist, the whole transaction is aborted
 
-### Deleting a set of rules
+### Deleting a specific rule
 
-Rules can be deleted by using the HTTP DELETE method.
+A rule can be deleted by using the HTTP DELETE method. The rule itself is the last part of the URI.
+
+Example: 
+/security/acl/layers/\*.\*.w
+
 Return codes:
 
-* 200 if all rules can be deleted
-* 500 for an internal server error (e.g malformed syntax in the request body) 
+* 200 if the rule was deleted
+* 500 for an internal server error 
 * 403 if the user has no administrative privileges.
-* 409 (conflict) if only one rule does not exist, the whole transaction is aborted
+* 404 If a rule does not exist. 
 
+Slashes ("/") in a rule name must be encoded with %2F. 
+
+Example for the REST rule "/**;GET"
+
+/security/acl/rest/%2F**;GET
 
 Feedback
 --------
