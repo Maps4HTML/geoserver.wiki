@@ -92,9 +92,6 @@ Backwards Compatibility
 
 No backwards compatibility issues known.
 
-Compatibility with WPS 2.0
---------------------------
-
 Voting
 ------
 
