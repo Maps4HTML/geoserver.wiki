@@ -66,7 +66,7 @@ Internal cancellation
 GeoServer runs Java processes in thread pools, and provides them a GeoTools ``ProgressListener``. 
 
 A process can be cancelled only if it actually uses the ProgressListener, and checks the ``isCancelled``method periodically, interrupting execution at once. 
-In order to stop a larger class of processes, all calls to ``progress` and ``setTaks`` will also throw an exception when the process status switches to cancelled.
+In order to stop a larger class of processes, all calls to ``progress`` and ``setTaks`` will also throw an exception when the process status switches to cancelled.
 
 Unfortunately, nothing can be done for processes that are not interacting with the ProgressListener. 
 The WPS 2.0 specification allows the server to advertise if a certain process can be dismissed or not
