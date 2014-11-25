@@ -8,7 +8,7 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 2015-02-18  | 11.5            | 2.5.5            | &nbsp;              | Maintenance
 2015-01-18  | 12.2            | 2.6.2            | &nbsp;              | Stable
 2014-12-18  | 11.4            | 2.5.4            | &nbsp;              | Maintenance
-2014-11-18  | 12.1            | 2.6.1            | &nbsp;              | Stable 
+2014-11-18  | 12.1            | 2.6.1            | Andrea and Jody     | Stable 
 2014-10-18  | 11.3            | 2.5.3            | Andrea Aime         | Maintenance 
 2014-09-18  | 12.0            | 2.6.0            | Ian Turton          | Stable 
 2014-09-03  | 12-RC2          | 2.6-RC2          | &nbsp;              | Only important/safe fixes
