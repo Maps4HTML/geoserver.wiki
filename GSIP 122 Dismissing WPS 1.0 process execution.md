@@ -97,7 +97,7 @@ Voting
 
 Project Steering Committee:
 
-* Alessio Fabiani 
+* Alessio Fabiani +1
 * Andrea Aime +1
 * Ben Caradoc-Davies
 * Christian Mueller 
@@ -106,7 +106,7 @@ Project Steering Committee:
 * Jukka Rahkonen +1 
 * Justin Deoliveira
 * Phil Scadden +1
-* Simone Giannecchini 
+* Simone Giannecchini +0
 
 Links
 -----
