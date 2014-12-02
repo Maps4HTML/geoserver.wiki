@@ -4,6 +4,7 @@ Proposals Under Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 120 REST API for access control](GSIP 120 REST API for access control)
+* [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
 
 Active Proposals
 ================
