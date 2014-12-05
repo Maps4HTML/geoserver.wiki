@@ -5,7 +5,10 @@ each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
+2015-02-18  | 13-RC2          | 2.7-RC1          | &nbsp;              |
 2015-02-18  | 11.5            | 2.5.5            | &nbsp;              | Maintenance
+2015-01-30  | 13-RC1          | 2.7-RC1          | &nbsp;              |
+2015-01-18  | 13-beta         | 2.7-beta         | Jody                | feature freeze starts
 2015-01-18  | 12.2            | 2.6.2            | Justin              | Stable
 2014-12-18  | 11.4            | 2.5.4            | Jody                | Maintenance
 2014-11-18  | 12.1            | 2.6.1            | Andrea and Jody     | Stable 
