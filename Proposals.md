@@ -4,15 +4,13 @@ Proposals Under Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 120 REST API for access control](GSIP 120 REST API for access control)
-* [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
 
 Active Proposals
 ================
-
 These proposals have been accepted, and now include a JIRA number to track their progress
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
-* [GSIP 121 WPS process security](GSIP-121)
+* [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -117,7 +115,9 @@ public release.
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 * [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
 * [GSIP 119 WPS clustering of asynchronous requests](GSIP 119 WPS clustering of asynchronous requests)
+* [GSIP 121 WPS process security](GSIP-121)
 * [GSIP 122 Dismissing WPS 1.0 process execution](GSIP 122 Dismissing WPS 1.0 process execution)
+
 
 If you get a chance please update the proposal overview excerpt to
 include a link to the public release.
