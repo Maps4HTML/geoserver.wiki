@@ -8,7 +8,7 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
-* [GSIP 120 REST API for access control](GSIP 120)
+* [GSIP 120 REST API for access control](GSIP-120)
 * [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
 * [GSIP 124 WMS WCS Relative Time Support](GSIP 123 WPS input and execution limits)
 
