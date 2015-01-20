@@ -3,12 +3,7 @@ GSIP 125 - Layer with Service Security
 
 Overview
 --------
-Motivation
-Proposal
-Backwards Compatability
-Feedback
-Voting
-Links
+Extend layer security to be service/operation specific.
 
 #### Proposed By
 
@@ -24,14 +19,14 @@ Unknown
 
 Motivation
 ----------
-At the moment the GeoServer integrated security subsystem supports both service security and per layer security, but it does not support combining the two. For example, it is not possible to specify access to a specific OWS service only for one specific layer. It is however possible to accomplish this using a third party security subsystem, but some users may wish to use the integrated security and still have this possibility.
+At the moment the GeoServer integrated security subsystem supports both service security and per layer security, but it does not support combining the two. For example, it is not possible to specify access to a specific OWS service only for one specific layer. It is currently possible to accomplish this using a third party security subsystem. However, some users may wish to continue to use the integrated security and still have some basic support for this possibility.
 
 Proposal
 --------
 The proposal is to extend the **layer security** system and leave the existing service security untouched.
 
 Access permissions to layers is currently configurable by entries in the
-GEOSERVER*DATA*DIR/security/layers.properties property file, following
+GEOSERVER*DATA*DIR/security/layers.properties property file, using
 the following syntax:
 
     namespace.layer.accessmode=ROLE_1[,ROLE_2][, ...]] 
