@@ -41,7 +41,7 @@ Note that 's' is a fixed symbol referring to a service rule. Service and operati
 
 In the absence of a service rule for a specific layer (or workspace), a more global service rule is applied. In the absence of a global service rule, access to everyone is assumed (this consistent with the existing access rules). 
 
-Note that service security specified in the GEOSERVER*DATA*DIR/security/services.properties file are applied before layer security and therefore the most restrictive rule between services.properties and layers.properties is always chosen.
+Note that service security specified in the GEOSERVER*DATA*DIR/security/services.properties file are applied before layer security and therefore which is the most restrictive of services.properties and layers.properties will decide.
 
 
 Proposal, Overlapping rules (discussion)
