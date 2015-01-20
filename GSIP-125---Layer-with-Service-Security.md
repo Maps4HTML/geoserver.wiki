@@ -76,12 +76,6 @@ Backwards Compatability
 -----------------------
 There is full backwards compatibility. All existing rules still work. Service security still works.
 
-Backwards Compatibility
------------------------
-
-The proposal has not backwards compatibility issues, the default
-layers.properties file will be empty, meaning all layers can be accessed
-by everyone.
 
 Voting
 ------
