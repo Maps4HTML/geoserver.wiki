@@ -1,5 +1,5 @@
-GSIP 123 - WPS input and execution limits
-=========================================
+GSIP 126 - Runtime ProcessParameterIO creation
+==============================================
 
 Overview
 --------
