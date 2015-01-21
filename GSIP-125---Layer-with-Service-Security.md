@@ -79,3 +79,17 @@ There is full backwards compatibility. All existing rules still work. Service se
 
 Voting
 ------
+
+
+Project Steering Committee:
+
+    Alessio Fabiani
+    Andrea Aime
+    Ben Caradoc-Davies
+    Christian Mueller
+    Gabriel Roldán
+    Jody Garnett
+    Jukka Rahkonen
+    Justin Deoliveira
+    Phil Scadden
+    Simone Giannecchini
