@@ -9,7 +9,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
 * [GSIP 120 REST API for access control](GSIP-120)
-* [GSIP 125 Layer with Service Security](GSIP-125)
+* [GSIP 125 Layer with Service Security](GSIP-125---Layer-with-Service-Security)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
