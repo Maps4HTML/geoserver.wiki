@@ -62,6 +62,9 @@ Proposal, Implementation
 ------------------------
 DataAccessRule class is extended to hold a service and operation field. The parser is updated create the more advanced rules.
 
+The geoserver admininistration UI will need to be updated accordingly.
+This means that org.geoserver.security.web.data.NewDataAccessRulePage will need to additional drop down boxes.
+
 The security check is done through the ResourceAccessManager.
 Before applying Layer Security to the SecuredCatalog, the requested service and operation are retrieved and specific action is taken based on this information.
 
