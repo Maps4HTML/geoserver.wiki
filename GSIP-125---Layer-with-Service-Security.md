@@ -20,7 +20,7 @@ Unknown
 Motivation
 ----------
 At the moment the GeoServer integrated security subsystem supports both service security and per layer security, but it does not support the combination of the two. For example, it is not possible to specify access to a specific OWS service only for one specific layer. 
-This features does already exist in the new extension geofence which offers a more advanced security subsystem that is database-driven and can be configured with a GUI and REST. 
+This feature does already exist in the new extension geofence which offers a more advanced security subsystem that is database-driven and can be configured with a GUI and REST. 
 However, some users wish to continue to use the text-based configuration files of geoserver's default integrated security system whilst still have some basic support for integrated layer/service security.
 
 Proposal
