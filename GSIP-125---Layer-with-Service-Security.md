@@ -19,7 +19,9 @@ Unknown
 
 Motivation
 ----------
-At the moment the GeoServer integrated security subsystem supports both service security and per layer security, but it does not support combining the two. For example, it is not possible to specify access to a specific OWS service only for one specific layer. It is currently possible to accomplish this using a third party security subsystem. However, some users may wish to continue to use the integrated security and still have some basic support for this possibility.
+At the moment the GeoServer integrated security subsystem supports both service security and per layer security, but it does not support the combination of the two. For example, it is not possible to specify access to a specific OWS service only for one specific layer. 
+This features does already exist in the new extension geofence which offers a more advanced security subsystem that is database-driven and can be configured with a GUI and REST. 
+However, some users wish to continue to use the text-based configuration files of geoserver's default integrated security system whilst still have some basic support for integrated layer/service security.
 
 Proposal
 --------
@@ -33,34 +35,27 @@ the following syntax:
 
 Where accessmode is 'r' (read), 'w' (write) or 'a' (admin).
 
-I propose the possibility to add an alternative type of rule to the same file, that uses the following syntax:
+We propose the possibility to extend these rules to also allow the following syntax:
    
-    namespace.layer.s.service.operation=ROLE_1[,ROLE_2][, ...]] 
+    namespace.layer.service.operation.accessmode=ROLE_1[,ROLE_2][, ...]] 
 
-Note that 's' is a fixed symbol referring to a service rule. Service and operation may be replaced by a '*' character to specify the global level (all operations / all services), the most specific rule present is always selected. 
+Service and operation may be replaced by a '*' character to specify the global level (all operations / all services), the most specific rule present is always selected. In the absence of a service rule for a specific layer (or workspace), a more global service rule is applied. In the absence of a global service rule, access to everyone is assumed (this consistent with the existing access rules).
 
-In the absence of a service rule for a specific layer (or workspace), a more global service rule is applied. In the absence of a global service rule, access to everyone is assumed (this consistent with the existing access rules). 
+As is already the case in the layer security configuration file now, if one starts with *, everything after it must be a * too, as the authorization subsystem is hierarchical it would not be able to match a rule such as:
+*.*.wms.GetMap.r=ROLE_WHATHEVER
 
-Note that service security specified in the GEOSERVER*DATA*DIR/security/services.properties file are applied before layer security and therefore which is the most restrictive of services.properties and layers.properties will decide.
+Note that in the new system, the old syntax 
+     namespace.layer.accessmode=ROLE_WHATHEVER
+becomes a shorter way to write to the equivalent rule
+     namespace.layer.*.*.accessmode=ROLE_WHATHEVER
 
+These two rules will internally be represented as equivalent and the existing restriction on duplicate rules disallows them from being used in the same configuration.
 
-Proposal, Overlapping rules (discussion)
------------------------------------------
-'s' and 'r'/'w' rules for the same layer overlap with each other. There is no interference between 's' rules and admin access per se, except that 'a' implicitly allows 'r' and 'w'.
-
-I see three possible solutions to this problem: 
-
-* The most restrictive approach. This means in practice that if a user has access to a service overlapping 'r' and 'w' rules still apply for this service (which may still prevent him/her to use the service); but if a service rule does not allow this user access he/she cannot either read or write through this service.
-
-* The least restrictive approach. This means in practice that if a user has access to a service overlapping 'r' and 'w' do not apply for this service, he/she can both read and write through this service; but if a service rule does not allow this user access, existing 'r' and 'w' rules may still override that.
-
-* Service rules cancel out all access mode rules. This means in practice that if a user has access to a service he/she can both read and write through this service irrespective of any r/w rules; and if a service rule does not allow this user access he/she cannot either read or write through this service irrespective of any r/w rules.
-
-The benefit of the second option is that it is in line with the relationship between 'a' and 'r'/'w' in which the least restrictive rule is also chosen. In fact, if we do not take this option the relationship between 'a', 'r'/'w' and 's' becomes rather complicated. For example: we wish to use a service to read a layer. 'a' overrides 'r' in allowing the access, but 's' overrides 'a' in not allowing the service.
+Global service security rules can still be specified in the GEOSERVER*DATA*DIR/security/services.properties. They are applied even before layer security; therefore it is the case that between services.properties and layers.properties it is the most restrictive rule that will determine access at any time.
 
 Proposal, Implementation
 ------------------------
-Apart from the current DataAccessRule class (which will remain to operate as previously), there will be a new class ServiceDataAccessRule with a common parent AbstractDataAccessRule. The parser is updated to produce both kinds of data access rules.
+DataAccessRule class is extended to hold a service and operation field. The parser is updated create the more advanced rules.
 
 The security check is done through the ResourceAccessManager.
 Before applying Layer Security to the SecuredCatalog, the requested service and operation are retrieved and specific action is taken based on this information.
@@ -74,7 +69,7 @@ have a problem with the proposal.
 
 Backwards Compatability
 -----------------------
-There is full backwards compatibility. All existing rules still work. Service security still works.
+There is full backwards compatibility. All existing rules still work with the old syntax. Service security still works.
 
 
 Voting
