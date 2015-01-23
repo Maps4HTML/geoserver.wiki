@@ -42,6 +42,7 @@ We propose the possibility to extend these rules to also allow the following syn
 Service and operation may be replaced by a '\*' character to specify the global level (all operations / all services), the most specific rule present is always selected. As is already the case in the layer security configuration file now, if one starts with '\*', everything after it must be a '\*' too, as the authorization subsystem is hierarchical it would not be able to match a rule such as:
 
     *.*.wms.GetMap.r=ROLE_WHATHEVER
+    topp.*.wfs.*.r=ROLE_WHATHEVER
 
 In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules (this consistent with the existing access rules).
 
@@ -49,7 +50,7 @@ Note that in the new system, the old syntax
 
      namespace.layer.accessmode=ROLE_WHATHEVER
 
-becomes a shorter way to write to the equivalent rule
+becomes a shorter way to write the equivalent rule
 
      namespace.layer.*.*.accessmode=ROLE_WHATHEVER
 
