@@ -95,7 +95,7 @@ securetreeleaf extends securetreenode {
 }
 
 
-Only leafs of the tree would contain authorization data and the rule *.*.*.* would be in the leaf of the path
+Only leafs of the tree would contain authorization data and the rule '*.*.*.*' would be in the leaf of the path
 any->any->any->any.
 
 The method findDeepestNode would only need a minor change:
