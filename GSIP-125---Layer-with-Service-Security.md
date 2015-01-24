@@ -39,12 +39,24 @@ We propose the possibility to extend these rules to also allow the following syn
    
     namespace.layer.service.operation.accessmode=ROLE_1[,ROLE_2][, ...]] 
 
-Service and operation may be replaced by a '\*' character to specify the global level (all operations / all services), the most specific rule present is always selected. As is already the case in the layer security configuration file now, if one starts with '\*', everything after it must be a '\*' too, as the authorization subsystem is hierarchical it would not be able to match a rule such as:
+Service and operation may be replaced by a '\*' character to specify the global level (all operations / all services).  
 
-    *.*.wms.GetMap.r=ROLE_WHATHEVER
+Contrary to the current restrictions, it will become possible to allow a '\*' to be followed by parts that are not '\*', it would thus be able to match rules such as:
+
+    topp.*.wms.GetMap.r=ROLE_WHATHEVER
     topp.*.wfs.*.r=ROLE_WHATHEVER
 
-In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules (this consistent with the existing access rules).
+In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules (this consistent with the existing access rules). The most specific rule is selected following the path from left to right. This means that
+
+   workspace.layer.*.*
+
+takes preference over
+
+   workspace.*.service.operation.
+
+even though the second rule looks more specific. Specificity earlier in the path takes preference over specifity later in the path.
+
+
 
 Note that in the new system, the old syntax 
 
@@ -61,6 +73,33 @@ Global service security rules can still be specified in the GEOSERVER*DATA*DIR/s
 Proposal, Implementation
 ------------------------
 DataAccessRule class is extended to hold a service and operation field. The parser is updated create the more advanced rules.
+
+Currently the data structure of the securetreenode is as follows:
+
+securetreenode {
+     map<string, securetreenode> children;
+     authorization_data;
+}
+
+
+This would be changed into
+
+securetreenode {
+     map<string, securetreenode> children;
+     securetreenode any;
+}
+
+securetreeleaf extends securetreenode {
+     authorization_data;
+}
+
+
+Only leafs of the tree would contain authorization data and the rule *.*.*.* would be in the leaf of the path
+any->any->any->any.
+
+The method findDeepestNode would only need a minor change:
+    in case of not finding a child: instead of stopping at that node (as 
+it does now), it will now follow the "any" node.
 
 The geoserver admininistration UI will need to be updated accordingly.
 This means that org.geoserver.security.web.data.NewDataAccessRulePage will need two additional drop down boxes.
