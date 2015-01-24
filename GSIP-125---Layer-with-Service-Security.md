@@ -46,16 +46,17 @@ Contrary to the current restrictions, it will become possible to allow a '\*' to
     topp.*.wms.GetMap.r=ROLE_WHATHEVER
     topp.*.wfs.*.r=ROLE_WHATHEVER
 
-In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules (this consistent with the existing access rules). The most specific rule is selected following the path from left to right. This means that
+In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules. This is completely consistent with the existing access rules. The most specific rule is thus always selected, but specificity earlier in the path takes preference over specifity later in the path.
 
-   workspace.layer.*.*
+This means that
+
+    workspace.layer.*.*
 
 takes preference over
 
-   workspace.*.service.operation.
+    workspace.*.service.operation.
 
-even though the second rule looks more specific. Specificity earlier in the path takes preference over specifity later in the path.
-
+even though the second rule looks more specific. 
 
 
 Note that in the new system, the old syntax 
@@ -116,7 +117,7 @@ have a problem with the proposal.
 
 Backwards Compatability
 -----------------------
-There is full backwards compatibility. All existing rules still work with the old syntax. Service security still works.
+There is full backwards compatibility. All existing rules still work with the old syntax. The internal hierarchical structure of the rule system is preserved. Service security still works.
 
 
 Voting
