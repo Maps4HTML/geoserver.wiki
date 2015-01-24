@@ -95,12 +95,10 @@ securetreeleaf extends securetreenode {
 }
 
 
-Only leafs of the tree would contain authorization data and the rule '*.*.*.*' would be in the leaf of the path
-any->any->any->any.
+Only leafs of the tree would contain authorization data and the rule '\*.\*.\*.\*' would be in the leaf of the tree path 'any->any->any->any'.
 
 The method findDeepestNode would only need a minor change:
-    in case of not finding a child: instead of stopping at that node (as 
-it does now), it will now follow the "any" node.
+    in case of not finding a child: instead of stopping at that node (as it does now), it will now follow the "any" node.
 
 The geoserver admininistration UI will need to be updated accordingly.
 This means that org.geoserver.security.web.data.NewDataAccessRulePage will need two additional drop down boxes.
