@@ -46,7 +46,7 @@ Contrary to the current restrictions, it will become possible to allow a '\*' to
     topp.*.wms.GetMap.r=ROLE_WHATHEVER
     topp.*.wfs.*.r=ROLE_WHATHEVER
 
-In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules. This is completely consistent with the existing access rules. The most specific rule is thus always selected, but specificity earlier in the path takes preference over specifity later in the path.
+In the absence of a rule for a specific service and operation, the global service rule is applied for that service. In the absence of a global service rule, we fall back on to non-service rules. This is completely consistent with the existing access rules order of preference. The most specific rule is thus always selected, but specificity earlier in the path takes preference over specifity later in the path.
 
 This means that
 
