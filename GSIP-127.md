@@ -63,7 +63,7 @@ As an example Naming.alternatives( "foo::bar", Context.STYLE ) returns a list of
 * Name("foo__bar"): reference to the global style with the "safe" version of the "foo::bar" name
 * Name("foo::bar"): reference to the global style with the previously supported "foo::bar" name
 
-Where Naming.safe( "foo::bar", Context.STYLE ) returns "foo__bar". Validating "foo::bar" provides the warning that "The use of : is used by WMS GET to refer to a workspace style. This name will be represented as foo__bar during
+Where Naming.safe( "foo::bar", Context.STYLE ) returns "foo__bar". Validating "foo::bar" provides the warning that "The use of : is used to indicate a workspace style".
 
 In a similar fashion:
 
