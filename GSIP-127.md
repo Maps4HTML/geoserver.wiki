@@ -101,4 +101,5 @@ Committers:
 Links
 -----
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-113-ResourceAccessManager-to-Build-Security-Filter-tt5135281.html)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Regression-in-2-7-x-valid-coverage-names-are-rejected-because-not-valid-xml-names-tt5183102.html)
+* http://jira.codehaus.org/browse/GEOS-6811
