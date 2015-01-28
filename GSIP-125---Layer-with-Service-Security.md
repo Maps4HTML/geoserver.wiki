@@ -20,7 +20,9 @@ Unknown
 Motivation
 ----------
 At the moment the GeoServer integrated security subsystem supports both service security and per layer security, but it does not support the combination of the two. For example, it is not possible to specify access to a specific OWS service only for one specific layer. 
-This feature does already exist in the new extension geofence which offers a more advanced security subsystem that is database-driven and can be configured with a GUI and REST. 
+
+This feature does already exist in the new extension geofence (which offers a more advanced security subsystem that is database-driven and can be configured with a GUI and REST). 
+
 However, some users wish to continue to use the text-based configuration files of geoserver's default integrated security system whilst still have some basic support for integrated layer/service security.
 
 Proposal
@@ -28,7 +30,7 @@ Proposal
 The proposal is to extend the **layer security** system and leave the existing service security untouched.
 
 Access permissions to layers is currently configurable by entries in the
-GEOSERVER*DATA*DIR/security/layers.properties property file, using
+GEOSERVER_DATA_DIR/security/layers.properties property file, using
 the following syntax:
 
     namespace.layer.accessmode=ROLE_1[,ROLE_2][, ...]] 
@@ -69,7 +71,7 @@ becomes a shorter way to write the equivalent rule
 
 These two rules will internally be represented as equivalent and the existing restriction on duplicate rules disallows them from being used in the same configuration.
 
-Global service security rules can still be specified in the GEOSERVER*DATA*DIR/security/services.properties. They are applied even before layer security; therefore it is the case that between services.properties and layers.properties it is the most restrictive rule that will determine access at any time.
+Global service security rules can still be specified in the GEOSERVER_DATA_DIR/security/services.properties. They are applied even before layer security; therefore it is the case that between services.properties and layers.properties it is the most restrictive rule that will determine access at any time.
 
 Proposal, Implementation
 ------------------------
