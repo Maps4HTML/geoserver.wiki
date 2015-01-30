@@ -86,6 +86,11 @@ enum NameValidation {
 
 The bulk of the work will be introducing the use of this class where names are used.
 
+* REST API
+* OGC Services: WMS, WFS, WCS
+* UI Forms
+* Catalog Migration
+
 Feedback
 --------
 
