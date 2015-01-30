@@ -40,7 +40,7 @@ Proposal
 Introduction of a Naming utility class:
 
 ```
-enum NameContext {
+enum NameValidation {
    STYLE, WORKSPACE, WMS_LAYER, WCS_COVERAGE, WFS_FEATURE_TYPE;
    
    /**
@@ -68,17 +68,17 @@ Example NameContext.STYLE.migrate( "foo::bar" ) returns "foo__bar":
 ** REST API clients would be expected to use the now fixed name
 ** WMS clients requesting the style "foo::bar" will receive a warning (the name is not valid), a catalog lookup will be attempted with the migrated name. This will easy client migration issues (while introducing the possibility of the wrong style being retrieved).
 
-Example NameContext.STYLE.validate( "$$$" ) returns "Invalid name for WMS style".
+Example NameValidation.STYLE.validate( "$$$" ) returns "Invalid name for WMS style".
 
-Example NameContext.STYLE.recommended( "foo" ) used when generating an initial style name (from GUI or importer).
+Example NameValidation.STYLE.recommended( "foo" ) used when generating an initial style name (from GUI or importer).
 
-Example NamedContext.WORKSPACE.validate("The Past Through Tomorrow") returns ("Workspace names are limited to 15 characters", "Workspace names may not contain whitespace").
+Example NameValidation.WORKSPACE.validate("The Past Through Tomorrow") returns ("Workspace names are limited to 15 characters", "Workspace names may not contain whitespace").
 
-Example NamedContext.WFS.recommend( "13A" ) generates "_13A" for use as a default FeatureType name when publishing a shapefile "13A.shp".
+Example NameValidation.WFS.recommend( "13A" ) generates "_13A" for use as a default FeatureType name when publishing a shapefile "13A.shp".
 
-Example NamedContext.WFS.validate( "13A" ) generates ("Invalid name for use with XML formats").
+Example NameValidation.WFS.validate( "13A" ) generates ("Invalid name for use with XML formats").
  
-Example NamedContext.WCS.validate( "13A" ) generates an empty list (as the name is valid).
+Example NameValidation.WCS.validate( "13A" ) generates an empty list (as the name is valid).
 
 {panel}
 What about confusion between workspace style and a style with ":" in it?
@@ -88,8 +88,7 @@ The one report we have of this issue used "::" to seperate out "tags" for a styl
 We may need to, as a temporary measure, introduce additional catalog lookups controlled by a -D flag.
 {panel}
 
-The bulk of the work will be introducing the use of this class where names are used:
-
+The bulk of the work will be introducing the use of this class where names are used.
 
 Feedback
 --------
