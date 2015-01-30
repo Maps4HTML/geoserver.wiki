@@ -24,8 +24,7 @@ This proposal is for GeoServer 2.7.x and back ported to 2.6.x as a bug fix.
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-
-Deferred
+* [x] Deferred
 
 Motivation
 ----------
