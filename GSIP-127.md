@@ -63,12 +63,12 @@ enum NameValidation {
 ```
 
 * NameContext.STYLE.migrate( "foo::bar" ) returns "foo__bar":
+ 
+  * During catalog load this is used to fix up filenames and style references as required (introducing a number to prevent a name collision as needed).
 
-** During catalog load this is used to fix up filenames and style references as required (introducing a number to prevent a name collision as needed).
-
-** REST API clients would be expected to use the now fixed name
-
-** WMS clients requesting the style "foo::bar" will receive a warning (the name is not valid), a catalog lookup will be attempted with the migrated name. This will easy client migration issues (while introducing the possibility of the wrong style being retrieved).
+  * REST API clients would be expected to use the now fixed name
+  
+  * WMS clients requesting the style "foo::bar" will receive a warning (the name is not valid), a catalog lookup will be attempted with the migrated name. This will ease client migration (while introducing the possibility of the wrong style being retrieved).
 
 * NameValidation.STYLE.validate( "$$$" ) returns "Invalid name for WMS style".
 
