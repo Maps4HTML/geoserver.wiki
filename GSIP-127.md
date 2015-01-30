@@ -1,5 +1,5 @@
-GSIP 127 - Adapt Catalog Names
-===============================
+GSIP 127 - Name Validation / Migration
+======================================
 
 Overview
 --------
