@@ -134,3 +134,34 @@ Links
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Regression-in-2-7-x-valid-coverage-names-are-rejected-because-not-valid-xml-names-tt5183102.html)
 * http://jira.codehaus.org/browse/GEOS-6811
+
+Related tickets:
+http://jira.codehaus.org/browse/GEOS-3132
+http://jira.codehaus.org/browse/GEOS-3243
+http://jira.codehaus.org/browse/GEOS-3267
+http://jira.codehaus.org/browse/GEOS-3351
+http://jira.codehaus.org/browse/GEOS-3442
+http://jira.codehaus.org/browse/GEOS-3443
+http://jira.codehaus.org/browse/GEOS-3918
+http://jira.codehaus.org/browse/GEOS-3948
+http://jira.codehaus.org/browse/GEOS-4339
+http://jira.codehaus.org/browse/GEOS-4348
+http://jira.codehaus.org/browse/GEOS-4626
+http://jira.codehaus.org/browse/GEOS-4754
+http://jira.codehaus.org/browse/GEOS-5057
+http://jira.codehaus.org/browse/GEOS-5058
+http://jira.codehaus.org/browse/GEOS-5108
+http://jira.codehaus.org/browse/GEOS-5192
+http://jira.codehaus.org/browse/GEOS-5323
+http://jira.codehaus.org/browse/GEOS-5356
+http://jira.codehaus.org/browse/GEOS-5605
+http://jira.codehaus.org/browse/GEOS-5873
+http://jira.codehaus.org/browse/GEOS-5950
+http://jira.codehaus.org/browse/GEOS-6073
+http://jira.codehaus.org/browse/GEOS-6108
+http://jira.codehaus.org/browse/GEOS-6255
+http://jira.codehaus.org/browse/GEOS-6571
+http://jira.codehaus.org/browse/GEOS-6606
+http://jira.codehaus.org/browse/GEOS-6722
+http://jira.codehaus.org/browse/GEOS-6740
+http://jira.codehaus.org/browse/GEOS-6811
