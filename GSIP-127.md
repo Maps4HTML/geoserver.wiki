@@ -70,6 +70,8 @@ enum NameValidation {
   
   * WMS clients requesting the style "foo::bar" will receive a warning (the name is not valid), a catalog lookup will be attempted with the migrated name. This will ease client migration (while introducing the possibility of the wrong style being retrieved).
 
+  * What about confusion between workspace style and a style with ":" in it? The one report we have of this issue used "::" to seperate out "tags" for a style. The use of the migrate method above should allow them to recover. We may need to, as a temporary measure, introduce additional catalog lookups controlled by a -D flag.
+
 * NameValidation.STYLE.validate( "$$$" ) returns "Invalid name for WMS style".
 
 * NameValidation.STYLE.recommended( "foo" ) used when generating an initial style name (from GUI or importer).
@@ -81,14 +83,6 @@ enum NameValidation {
 * NameValidation.WFS.validate( "13A" ) generates ("Invalid name for use with XML formats").
  
 * NameValidation.WCS.validate( "13A" ) generates an empty list (as the name is valid).
-
-{panel}
-What about confusion between workspace style and a style with ":" in it?
-
-The one report we have of this issue used "::" to seperate out "tags" for a style. The use of the migrate method above should allow them to recover.
-
-We may need to, as a temporary measure, introduce additional catalog lookups controlled by a -D flag.
-{panel}
 
 The bulk of the work will be introducing the use of this class where names are used.
 
