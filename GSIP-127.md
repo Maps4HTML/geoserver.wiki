@@ -1,10 +1,14 @@
-GSIP 127 - Name Validation / Migration
-======================================
+GSIP 127 - Name Validation / Disable
+====================================
 
 Overview
 --------
 
-Propose the creation of a Naming class to capture the naming restrictions our different protocols operate under. This utility class can be used to translate from our internal "catalog names" into a string suitable for use with each protocol.
+Propose the creation of a Naming class to capture the naming restrictions our different protocols operate under.
+
+This utility class can be used to recognize when a name won't work for a specific protocol and a) disable the functionality (for cases like XML encoding) or provide a warning (for cases like style lookup).
+
+Fixing up these warnings is left as a matter for the system administrator.
 
 #### Proposed By
 
@@ -29,9 +33,8 @@ Motivation
 This proposal comes out of issues reported again 2.7-beta:
 
 * Users have created "styles" that do not match our filename restrictions
-* WCS coverages are commonly start with a number, this is different from WFS where featureTypes are restricted to be XML safe
+* WCS coverages commonly start with a number, while WFS where featureTypes which are required to be NCNAME and may not start with a number
 * The REST API and User Interface do not consistently validate names when creating and editing
-* Updating: When introducing a new naming restriction GeoServer should be in position to migrate configuration (or at least provide warnings) 
 * Clients written against the previous naming restrictions should continue to function (although perhaps with warnings)
 
 Proposal
@@ -44,8 +47,7 @@ enum NameValidation {
    STYLE, WORKSPACE, WMS_LAYER, WCS_COVERAGE, WFS_FEATURE_TYPE;
    
    /**
-    * Recommended name, safe for use in the provided context.
-    * Used to generate a default name.
+    * Used to generate a default name from a native name.
     */
    Name recommended( String nativeName );
 
@@ -53,43 +55,20 @@ enum NameValidation {
     * List of warnings, if any, for using the provided name.
     */
    List<String> validate( String name );
-
-   /**
-    * Used during catalog load to migrate invalid names.
-    * Can be used as a fallback for catalog lookup to ease client migration.
-    */
-   Name migrate( String name );
 }
 ```
 
-* NameContext.STYLE.migrate( "foo::bar" ) returns "foo__bar":
- 
-  * During catalog load this is used to fix up filenames and style references as required (introducing a number to prevent a name collision as needed).
-
-  * REST API clients would be expected to use the now fixed name
-  
-  * WMS clients requesting the style "foo::bar" will receive a warning (the name is not valid), a catalog lookup will be attempted with the migrated name. This will ease client migration (while introducing the possibility of the wrong style being retrieved).
-
-  * What about confusion between workspace style and a style with ":" in it? The one report we have of this issue used "::" to seperate out "tags" for a style. The use of the migrate method above should allow them to recover. We may need to, as a temporary measure, introduce additional catalog lookups controlled by a -D flag.
-
-* NameValidation.STYLE.validate( "$$$" ) returns "Invalid name for WMS style".
+* NameValidation.STYLE.validate( "$foo" ) returns "Invalid name for WMS style".
 
 * NameValidation.STYLE.recommended( "foo" ) used when generating an initial style name (from GUI or importer).
 
 * NameValidation.WORKSPACE.validate("The Past Through Tomorrow") returns ("Workspace names are limited to 15 characters", "Workspace names may not contain whitespace").
 
-* NameValidation.WFS.recommend( "13A" ) generates "_13A" for use as a default FeatureType name when publishing a shapefile "13A.shp".
+* NameValidation.WFS.recommend( "13A" ) generates "_13A" for use when importing a shapefile "13A.shp".
 
-* NameValidation.WFS.validate( "13A" ) generates ("Invalid name for use with XML formats").
+* NameValidation.WFS.validate( "13A" ) generates ("Invalid name for use with XML formats"). The recommend method can be used to provide a suggested fix.
  
 * NameValidation.WCS.validate( "13A" ) generates an empty list (as the name is valid).
-
-The bulk of the work will be introducing the use of this class where names are used.
-
-* REST API
-* OGC Services: WMS, WFS, WCS
-* UI Forms
-* Catalog Migration
 
 Feedback
 --------
@@ -100,10 +79,10 @@ Jukka has noticed a number of issues around naming limitations in the REST API.
 
 David Winslow disliked the complexity of search the catalog with a range of "fixed names". I have attempted to simplify above.
 
+Andrea strongly disliked the idea of configuration migration and argued in favour of allowing names compatible with only WMS (disabling those layers for WFS).
+
 Backwards Compatibility
 -----------------------
-
-This fix does not effect backwards compatibility (although the configuration on disk will change the resulting catalog data structures are not modified).
 
 This fix will introduce warnings for existing clients that have hard coded invalid style names (example "foo::bar").
 
