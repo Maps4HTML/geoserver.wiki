@@ -107,6 +107,8 @@ This fix does not effect backwards compatibility (although the configuration on 
 
 This fix will introduce warnings for existing clients that have hard coded invalid style names (example "foo::bar").
 
+When names are migrated proper event notification will need to be sent out so GWC can destroy the prior cache (recorded on disk using a hash of layer, style and rendering parameters).
+
 Voting
 ------
 
