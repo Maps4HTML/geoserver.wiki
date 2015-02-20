@@ -4,6 +4,7 @@ Contents:
 
 * [Proposals](Proposals)
 * [CITE Sprint](CITE Sprint)
+* [GSOC Ideas](GSOC Ideas)
 
 ## Wiki Tips and Instructions
 
