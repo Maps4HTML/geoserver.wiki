@@ -23,5 +23,20 @@ Previous experience has shown this work requires a balance of technical and comm
 
 ### Vector Math Performance
 
-Here is an interesting 
+Here is an interesting project (requiring working with the GeoTools and GeoServer codebase). The map making requires a lot of use of matrix algebra - we have traditionally used the *vecmath* project provided as part of Java 3D. 
 
+The license for this library requires it be distributed as part of Java 3D (and not on its own) so we should make make plans to find a replacement. The good news is there are lots of options (that perform better).
+
+Research indicates the following methods are used:
+
+- GMatrix.invert() - called by AdvancedAffineBuilder, BursaWolfTransformBuilderm ProjectiveTransformBuilder
+- GMatrix.mul(GMatrix) called by BursaWolfTransformBuilder, GeneralMatrix
+- GMatrix.mul(GMatrix,GMatrix) called by AdvancedAffineBuilder, BursaWolfTransformBuilder, ProjectiveTransformBuilder, ConcatenatedTransform
+- GMatrix.negate() called by AdvancedAffineBuilder, BursaWolfTransformBuilder
+- GMatrix.sub(GMatrix) called by MathTransformBuilderTest
+- GMatrix.sub(GMatrix,GMatrix) called by AdvancedAffineBuilder, BursaWolfTransformBuilder
+- GMatrix.transform() called by AdvancedAffineBuilder, BursaWolfTransformBuilder, ProjectiveTransformBuilder 
+
+While this does not represent heavy matrix use, the resulting code is performance critical.
+
+Initial discussion indicates that https://code.google.com/p/efficient-java-matrix-library/ is recommended.
