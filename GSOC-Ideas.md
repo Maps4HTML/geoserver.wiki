@@ -4,7 +4,7 @@ The GeoServer project is Java based, making extensive use of Maven for its build
 
 Past experience has shown that communication is a key success factor for GSOC participation. Successful applicants will have demonstrated the ability to communicate in public by introducing themselves on the mailing list. You can use this as an opportunity to ask questions or collect feedback on your proposal.
 
-## 2015 Ideas for GeoServer and GeoTools
+## 2015 GeoServer Ideas
 
 ### GeoServer User Interface Upgrade
 
@@ -20,6 +20,8 @@ The user interface has also grown organically over time - here are some ideas fo
 GeoServer uses these CITE Team engine for external black box testing. The CITE Team engine project is open source (and is based on XML technologies). There is an opportunity to update GeoServer to use the latest CITE Team Engine (provided by the OGC industry standards group).
 
 Previous experience has shown this work requires a balance of technical and communication skills. The opportunity to collaborate with the OGC should provide a range of industry connections.
+
+## 2015 GeoTools Ideas
 
 ### Vector Math Performance
 
