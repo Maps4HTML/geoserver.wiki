@@ -80,6 +80,24 @@ David Winslow disliked the complexity of search the catalog with a range of "fix
 
 Andrea strongly disliked the idea of configuration migration and argued in favour of allowing names compatible with only WMS (disabling those layers for WFS).
 
+The initial pull request (https://github.com/geoserver/geoserver/pull/933) has been withdrawn.
+
+A second pull request (https://github.com/geoserver/geoserver/pull/960) just focuses on allowing a wider range of characters.
+
+Clarification based on discussion:
+````
+We are trying to solve a regression in the catalog introduced by GeoServer 2.6.
+Filenames for styles that used to be valid (example "foo::bar") are no longer
+valid due to the file name checking performed by ResourceStore and friends.
+
+Fixing this issue is in three parts:
+
+* Ensure the GeoServer 2.5.x catalog can load (even with warnings)
+* Provide a mechanism to fix the file names (either manual or automatic)
+* Allow clients that were developed with the invalid names to continue to
+  function (while they transition over to the new names)
+````
+
 Backwards Compatibility
 -----------------------
 
@@ -111,6 +129,7 @@ Links
 -----
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Regression-in-2-7-x-valid-coverage-names-are-rejected-because-not-valid-xml-names-tt5183102.html)
+* 
 * http://jira.codehaus.org/browse/GEOS-6811
 
 Related tickets:
