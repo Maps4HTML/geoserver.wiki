@@ -51,6 +51,8 @@ public interface JAIEXTInfo extends Serializable, Cloneable {
     Set<String> getJAIEXTOperations();
     void setJAIEXTOperations(Set<String> operations);
 ````
+### Modification on the JAIInitializer
+Since new JAI-EXT operations are present, **JAIInitializer** class must be able to handle which JAI-EXT operations must be registered based on the definitions stored in the **JAIEXTInfo** class. Those definitions will be depersisted from the *global.xml* file in the *GEOSERVER_DATA_DIRECTORY*.  
 
 ### Creation of a new Panel in the JAI Page
 A new panel will be added to the JAI Page. This panel will allow users to choose if an operation must be done using JAI or JAI-EXT.
