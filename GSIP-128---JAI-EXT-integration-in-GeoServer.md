@@ -26,7 +26,7 @@ Motivation
 
 Proposal
 --------
-This proposal has been written as the GeoServer counterpart of the GeoTools related proposal[1]. Below will be described the main changes to the GeoServer code which will be done with this proposal.
+This proposal has been written as the GeoServer counterpart of the GeoTools related proposal[1]. Below the main changes to the GeoServer code which will be done with this proposal will be described.
 
 ### Modification of the JAIInfo class
 
@@ -78,6 +78,7 @@ Feedback
 
 Backwards Compatibility
 -----------------------
+The only backward incompatibility present is the **JAIInfo** interface change which is reflected in the related *global.xml* file. Any attempt to parse this new version of the XML file will result in an exception.
 
 Voting
 ------
