@@ -12,12 +12,17 @@ Jody Garnett
 
 #### Assigned to Release
 
-The release that this proposal will be implemented for 2.6.
+The release that this proposal will be implemented for 2.8.
 
 #### State
 
-Choose one of: **Under Discussion**, In Progress, Completed, Rejected,
-Deferred
+Choose one of:
+
+* [ ] Under Discussion
+* [x] In Progress
+* [ ] Completed
+* [ ] Rejected,
+* [ ] Deferred
 
 Motivation
 ----------
@@ -97,6 +102,7 @@ This is just an initial cleanup, there are opportunities for further
 simplification not covered by this proposal.
 
 Notes:
+
 * Use of a placeholder LegendRequest provided to allow for
 GetLegendGraphics code to preview Style
 * Single “layer” methods, such as setStyle above, were marked as
@@ -124,16 +130,16 @@ terms of List<LegendRequest>).
 Voting
 ------
 
-Alessio Fabiani: 
-Andrea Aime: 
-Ben Caradoc Davies: +1
-Christian Mueller:
-Gabriel Roldan: +1
-Jody Garnett: +1
-Jukka Rahkonen: +0
-Justin Deoliveira:
-Phil Scadden: 
-Simone Giannecchini: +0
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc Davies: +1
+* Christian Mueller:
+* Gabriel Roldan: +1
+* Jody Garnett: +1
+* Jukka Rahkonen: +0
+* Justin Deoliveira:
+* Phil Scadden: 
+* Simone Giannecchini: +0
 
 Links
 -----
@@ -157,4 +163,3 @@ Previous:
 -   [Email
     Discussion](http://osgeo-org.1560.x6.nabble.com/Style-with-pre-rendered-legend-td5090799.html)
     style with pre-rendered legend discussion
-
