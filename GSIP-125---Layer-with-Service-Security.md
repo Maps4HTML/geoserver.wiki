@@ -110,9 +110,7 @@ Before applying Layer Security to the SecuredCatalog, the requested service and 
 
 Feedback
 --------
-
-This section should contain feedback provided by PSC members who may
-have a problem with the proposal.
+The proposal was rejected because of the priority system.
 
 
 Backwards Compatability
