@@ -10,7 +10,7 @@ Christian Mueller
 
 #### Assigned to Release
 
-GeoServer 2.7.0
+GeoServer 2.8.0
 
 #### State
 
@@ -74,11 +74,13 @@ The XML format for the catalog mode:
 
 The JSON format for the catalog mode:
 
-{"mode":"HIDE"}
+{
+  "mode":"HIDE"
+}
 
 ### Reading the catalog mode
 
-The rules can be read using the HTTP GET method
+The catalog mode can be read using the HTTP GET method
 Return codes:
 
 * 200 if the request is ok
@@ -86,7 +88,8 @@ Return codes:
 
 ### Setting the catalog mode
 
-The catalog mode is set using the HTTP PUT method. Valid modes are HIDE,MIXED and CHALLENGE
+The catalog mode is set using the HTTP PUT method. Valid modes are HIDE,MIXED and CHALLENGE.
+Return codes:
 
 * 200 if the request is ok
 * 403 if the user has no administrative privileges.
