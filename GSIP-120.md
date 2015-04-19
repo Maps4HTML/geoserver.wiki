@@ -68,15 +68,15 @@ The same example in JSON:
 
 The XML format for the catalog mode:
 
-<catalog>
-  <mode>HIDE</mode>
-</catalog>
+   <catalog>
+     <mode>HIDE</mode>
+   </catalog>
 
 The JSON format for the catalog mode:
 
-{
-  "mode":"HIDE"
-}
+   {
+     "mode":"HIDE"
+   }
 
 ### Reading the catalog mode
 
