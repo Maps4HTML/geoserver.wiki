@@ -14,8 +14,8 @@ GeoServer 2.7.0
 
 #### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -41,6 +41,7 @@ Detailed presentation of changes
 
 ### URIs
 
+* /security/acl/catalog
 * /security/acl/layers
 * /security/acl/services
 * /security/acl/rest
@@ -64,6 +65,33 @@ The same example in JSON:
     "*.*.r": "*",
     "*.*.w": "*"
     }
+
+The XML format for the catalog mode:
+
+<catalog>
+  <mode>HIDE</mode>
+</catalog>
+
+The JSON format for the catalog mode:
+
+{"mode":"HIDE"}
+
+### Reading the catalog mode
+
+The rules can be read using the HTTP GET method
+Return codes:
+
+* 200 if the request is ok
+* 403 if the user has no administrative privileges.
+
+### Setting the catalog mode
+
+The catalog mode is set using the HTTP PUT method. Valid modes are HIDE,MIXED and CHALLENGE
+
+* 200 if the request is ok
+* 403 if the user has no administrative privileges.
+* 404 if the request body is malformed
+* 422 for an invalid mode
 
 ### Reading
 The rules can be read using the HTTP GET method. All rules are returned, no filter technique is applied.
@@ -139,5 +167,4 @@ Committers:
 
 Links
 -----
-
 
