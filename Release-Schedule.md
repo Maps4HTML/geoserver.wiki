@@ -5,8 +5,8 @@ each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
-2015-05-18  | 13.5            | 2.7.2            | &nbsp;              | stable
-2015-04-18  | 12.4            | 2.6.4            | &nbsp;              | maintenance
+2015-07-18  | 13.2            | 2.7.2            | &nbsp;              | stable
+2015-06-18  | 12.4            | 2.6.4            | &nbsp;              | maintenance
 2015-05-18  | 13.1            | 2.7.1            | &nbsp;              | stable
 2015-04-18  | 12.3            | 2.6.3            | &nbsp;              | maintenance
 2015-03-18  | 13.0            | 2.7.0            | Travis/ Jody        | stable (initial release)
