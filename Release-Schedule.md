@@ -17,6 +17,8 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 
 ## 2014
 
+Date        | GeoTools        | GeoServer        | Responsible         | Note
+------------|-----------------|------------------|---------------------|---------------------------
 2014-12-18  | 11.4            | 2.5.4            | Justin              | Maintenance
 2014-11-18  | 12.1            | 2.6.1            | Andrea and Jody     | Stable 
 2014-10-18  | 11.3            | 2.5.3            | Andrea Aime         | Maintenance 
@@ -38,6 +40,8 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 
 ## 2013
 
+Date        | GeoTools        | GeoServer        | Responsible         | Note
+------------|-----------------|------------------|---------------------|---------------------------
 2013-12-18  | 10.3            | 2.4.3            | Jody Garnett        | Stable
 2013-11-18  | 10.2            | 2.4.2            | Andrea Aime         | Stable
 2013-10-18  | 10.1            | 2.4.1            | Ben Caradoc-Davies  | Stable
