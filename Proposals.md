@@ -10,7 +10,8 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111 GetLegendGraphicsRequest Cleanup)
 * [GSIP 120 REST API for access control](GSIP-120)
 * [GSIP 126 Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
-* [GSIP 128 JAI-EXT integration in GeoServer](https://github.com/geoserver/geoserver/wiki/GSIP-128---JAI-EXT-integration-in-GeoServer)
+* [GSIP 128 JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
+* [GSIP 129 Dev Guide Refresh](GSIP-129)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
