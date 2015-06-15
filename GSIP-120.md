@@ -155,7 +155,7 @@ Project Steering Committee:
 
 * Alessio Fabiani
 * Andrea Aime +1
-* Ben Caradoc-Davies
+* Ben Caradoc-Davies +1
 * Christian Mueller +1
 * Gabriel Roldán
 * Jody Garnett +1
@@ -171,3 +171,4 @@ Committers:
 Links
 -----
 
+https://osgeo-org.atlassian.net/browse/GEOS-6726
