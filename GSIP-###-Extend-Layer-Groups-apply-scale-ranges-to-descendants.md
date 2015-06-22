@@ -66,10 +66,10 @@ The `LayerGroupHelper` support class would be extended to do the processing, inc
 
 When the WMS module requests the StyleInfo objects and loads the style data structures it would run a visitor over the style to apply the scale ranges (intersecting them with any that may already be present).
 
-Notes:
+#### Notes
 
 * ScaleRange might make more sense being put up stream in the GeoTools styling module as an aid in doing similar manipulations of scale visibility.
-* A more drastic change would be to replace the parallel lists with a single list of objects that reference the child, style, and scale range.
+* A more drastic change would be to replace the parallel lists with a single list of objects that reference the child, style, and scale range.  This would make other such extensions easier and could reduce the amount of logic being duplicated in `LayerGroupHelper` but would have more significant issues for backward compatibility.
 
 Feedback
 --------
