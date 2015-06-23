@@ -29,7 +29,7 @@ In reviewing the developers guide a few sections are out of date:
 - we have changed from roadmap planning to a time boxed release cycle
 - cross link to to [Release Cycle](http://docs.geoserver.org/latest/en/developer/release-schedule/index.html)
 
-[Quickstart]
+[Quickstart](http://docs.geoserver.org/latest/en/developer/quickstart/index.html)
 * Update to quickstart to modern branches
 
 [Eclipse Guide](http://docs.geoserver.org/latest/en/developer/eclipse-guide/index.html)
