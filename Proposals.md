@@ -7,7 +7,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress
 
-* [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP 111)
+* [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP-111)
 * [GSIP 120 REST API for access control](GSIP-120)
 * [GSIP 126 Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
 * [GSIP 128 JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
