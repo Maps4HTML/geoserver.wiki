@@ -14,9 +14,9 @@ This proposal is for GeoServer 2.7-beta.
 
 #### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
-* [ ] Completed
+* [x] Completed [#874](https://github.com/geoserver/geoserver/pull/874)
 * [ ] Rejected
 * [ ] Deferred
 
