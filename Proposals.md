@@ -8,8 +8,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP-111)
-* [GSIP 120 REST API for access control](GSIP-120)
-* [GSIP 126 Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
 * [GSIP 128 JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
 * [GSIP 129 Dev Guide Refresh](GSIP-129)
 
@@ -151,7 +149,10 @@ during the submission process.
 * [GSIP 81 - GetLegendGraphic as text (JSON)](GSIP 81 - GetLegendGraphic as text (JSON))
 * [GSIP 95 - GetLegendGraphics BBOX and SRS parameter](GSIP 95 - GetLegendGraphics BBOX and SRS parameter)
 * [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116) (replaced by [GSIP-118](GSIP-118)
+* [GSIP 120 REST API for access control](GSIP-120)
 * [GSIP 125 Layer with Service Security](GSIP-125---Layer-with-Service-Security)
+* [GSIP 126 Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
+
 * [GSIP 127 Name Validation / Migration](GSIP-127)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
