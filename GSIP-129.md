@@ -54,6 +54,8 @@ Changing the following procedures are subject to review and approval by the PSC:
   * if you are unable to communicate in public/issue tracker please contact PSC members privately, or contact OSGeo at info@osgeogeo.org
   * keep in mind PSC members are volunteers and an extensive fix may require fundraising / resources
 
+* We can also take the opportunity to refresh our PSC list based on activity
+
 Feedback
 --------
 
