@@ -16,7 +16,7 @@ This proposal is for GeoServer 2.8-beta, with an eventual backport to 2.7.x (the
 
 * [x] Under Discussion
 * [ ] In Progress
-* [x] Completed [#936|https://github.com/geoserver/geoserver/pull/936]
+* [x] Completed [#936](https://github.com/geoserver/geoserver/pull/936)
 * [ ] Rejected
 * [ ] Deferred
 
