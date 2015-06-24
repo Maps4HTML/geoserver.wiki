@@ -15,8 +15,8 @@ GeoServer 2.8.0
 #### State
 
 * [ ] Under Discussion
-* [x] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
