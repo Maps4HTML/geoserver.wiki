@@ -54,7 +54,10 @@ In reviewing the developers guide a few sections are out of date:
 Proposal
 --------
 
-Updating the build instructions and quickstart are a casual activity that should be able to proceed without formal change proposal.
+The following should be able to proceed without formal approval (as it reflects our project changing over time, rather than a change in policy):
+
+* change to build procedure and tutorials
+* We can also take the opportunity to refresh our PSC list based on activity
 
 Changing the following procedures are subject to review and approval by the PSC:
 
@@ -67,7 +70,9 @@ Changing the following procedures are subject to review and approval by the PSC:
   * if you are unable to communicate in public/issue tracker please contact PSC members privately, or contact OSGeo at info@osgeogeo.org
   * keep in mind PSC members are volunteers and an extensive fix may require fundraising / resources
 
-* We can also take the opportunity to refresh our PSC list based on activity
+* Adjusting the release schedule for July beta, August RC1 (and code freeze), September release
+
+* Clarification on our expectations for submitting fixes to master / stable / maintenance
 
 Feedback
 --------
