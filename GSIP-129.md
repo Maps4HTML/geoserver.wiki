@@ -38,11 +38,11 @@ In reviewing the developers guide a few sections are out of date:
 [Policies and Procedures](http://docs.geoserver.org/latest/en/developer/policies/index.html)
 * We can use a section on "responsible disclosure" of security issues
 
-[Release Schedule|http://docs.geoserver.org/latest/en/developer/release-schedule/index.html]
+[Release Schedule](http://docs.geoserver.org/latest/en/developer/release-schedule/index.html)
 * Push the code freeze back a month, and remove the RC2 release. This provides a bit more coding time each cycle and is a response to the lack of feedback on release candidates
 * The result is a development cycle on master than ends with: beta, RC1 (code freeze), release
 
-[Submitting Patches|http://docs.geoserver.org/latest/en/developer/policies/patches.html]
+[Submitting Patches](http://docs.geoserver.org/latest/en/developer/policies/patches.html)
 * Clarify that fixes are expected to be back ported to the stable and maintenance branches (or what is the point of having them)
 * This will be a strong recommendation for now (rather than a requirement).
 * Initial patch/jira/pull request should be evaluated for
