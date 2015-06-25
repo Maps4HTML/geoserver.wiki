@@ -77,8 +77,16 @@ Discussion on reasonable disclosure:
 * [Handling of GEOS-7032: Remote File Disclosure](http://osgeo-org.1560.x6.nabble.com/Handling-of-GEOS-7032-Remote-File-Disclosure-tt5212383.html) - concerning [XML External Entity XXE Processing](https://www.owasp.org/index.php/XML_External_Entity_%28XXE%29_Processing) and [GEOS-7032](https://osgeo-org.atlassian.net/browse/GEOS-7032)
 * [Handling of a security flaw](http://osgeo-org.1560.x6.nabble.com/Handling-of-a-detected-security-flaw-tt5139395.html#a5139410) - concerning cross site scripting flaw
 
+Discussion on developer guide procedures:
+
+* [About backport for fixes in GT and GS](http://osgeo-org.1560.x6.nabble.com/About-backport-for-fixes-in-GT-and-GS-tt5212773.html)
+* [refresh-psc-list](http://osgeo-org.1560.x6.nabble.com/refresh-psc-list-tt5212571.html)
+* [GeoTools / GeoServer Meeting 2015-06-23](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2015-06-23-tt5212565.html)
+
 Backwards Compatibility
 -----------------------
+
+Change to developers guide are not "backwards compatible", we may wish to make the "latest" developers guide more visible on docs.geoserver.org (to prevent community members consulting out of date information).
 
 Voting
 ------
@@ -89,10 +97,8 @@ Project Steering Committee:
 * Andrea Aime 
 * Ben Caradoc-Davies
 * Christian Mueller
-* Gabriel Roldán
-* Jody Garnett
+* Jody Garnett +1
 * Jukka Rahkonen
-* Justin Deoliveira
 * Phil Scadden
 * Simone Giannecchini
 
