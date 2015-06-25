@@ -107,7 +107,7 @@ Project Steering Committee:
 * Christian Mueller
 * Jody Garnett +1
 * Jukka Rahkonen
-* Phil Scadden
+* Phil Scadden +0
 * Simone Giannecchini
 
 Committers:
