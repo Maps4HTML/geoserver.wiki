@@ -45,11 +45,6 @@ In reviewing the developers guide a few sections are out of date:
 [Submitting Patches](http://docs.geoserver.org/latest/en/developer/policies/patches.html)
 * Clarify that fixes are expected to be back ported to the stable and maintenance branches (or what is the point of having them)
 * This will be a strong recommendation for now (rather than a requirement).
-* Initial patch/jira/pull request should be evaluated for
-  
-  1. Investigating if the issue impact all the active branches
-  2. Investigating whether a fix is possible
-  3. Capturing this in jira
 
 Proposal
 --------
@@ -73,6 +68,14 @@ Changing the following procedures are subject to review and approval by the PSC:
 * Adjusting the release schedule for July beta, August RC1 (and code freeze), September release
 
 * Clarification on our expectations for submitting fixes to master / stable / maintenance
+
+  Initial patch/jira/pull request should be evaluated for:
+  
+  1. Investigating if the issue impact all the active branches
+  2. Investigating whether a fix is possible
+  3. Capturing this in jira
+
+  Backporting to stable/maintenance will remain a strongly recommended activity rather than a requirement.
 
 Feedback
 --------
