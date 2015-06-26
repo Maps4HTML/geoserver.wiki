@@ -67,15 +67,17 @@ Changing the following procedures are subject to review and approval by the PSC:
 
 * Adjusting the release schedule for July beta, August RC1 (and code freeze), September release
 
-* Clarification on our expectations for submitting fixes to master / stable / maintenance
+* Clarification on our expectations for submitting fixes to 
 
-  Initial patch/jira/pull request should be evaluated for:
+  Patch/jira/pull request workflow is expected to be as follow:
   
-  1. Investigating if the issue impact all the active branches
-  2. Investigating whether a fix is possible
-  3. Capturing this in jira
+  1. Master should the first branch where the fix shall land
+  2. An investigation on whether or not the issue impact all the active branches (master / stable / maintenance) shall be performed
+  3.  An investigation on whether or not the fix can be backported to all the active branches (master / stable / maintenance) shall be performed
+  4. Point 2 and 3 shall be captured in jira or in the PR comment
+  5. Actual backport to stable and maintenance is optional but **highly** recommended
 
-  Backporting to stable/maintenance will remain a strongly recommended activity rather than a requirement.
+  Backporting to stable/maintenance will remain a strongly recommended activity rather than a requirement. Performing the investigations at point 2 and 3 as well as reporting them (Point 4) are manadtory.
 
 Feedback
 --------
@@ -108,7 +110,7 @@ Project Steering Committee:
 * Jody Garnett +1
 * Jukka Rahkonen
 * Phil Scadden +0
-* Simone Giannecchini
+* Simone Giannecchini +1
 
 Committers:
 
