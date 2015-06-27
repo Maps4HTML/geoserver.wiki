@@ -79,7 +79,7 @@ Changing the following procedures are subject to review and approval by the PSC:
 
 Backporting to stable/maintenance will remain a strongly recommended activity rather than a requirement. Performing the investigations at point 2 and 3 as well as reporting them (Point 4) are mandatory.
 
-**It is worth to backports from master to the other branches should follow the 1 month rule, unless we are talking about urgent fixes (e.g. vulnerabilities)**
+**It is worth to point out that backports from master to the other branches should follow the 1 month rule, unless we are talking about urgent fixes (e.g. vulnerabilities)**
 
 Feedback
 --------
