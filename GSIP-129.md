@@ -123,3 +123,4 @@ Links
 -----
 
 * [GEOS-7054](https://osgeo-org.atlassian.net/browse/GEOS-7054)
+* https://github.com/geoserver/geoserver.github.io/pull/20 - revised website communication page
