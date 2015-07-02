@@ -15,7 +15,7 @@ The live developers guide is based off master, so the sooner we can correct the 
 #### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
