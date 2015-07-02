@@ -107,7 +107,7 @@ Voting
 Project Steering Committee:
 
 * Alessio Fabiani
-* Andrea Aime 
+* Andrea Aime +1
 * Ben Caradoc-Davies +1
 * Christian Mueller
 * Jody Garnett +1
