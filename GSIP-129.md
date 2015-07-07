@@ -51,13 +51,14 @@ Proposal
 
 The following should be able to proceed without formal approval (as it reflects our project changing over time, rather than a change in policy):
 
-* change to build procedure and tutorials
-* We can also take the opportunity to refresh our PSC list based on activity
+* [ ] change to build procedure
+* [ ] developers guide tutorial [review and cleanup](https://github.com/geoserver/geoserver/pull/1131#)
+* [ ] We can also take the opportunity to refresh our PSC list based on activity
 
 Changing the following procedures are subject to review and approval by the PSC:
 
-* Removing the section on roadmap planning
-* Adding a section on responsible disclosure
+* [ ] Removing the section on roadmap planning
+* [ ] Adding a section on responsible disclosure
   
   * keep exploit details out of issue report
   * send to developer/PSC privately (just like we do for sample data)
@@ -65,9 +66,9 @@ Changing the following procedures are subject to review and approval by the PSC:
   * if you are unable to communicate in public/issue tracker please contact PSC members privately, or contact OSGeo at info@osgeogeo.org
   * keep in mind PSC members are volunteers and an extensive fix may require fundraising / resources
 
-* Adjusting the release schedule for July beta, August RC1 (and code freeze), September release
+* [ ] Adjusting the release schedule for July beta, August RC1 (and code freeze), September release
 
-* Clarification on our expectations for submitting fixes to 
+* [ ] Clarification on our expectations for submitting fixes to 
 
   Patch/jira/pull request workflow is expected to be as follow:
   
@@ -77,10 +78,10 @@ Changing the following procedures are subject to review and approval by the PSC:
   4. Point 2 and 3 shall be captured in jira or in the PR comment
   5. Actual backport to stable and maintenance is optional but **highly** recommended
 
-Backporting to stable/maintenance will remain a strongly recommended activity rather than a requirement. Performing the investigations at point 2 and 3 as well as reporting them (Point 4) are mandatory.
-
-**It is worth to point out that feature backports from master to the other branches should still follow the 1 month rule. Backporting a bugfix is by default doable without asking on the developer mailing list, although it's left to the common sense of the developer to initiate a discussion if the fix is large or touching a critical area.
-It is of course recommended that a full build is made every time a backport is performed.**
+  Backporting to stable/maintenance will remain a strongly recommended activity rather than a requirement. Performing the investigations at point 2 and 3 as well as reporting them (Point 4) are mandatory.
+  
+  **It is worth to point out that feature backports from master to the other branches should still follow the 1 month rule. Backporting a bugfix is by default doable without asking on the developer mailing list, although it's left to the common sense of the developer to initiate a discussion if the fix is large or touching a critical area.
+  It is of course recommended that a full build is made every time a backport is performed.**
 
 Feedback
 --------
