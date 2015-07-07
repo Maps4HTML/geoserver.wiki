@@ -225,18 +225,18 @@ Voting
 List of committee members, and their affiliation to GeoTools/GeoServer
 steering/management commitees:
 
-Andrea Aime (gt/gs): +1
-Alessio Fabiani (gs): +1
-Ben Caradoc Davies (gt/gs): +1
-Chris Holmes (gt/gs):
-Christian Mueller (gt/gs): +1
-Gabriel Roldan (gs):
-Ian Turton (gt):
-Justin Deoliveira (gt/gs): +1
-Jody Garnett (gt/gs): +1
-Mark Leslie (gs):
-Rob Atkinson (gs):
-Simone Giannecchini (gt/gs):
+* Andrea Aime (gt/gs): +1
+* Alessio Fabiani (gs): +1
+* Ben Caradoc Davies (gt/gs): +1
+* Chris Holmes (gt/gs):
+* Christian Mueller (gt/gs): +1
+* Gabriel Roldan (gs):
+* Ian Turton (gt):
+* Justin Deoliveira (gt/gs): +1
+* Jody Garnett (gt/gs): +1
+* Mark Leslie (gs):
+* Rob Atkinson (gs):
+* Simone Giannecchini (gt/gs):
 
 GeoTools:
 
@@ -247,4 +247,4 @@ Links
 -----
 
 Initial discussion on the mailing list:
-[[http://osgeo-org.1560.n6.nabble.com/Discussing-a-switch-to-a-time-boxed-release-model-td4943722.html\#a4955793](http://osgeo-org.1560.n6.nabble.com/Discussing-a-switch-to-a-time-boxed-release-model-td4943722.html#a4955793)]
+[Discussing a switch to a time boxed release model](http://osgeo-org.1560.n6.nabble.com/Discussing-a-switch-to-a-time-boxed-release-model-td4943722.html#a4955793)
