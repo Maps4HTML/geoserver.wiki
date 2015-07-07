@@ -3,13 +3,21 @@ each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
+2015-09-18  | 14.0            | 2.8.0            | &nbsp;              | stable (initial release)
+2015-09-01  | 14-RC1          | 2.8-RC1          | &nbsp;              | release candidate, new branch/jobs
+2015-08-18  | 14-beta         | 2.8-beta         | &nbsp;              | beta release, feature freeze
+2015-08-18  | 13.3            | 2.7.3            | &nbsp;              | stable
+2015-07-24  | 14-M1           | n/a              | jody                | bonus: milestone release
+2015-07-18  | 12.5            | 2.6.5            | &nbsp;              | maintenance - last 12.x
 2015-07-18  | 13.2            | 2.7.2            | &nbsp;              | stable
+2015-06-27  | n/a             | 2.7.1.1          | Jody                | bonus: security release 
+2015-06-27  | n/a             | 2.5.5.1          | Andrea              | bonus: security release
 2015-06-18  | 12.4            | 2.6.4            | Ben / Jody          | maintenance
-2015-05-21  | 14-M0           | 2.8-M0           | Jody                | milestone release
+2015-05-21  | 14-M0           | 2.8-M0           | Jody                | bonus: milestone release
 2015-05-18  | 13.1            | 2.7.1            | Kevin/Torben        | stable
 2015-04-18  | 12.3            | 2.6.3            | Andrea / Jody       | maintenance
 2015-03-18  | 13.0            | 2.7.0            | Travis/ Jody        | stable (initial release)
-2015-02-18  | 13-RC1          | 2.7-RC1          | Ben / Jody | rc1, new branch/jobs
+2015-02-18  | 13-RC1          | 2.7-RC1          | Ben / Jody          | rc1, new branch/jobs
 2015-02-18  | 11.5            | 2.5.5            | Kevin/Torben        | maintenance - last 11.x
 2015-01-18  | 13-beta         | 2.7-beta         | Jody                | beta - feature freeze
 2015-01-18  | 12.2            | 2.6.2            | Andrea              | Stable
