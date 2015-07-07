@@ -52,7 +52,7 @@ So it would make sense to have the same time boxed model work for
 GeoTools
 
 -   [Timed
-    Release](http://docs.codehaus.org/display/GEOTOOLS/Timed+Release)
+    Release](https://github.com/geotools/geotools/wiki/Timed-Release)
 
 Of couse all the stability preserving rules stated in the proposal also
 make sense only if they are applied on GeoTools as well, this means the
