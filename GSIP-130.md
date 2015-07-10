@@ -1,5 +1,5 @@
-GSIP 130 Extend Layer Groups to apply scale ranges to descendants
-=================================================================
+GSIP 130 - Extend Layer Groups to apply scale ranges to descendants
+===================================================================
 
 Overview
 --------
