@@ -1,5 +1,5 @@
-GSIP 130 - Extend Layer Groups Scale Ranges
-===========================================
+GSIP 130 - Layer Group Scale Ranges
+===================================
 
 Overview
 --------
