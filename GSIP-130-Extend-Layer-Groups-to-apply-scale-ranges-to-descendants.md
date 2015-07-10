@@ -1,7 +1,5 @@
-GSIP being worked on
-
-GSIP ### Extend Layer Groups apply scale ranges to descendants
-==============================================================
+GSIP 130 Extend Layer Groups to apply scale ranges to descendants
+=================================================================
 
 Overview
 --------
@@ -33,6 +31,8 @@ The present way to control the visibility of a layer in a scale dependant way is
 
 When constructing a complex layer group, the scale ranges of the sublayers will be interdependant in a way that makes more sense to keep track of at the layer group level (the upper bound of one is likely to be the lower bound of another).  This would also reduce the need for the creation and maintenance of multiple styles that exist only to apply different scale ranges while otherwise being identical.  A layer used several times with the same style in different layer groups could have different ranges to suite each group.
 
+While making the change we can do so in a way allowing for future improvements without further API changes.
+
 Proposal
 --------
 
@@ -49,27 +49,34 @@ The `get` variants return the internal lists of layers and styles for those laye
 
 The methods without the `get` prefix return lists that have been filtered and which have flattened any descendant layer groups.
 
-This proposal would add 
+This proposal would add:
 
-A new class `ScaleRange` with attributes `maxDenominator` and `minDenominator` with the same semantics as they have on the a GeoTools style `Rule`.  It would also provide methods for intersecting scale ranges and possibly for applying itself to a `Rule`.
+A new class `ScaleRange` with attributes `maxDenominator` and `minDenominator` with the same semantics as they have on the a GeoTools style `Rule`.  It would also provide methods for intersecting scale ranges.
 
 `LayerGroup` and its implementations would then be extended with two new methods.
 
-    List<ScaleRange> getScales();
-    List<ScaleRange> scales();
+    List<Map<String, Object>> getVendorOption();
+    List<Map<String, Object>> vendorOptions();
 
 With the same 1-1 mapping to layers that styles have.
 
+GetMap and GetLegendGraphic requests would be extended with a new vendor parameter `visibleScales` that restricts the scale at which layers are visible.  Obviously a client could do the scale calculation itself and adjust the `layers` list but allowing this to be offloaded to GeoServer would still be a convenience even without the integration with layer groups.
+
+Example: `layers=largeScale;smallScale&visbleScales=10000:100000;100000:1000000`  Layer `largeScale` is visible from 1:10000 to 1:100000 and layer `smallScale` is visible from 1:100000 to 1:1000000.
+
+
 #### Implementation
 
-The `LayerGroupHelper` support class would be extended to do the processing, including intersecting scale ranges of descendant layer groups.
+The `LayerGroupHelper` support class would be extended to process flatten the lists of maps, including intersecting scale ranges of descendant layer groups.  
 
-When the WMS module requests the StyleInfo objects and loads the style data structures it would run a visitor over the style to apply the scale ranges (intersecting them with any that may already be present).
+The KVP parsing of GetMap and GetLegendGraphic would be modified to do the filtering (Combining the LayerGroup specified scale visibility with any that were specified in the request) when they unpack the Layer Group into their respective Request objects.
+
+In the initial implementation, only the `visibleScales` option would be handled when coming from a layer group.  Implementing the others would be a later project.
 
 #### Notes
 
 * ScaleRange might make more sense being put up stream in the GeoTools styling module as an aid in doing similar manipulations of scale visibility.
-* A more drastic change would be to replace the parallel lists with a single list of objects that reference the child, style, and scale range.  This would make other such extensions easier and could reduce the amount of logic being duplicated in `LayerGroupHelper` but would have more significant issues for backward compatibility.
+* A more drastic change would be to replace the parallel lists with a single list of objects that reference the child, style, and options map.  This would reduce the amount of logic being duplicated in `LayerGroupHelper` but would have more significant issues for backward compatibility.
 
 Feedback
 --------
@@ -80,7 +87,7 @@ have a problem with the proposal.
 Backwards Compatibility
 -----------------------
 
-The default scale range  if none are specified would be universal, which would replicate the current behaviour.
+The default scale range  if none are specified would be universal (0, Infinity), which would replicate the current behaviour.
 
 Voting
 ------
