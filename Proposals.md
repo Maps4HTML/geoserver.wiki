@@ -9,7 +9,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP-111)
 * [GSIP 129 Dev Guide Refresh](GSIP-129)
-* [GSIP 130 Extend Layer Group Scale Ranges](GSIP-130)
+* [GSIP 130 Layer Group Scale Ranges](GSIP-130)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
