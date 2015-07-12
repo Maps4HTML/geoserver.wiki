@@ -100,7 +100,7 @@ Voting
 * Jody Garnett:
 * Jukka Rahkonen:
 * Justin Deoliveira:
-* Phil Scadden: 
+* Phil Scadden: +1
 * Simone Giannecchini:
 
 Links
