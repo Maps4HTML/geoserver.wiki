@@ -92,16 +92,16 @@ The default scale range  if none are specified would be universal (0, Infinity),
 Voting
 ------
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +0
 * Ben Caradoc Davies:
 * Christian Mueller:
 * Gabriel Roldan:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Justin Deoliveira:
 * Phil Scadden: +1
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 
 Links
 -----
