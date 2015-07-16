@@ -62,7 +62,7 @@ With the same 1-1 mapping to layers that styles have.
 
 GetMap and GetLegendGraphic requests would be extended with a new vendor parameter `visibleScales` that restricts the scale at which layers are visible.  Obviously a client could do the scale calculation itself and adjust the `layers` list but allowing this to be offloaded to GeoServer would still be a convenience even without the integration with layer groups.
 
-Example: `layers=largeScale;smallScale&visibleScales=10000:100000;100000:1000000`  Layer `largeScale` is visible from 1:10000 to 1:100000 and layer `smallScale` is visible from 1:100000 to 1:1000000.
+Example: `layers=largeScale,smallScale&visibleScales=10000:100000;100000:1000000`  Layer `largeScale` is visible from 1:10000 to 1:100000 and layer `smallScale` is visible from 1:100000 to 1:1000000.
 
 
 #### Implementation
