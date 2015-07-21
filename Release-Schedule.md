@@ -8,7 +8,7 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 2015-08-18  | 14-beta         | 2.8-beta         | &nbsp;              | beta release, feature freeze
 2015-08-18  | 12.5            | 2.6.5            | &nbsp;              | maintenance - last 12.x
 2015-07-24  | 14-M1           | &nbsp;           | jody                | bonus: milestone release
-2015-07-18  | 13.2            | 2.7.2            | &nbsp;              | stable
+2015-07-18  | 13.2            | 2.7.2            | Andrea              | stable
 2015-06-27  | &nbsp;          | 2.7.1.1          | Jody                | bonus: security release 
 2015-06-27  | &nbsp;          | 2.5.5.1          | Andrea              | bonus: security release
 2015-06-18  | 12.4            | 2.6.4            | Ben / Jody          | maintenance
