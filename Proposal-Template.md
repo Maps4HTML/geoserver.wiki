@@ -1,40 +1,32 @@
-GSIP 1234 - Title
-=================
+# GSIP 1234 - Title
 
-Overview
---------
+## Overview
 
-#### Proposed By
+### Proposed By
 
 John Doe
 
-#### Assigned to Release
+### Assigned to Release
 
 This proposal is for GeoServer 2.6-beta.
 
-#### State
+### State
 
 * [x] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
+* [ ] Deferred
 
-Deferred
+### Motivation
 
-Motivation
-----------
+## Proposal
 
-Proposal
---------
+### Feedback
 
-Feedback
---------
+### Backwards Compatibility
 
-Backwards Compatibility
------------------------
-
-Voting
-------
+## Voting
 
 Project Steering Committee:
 
@@ -53,8 +45,7 @@ Committers:
 
 * 
 
-Links
------
+## Links
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-113-ResourceAccessManager-to-Build-Security-Filter-tt5135281.html)
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
