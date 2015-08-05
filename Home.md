@@ -24,52 +24,46 @@ Change control is managed using quick proposals which are reviewed, discussed an
 The following [template](Proposal Template) can be cut and pasted when creating a new proposal:
 
 ```Markdown
-GSIP 1234 - Title
-=================
+# GSIP 1234 - Title
 
-Overview
---------
+## Overview
 
-#### Proposed By
+### Proposed By
 
 John Doe
 
-#### Assigned to Release
+### Assigned to Release
 
 This proposal is for GeoServer 2.6-beta.
 
-#### State
+### State
 
 * [x] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
+* [ ] Deferred
 
-Deferred
+### Motivation
 
-Motivation
-----------
+## Proposal
 
-Proposal
---------
+### Feedback
 
-Feedback
---------
+### Backwards Compatibility
 
-Backwards Compatibility
------------------------
-
-Voting
-------
+## Voting
 
 Project Steering Committee:
 
 * Alessio Fabiani
-* Andrea Aime
+* Andrea Aime 
 * Ben Caradoc-Davies
 * Christian Mueller
+* Gabriel Roldán
 * Jody Garnett
 * Jukka Rahkonen
+* Justin Deoliveira
 * Phil Scadden
 * Simone Giannecchini
 
@@ -77,11 +71,9 @@ Committers:
 
 * 
 
-Links
------
+## Links
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-113-ResourceAccessManager-to-Build-Security-Filter-tt5135281.html)
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
 * [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2014-05-27-tt5142734.html)
-
 ```
