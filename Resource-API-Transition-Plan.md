@@ -14,92 +14,94 @@ GeoServerResourceLoader
 * [x] Update internals of GeoServerResourceLoader
 * [x] Add Resource access methods to GeoServerResourceLoader
 * [x] Remove use of GeoServerResourceLoader search locations
-*\* WEB\_INF/web.xml file access
+  * WEB\_INF/web.xml file access
 
 GeoServerDataDirectory and GeoServerSecurityManager
 * [x] Update internals of GeoServerDataDirectory
-*\* Already uses GeoServerResourceLoader
-*\* Update methods to use Resource internally
+  * Already uses GeoServerResourceLoader
+  * Update methods to use Resource internally
 * [x] Add Resource access methods to GeoServerDataDirectory
 * [x] Update internals of GeoServerSecurityManager to use Resource
 * Add Resource access methods to GeoServerSecurityManager
 
 File interaction:
 * [x] Research
-*\* Review use org.geoserver.platform.FileWatcher
-*\* Review use org.geoserver.security.file.FileWatcher
-*\* Review GWC LockProvider
+  * Review use org.geoserver.platform.FileWatcher
+  * Review use org.geoserver.security.file.FileWatcher
+  * Review GWC LockProvider
 * [x] Port LockProvider and integrate with ResourceStore
-*\* Bridge from GeoServer LockProvider to GWC LockProvider
+  
+  * Bridge from GeoServer LockProvider to GWC LockProvider
+
 * [x] Port FileWatcher implementations to use events
-*\* Update internals of platform FileWatcher so subclasses continue to
+  * Update internals of platform FileWatcher so subclasses continue to
 function unchanged
-*\* Update internals of security FileWatcher so subclasses continue to
+  * Update internals of security FileWatcher so subclasses continue to
 function unchanged
 * [x] Update security to use Resource and Resource events directly
 rather than FileWatcher
 
 Update GeoServer codebase module by module
-*\* Direct use of ResourceStore/Resource and Resource.out () for
+  * Direct use of ResourceStore/Resource and Resource.out () for
 “stream access”
-*\* Use of Resource.file () for “file access” (i.e. to pass file or URL
+  * Use of Resource.file () for “file access” (i.e. to pass file or URL
 reference to external library)
-*\* Replace GeoServerResourceLoader “directory access” with use of
+  * Replace GeoServerResourceLoader “directory access” with use of
 Resource
 
 GeoServerResourceLoader
 =======================
 
 * [x] Update internals of GeoServerResourceLoader
-*\* This “migrates” the codebase to use ResourceStore for lookup
+  * This “migrates” the codebase to use ResourceStore for lookup
 * [x] Introduce methods for Resource access
 * [x] Remove use of GeoServerResourceLoader search locations
-*\* GeoServerExtensions.file ( path ) provided for access to
+  * GeoServerExtensions.file ( path ) provided for access to
 servletContext
-*\* Fix GeoServerJ2eeRoleService access of WEB*INF/web.xml
+  * Fix GeoServerJ2eeRoleService access of WEB*INF/web.xml
 * Transition checklist 
-*\* org.geoserver
-*\* org.geoserver.catalog
-*\* org.geoserver.catalog.impl
-*\* org.geoserver.catalog.rest
-*\* org.geoserver.catalog.util
-*\* org.geoserver.config
-*\* org.geoserver.config.util
-*\* org.geoserver.csw
-*\* org.geoserver.csw.store.internal
-*\* org.geoserver.data.test
-*\* org.geoserver.ftp
-*\* org.geoserver.gwc.config
-*\* org.geoserver.gwc.layer
-*\* org.geoserver.h2
-*\* org.geoserver.inspire
-*\* org.geoserver.jdbcconfig
-*\* org.geoserver.jdbcconfig.internal
-*\* org.geoserver.logging
-*\* org.geoserver.monitor
-*\* org.geoserver.monitor.auditlog
-*\* org.geoserver.ows
-*\* org.geoserver.security
-*\* org.geoserver.security.impl
-*\* org.geoserver.security.ldap
-*\* org.geoserver.spatialite
-*\* org.geoserver.template
-*\* org.geoserver.test
-*\* org.geoserver.wcs
-*\* org.geoserver.web
-*\* org.geoserver.web.admin
-*\* org.geoserver.web.util
-*\* org.geoserver.web.wicket
-*\* org.geoserver.wfs
-*\* org.geoserver.wfs.response
-*\* org.geoserver.wfs.web
-*\* org.geoserver.wfs.xml
-*\* org.geoserver.wfs.xml.v1*1\_0
-*\* org.geoserver.wms
-*\* org.geoserver.wms.eo
-*\* org.geoserver.wps
-*\* org.vfny.geoserver.global
-*\* org.vfny.geoserver.wms.responses.map.htmlimagemap
+  * org.geoserver
+  * org.geoserver.catalog
+  * org.geoserver.catalog.impl
+  * org.geoserver.catalog.rest
+  * org.geoserver.catalog.util
+  * org.geoserver.config
+  * org.geoserver.config.util
+  * org.geoserver.csw
+  * org.geoserver.csw.store.internal
+  * org.geoserver.data.test
+  * org.geoserver.ftp
+  * org.geoserver.gwc.config
+  * org.geoserver.gwc.layer
+  * org.geoserver.h2
+  * org.geoserver.inspire
+  * org.geoserver.jdbcconfig
+  * org.geoserver.jdbcconfig.internal
+  * org.geoserver.logging
+  * org.geoserver.monitor
+  * org.geoserver.monitor.auditlog
+  * org.geoserver.ows
+  * org.geoserver.security
+  * org.geoserver.security.impl
+  * org.geoserver.security.ldap
+  * org.geoserver.spatialite
+  * org.geoserver.template
+  * org.geoserver.test
+  * org.geoserver.wcs
+  * org.geoserver.web
+  * org.geoserver.web.admin
+  * org.geoserver.web.util
+  * org.geoserver.web.wicket
+  * org.geoserver.wfs
+  * org.geoserver.wfs.response
+  * org.geoserver.wfs.web
+  * org.geoserver.wfs.xml
+  * org.geoserver.wfs.xml.v1*1\_0
+  * org.geoserver.wms
+  * org.geoserver.wms.eo
+  * org.geoserver.wps
+  * org.vfny.geoserver.global
+  * org.vfny.geoserver.wms.responses.map.htmlimagemap
 
 web.xml regression
 ------------------
@@ -123,28 +125,28 @@ GeoServerDataDirectory
 * Add Resource access methods to GeoServerDataDirectory
 * Transition to Resource use where possible
 * Checklist (106 references)
-*\* org.geoserver.catalog
-*\* org.geoserver.community.css.web
-*\* org.geoserver.config
-*\* org.geoserver.csw.store.simple
-*\* org.geoserver.data
-*\* org.geoserver.ftp
-*\* org.geoserver.gwc
-*\* org.geoserver.kml.icons
-*\* org.geoserver.monitor.hib
-*\* org.geoserver.script
-*\* org.geoserver.script
-*\* org.geoserver.security
-*\* org.geoserver.security.filter
-*\* org.geoserver.security.impl
-*\* org.geoserver.security.ldap
-*\* org.geoserver.template
-*\* org.geoserver.test
-*\* org.geoserver.web.admin
-*\* org.geoserver.wfs.xslt.config
-*\* org.geoserver.wms
-*\* org.geoserver.wps
-*\* org.vfny.geoserver.global
+  * org.geoserver.catalog
+  * org.geoserver.community.css.web
+  * org.geoserver.config
+  * org.geoserver.csw.store.simple
+  * org.geoserver.data
+  * org.geoserver.ftp
+  * org.geoserver.gwc
+  * org.geoserver.kml.icons
+  * org.geoserver.monitor.hib
+  * org.geoserver.script
+  * org.geoserver.script
+  * org.geoserver.security
+  * org.geoserver.security.filter
+  * org.geoserver.security.impl
+  * org.geoserver.security.ldap
+  * org.geoserver.template
+  * org.geoserver.test
+  * org.geoserver.web.admin
+  * org.geoserver.wfs.xslt.config
+  * org.geoserver.wms
+  * org.geoserver.wps
+  * org.vfny.geoserver.global
 
 findDataDir / findDataDir regression
 ------------------------------------
