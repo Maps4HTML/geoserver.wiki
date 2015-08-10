@@ -36,16 +36,27 @@ Add the `public String getTemplate(StyleType type)` method to the abstract class
 StyleGenerator will call this method to obtain the template for a given StyleHandler.
 
 ```
+public abstract class StyleHandler {
+    /**
+     * Generated template using provided substitutionMap from StyleGenerator.
+     * <ul>
+     * <li>color: java.aw.Color to use during substitution</li>
+     * <li>colorName: Human readable color name, for use generating comments</li>
+     * <li>layerName: Layer name, for use generating comments</li>
+     * </ul>
+     */
+    String getTemplate(StyleType type, Map<String,Object> substitutionMap);
+}
+```
+
+Where has been made public:
+```
 public enum StyleType {
-   /** Additional javadoc description */
    POINT,
    LINE,
    POLYGON,
    RASTER,
    GENERIC
-}
-public abstract class StyleHandler {
-    String getTemplate(StyleType type, Map<String,String>);
 }
 ```
 
