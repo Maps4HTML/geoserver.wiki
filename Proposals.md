@@ -11,7 +11,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress
 
 * [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP-111)
-* [GSIP 129 Dev Guide Refresh](GSIP-129)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -120,10 +119,9 @@ public release.
 * [GSIP 122 Dismissing WPS 1.0 process execution](GSIP 122 Dismissing WPS 1.0 process execution)
 * [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
 * [GSIP 124 WMS WCS Relative Time Support](GSIP-124)
+* [GSIP 129 Dev Guide Refresh](GSIP-129)
 
-If you get a chance please update the proposal overview excerpt to
-include a link to the public release.
-
+If you get a chance please update the proposal overview excerpt to include a link to the public release.
 
 Deferred and Rejected Proposals
 ===============================
