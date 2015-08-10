@@ -35,6 +35,20 @@ Move `org.geoserver.importer.StyleGenerator` and associated tests (`StyleGenerat
 Add the `public String getTemplate(StyleType type)` method to the abstract class StyleHandler in gs-main.
 StyleGenerator will call this method to obtain the template for a given StyleHandler.
 
+```
+public enum StyleType {
+   /** Additional javadoc description */
+   POINT,
+   LINE,
+   POLYGON,
+   RASTER,
+   GENERIC
+}
+public abstract class StyleHandler {
+    String getTemplate(StyleType type, Map<String,String>);
+}
+```
+
 Add a new `Generate from template style` section to the New/Edit Style page, with a drop-down menu to select a template and a link to generate the style.
 
 ### Implementation
