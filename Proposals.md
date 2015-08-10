@@ -4,6 +4,7 @@ Proposals Under Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 130 Layer Group Scale Ranges](GSIP-130)
+* [GSIP 131 - Style Generation for all formats](GSIP 131)
 
 Active Proposals
 ================
