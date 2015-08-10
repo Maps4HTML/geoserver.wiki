@@ -37,14 +37,16 @@ StyleGenerator will call this method to obtain the template for a given StyleHan
 
 ### Implementation
 
-`StyleGenerator.createStyle()` will be modified to accept a StyleHandler, used to retreive the style templates an other information specific to the style format. When a StyleHandler does not implement `getTemplate()`, and `UnsupportedOperationException` will be throw`. In this case, the StyleGenerator try to convert an SLD template to the requisite format. This provides some measure of support for third-party formats.
+`StyleGenerator.createStyle()` will be modified to accept a StyleHandler, used to retrieve the style templates an other information specific to the style format.
+The importer extension will be modified to use the updated StyleGenerator.
 CSS template styles will be created, to be returned by `CSSHandler.getTemplate()`.
 
 ### Feedback
 
 ### Backwards Compatibility
 
-unsupported op exception, caught, gen from sld
+Since this is solely an addition to the core geoserver API, there should be no conflicts.
+When a StyleHandler does not implement `getTemplate()`, and `UnsupportedOperationException` will be thrown. In this case, the StyleGenerator try to convert an SLD template to the requisite format. This provides some measure of support for third-party formats.
 
 ## Voting
 
