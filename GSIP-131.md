@@ -49,7 +49,7 @@ public abstract class StyleHandler {
 }
 ```
 
-Where has been made public:
+Where `StyleType` has been made public:
 ```
 public enum StyleType {
    POINT,
