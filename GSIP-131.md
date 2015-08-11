@@ -32,31 +32,31 @@ While importer will retain its current functionality, this also opens up the pot
 
 Move `org.geoserver.importer.StyleGenerator` and associated tests (`StyleGeneratorTest`) and resources (`template_point.sld`, `template_line.sld`, `template_polygon.sld`, `template_generic.sld`) in gs-importer to `org.geoserver.catalog.StyleGenerator` in gs-main.
 
-Add the `public String getTemplate(StyleType type)` method to the abstract class StyleHandler in gs-main.
+Add the `public String getTemplate()` method to the abstract class StyleHandler in gs-main.
 StyleGenerator will call this method to obtain the template for a given StyleHandler.
 
 ```
 public abstract class StyleHandler {
     /**
-     * Generated template using provided substitutionMap from StyleGenerator.
-     * <ul>
-     * <li>color: java.aw.Color to use during substitution</li>
-     * <li>colorName: Human readable color name, for use generating comments</li>
-     * <li>layerName: Layer name, for use generating comments</li>
-     * </ul>
+     * Generates a template style using provided substitutionMap from StyleGenerator.
+     *
+     * @param type: the template type, see {@link org.geoserver.catalog.StyleType}.
+     * @param color: java.aw.Color to use during substitution
+     * @param colorName: Human readable color name, for use generating comments
+     * @param layerName: Layer name, for use generating comments
      */
-    String getTemplate(StyleType type, Map<String,Object> substitutionMap);
+    String getTemplate(StyleType type, Color color, String colorName, String layerName);
 }
 ```
 
 Where `StyleType` has been made public:
 ```
 public enum StyleType {
-   POINT,
-   LINE,
-   POLYGON,
-   RASTER,
-   GENERIC
+    POINT,      //Point Feature Type
+    LINE,       //Line Feature Type
+    POLYGON,    //Polygon Feature Type
+    RASTER,     //Coverage Type
+    GENERIC     //Unknown Type
 }
 ```
 
