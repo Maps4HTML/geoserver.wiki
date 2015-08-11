@@ -91,4 +91,5 @@ When a StyleHandler does not implement `getTemplate()`, and `UnsupportedOperatio
 ## Links
 
 [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Support-style-generation-for-all-formats-td5219236.html)
+
 [Pull request](https://github.com/geoserver/geoserver/pull/1182)
