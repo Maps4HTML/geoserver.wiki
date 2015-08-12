@@ -78,13 +78,11 @@ When a StyleHandler does not implement `getTemplate()`, and `UnsupportedOperatio
 ## Voting
 
 * Alessio Fabiani
-* Andrea Aime 
+* Andrea Aime
 * Ben Caradoc-Davies
 * Christian Mueller
-* Gabriel Roldán
 * Jody Garnett +1
 * Jukka Rahkonen
-* Justin Deoliveira
 * Phil Scadden
 * Simone Giannecchini
 
