@@ -130,7 +130,7 @@ I propose to make a number of different changes to the resource store API:
 
 ### Feedback
 
-Jody: Make a note to delete Resoruces.delete( resource ) as it will no longer be needed after API change.
+Jody: Make a note to delete Resources.delete( resource ) as it will no longer be needed after API change.
 
 ### Backwards Compatibility
 
@@ -141,7 +141,7 @@ However analysis shows that nowhere in the Geoserver code where this method is u
 
 * Alessio Fabiani
 * Andrea Aime
-* Ben Caradoc-Davies 
+* Ben Caradoc-Davies +0
 * Christian Mueller
 * Jody Garnett +1
 * Jukka Rahkonen
