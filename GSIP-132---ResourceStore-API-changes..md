@@ -53,7 +53,7 @@ will produce a NPE if the directory does not exist yet. It is either necessary t
 (2) The only "visible" change is in the Javadoc.
 
 (3)
-Previously, in the file system, we would do this:
+Previously, in the file system, we would do this
 
 >    File dir : resourceLoader.findOrCreateDirectory("my_config");
 >    for (File file :  dir.listFiles()) {
