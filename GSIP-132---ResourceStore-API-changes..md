@@ -55,26 +55,28 @@ will produce a NPE if the directory does not exist yet. It is either necessary t
 (3)
 Previously, in the file system, we would do this:
 
->   File dir : resourceLoader.findOrCreateDirectory("my_config");
->   for (File file :  dir.listFiles()) {
->     //do something with each file
->   }
+>    File dir : resourceLoader.findOrCreateDirectory("my_config");
+>    for (File file :  dir.listFiles()) {
+>      //do something with each file
+>    }
 
 Without this change, this would need to be transformed to
 
->   Resource dir : resourceStore.get("my_config");
->   List list = dir.list();
->   if (list != null) {
->     for (Resource res :  list) {
->       //do something with each file
->     }
->   }
+>    Resource dir : resourceStore.get("my_config");
+>    List list = dir.list();
+>    if (list != null) {
+>      for (Resource res :  list) {
+>        //do something with each file
+>      }
+>    }
 
 but with this change this can be simplified to:
->   Resource dir : resourceStore.get("my_config");
->   for (Resource res :  dir.list()) {
->       //do something with each file
+
+>    Resource dir : resourceStore.get("my_config");
+>    for (Resource res :  dir.list()) {
+>        //do something with each file
 >   }
+
 
 
 (4) 
