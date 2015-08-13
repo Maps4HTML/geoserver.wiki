@@ -78,7 +78,7 @@ When a StyleHandler does not implement `getTemplate()`, and `UnsupportedOperatio
 ## Voting
 
 * Alessio Fabiani
-* Andrea Aime
+* Andrea Aime +1
 * Ben Caradoc-Davies +0
 * Christian Mueller
 * Jody Garnett +1
