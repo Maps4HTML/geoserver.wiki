@@ -130,6 +130,8 @@ I propose to make a number of different changes to the resource store API:
 
 ### Feedback
 
+Jody: Make a note to delete Resoruces.delete( resource ) as it will no longer be needed after API change.
+
 ### Backwards Compatibility
 
 There is full backwards compatibility, except for the change in the ResourceStore.remove method.
