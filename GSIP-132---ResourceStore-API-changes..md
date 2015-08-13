@@ -42,11 +42,39 @@ I propose to make a number of different changes to the resource store API:
 (3) The motivation for this is the currently very common use of GeoserverResourceLoader.findOrCreateDirectory. There is no equivalent for this method that avoids the use of the file system but enforces the creation of a directory in the resource store. Creation of files inside a non-existent directory will create that directory automatically. However, code like this:
 https://github.com/geoserver/geoserver/blob/master/src/wms/src/main/java/org/geoserver/wms/kvp/PaletteManager.java#L107
 
-will produce a NPE if the directory does not exist yet. It is either necessary that the directory is already pre-existing in the resource system (which is only certain if at least one file is created in it) or we need to do a null check before each call to list().
+will produce a NPE if the directory does not exist yet. It is either necessary that the directory is already pre-existing in the resource system (which is only certain if at least one file is created in it) or we need to do a null check before each call to list(). Returning an empty list avoids this extra worry and confirms the principle that directories are created on the fly when necessary and new directories may be used as part of paths as if they already exist.
 
 (4) Spring configuration of the "officially" used resource store, whilst still remaining access to the DataDirectoryResourceStore if necessary (for example, to load the jdbc configuration in the first place).
 
 ### API Change
+
+(1) The only "visible" change is in the Javadoc.
+
+(2) The only "visible" change is in the Javadoc.
+
+(3)
+Previously, in the file system, we would do this:
+
+>   File dir : resourceLoader.findOrCreateDirectory("my_config");
+>   for (File file :  dir.listFiles()) {
+>     //do something with each file
+>   }
+
+Without this change, this would need to be transformed to
+
+>   Resource dir : resourceStore.get("my_config");
+>   List list = dir.list();
+>   if (list != null) {
+>     for (Resource res :  list) {
+>       //do something with each file
+>     }
+>   }
+
+but with this change this can be simplified to:
+>   Resource dir : resourceStore.get("my_config");
+>   for (Resource res :  dir.list()) {
+>       //do something with each file
+>   }
 
 
 (4) 
