@@ -4,6 +4,10 @@
 
 These changes have been proposed while working on the JDBCResourceStore as well as a transition of the core modules from using files to using only resources.
 
+This proposal makes deleting a resource consistent.
+
+This proposal allows a new resource store to be provided by the jdbc-config module.
+
 ### Proposed By
 
 Niels Charlier
