@@ -144,7 +144,7 @@ However analysis shows that nowhere in the Geoserver code where this method is u
 ## Voting
 
 * Alessio Fabiani
-* Andrea Aime
+* Andrea Aime +0
 * Ben Caradoc-Davies +0
 * Christian Mueller
 * Jody Garnett +1
