@@ -44,10 +44,58 @@ rather than FileWatcher
 Update GeoServer codebase module by module
   * Direct use of ResourceStore/Resource and Resource.out () for
 “stream access”
+  * Replace GeoServerDataDirectory.findOrCreateDir() by ResourceStore.get()
   * Use of Resource.file () for “file access” (i.e. to pass file or URL
 reference to external library)
   * Replace GeoServerResourceLoader “directory access” with use of
 Resource
+  * Modules:
+    * main
+    * geowebcache
+    * wms
+    * wfs
+    * web
+    * kml
+    * rest & restconfig
+    * security
+    * extensions
+      * importer
+      * wps
+      * csw
+      * xslt    
+      * app-schema
+      * monitor
+      * css
+      * h2
+      * feature-prefeneralized
+      * control-flow
+      * printing
+      * imagemap
+      * ogr
+    * community
+      * geofence, geofence-server
+      * script
+      * netcdf
+      * gss
+      * w3ds
+      * dbconfig
+      * validation
+      * dds
+      * rest-upload
+      * wms-eo
+      * wps-download
+      * hz-cluster
+      * wfs-notification
+      * python
+      * colormap
+      * geopkg
+      * proxy
+      * scriptlet
+      * jms-cluster
+      * ftp
+      * spatialite
+
+
 
 GeoServerResourceLoader
 =======================
