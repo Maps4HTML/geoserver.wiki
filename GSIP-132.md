@@ -54,12 +54,22 @@ I propose to make a number of different changes to the resource store API:
 
    ```
    interface Resource {      
-      /**
-       * Deletes a resource, if the resource is a directory contents will be recursively deleted.
-       * 
-       * @return true if resource(s) were deleted
-       */
-     boolean delete();
+     /**
+      * Deletes a resource, if the resource is a directory contents will be recursively deleted.
+      * 
+      * @return true if resource(s) were deleted
+      */
+    boolean delete();
+
+    /**
+     * List of directory contents.
+     * 
+     * The listed files exist (and may be DIRECTORY or RESOURCE items).
+     * 
+     * @see File#listFiles()
+     * @return List of directory contents, or an empty list for UNDEFINED or RESOURCE 
+     */
+     List<Resource> list();
    }
    ```
 
