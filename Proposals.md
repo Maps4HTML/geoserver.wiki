@@ -115,7 +115,7 @@ public release.
 * [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 * [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
-* [GSIP 119 WPS clustering of asynchronous requests](GSIP 119 WPS clustering of asynchronous requests)
+* [GSIP 119 WPS clustering of asynchronous requests](GSIP-119)
 * [GSIP 121 WPS process security](GSIP-121)
 * [GSIP 122 Dismissing WPS 1.0 process execution](GSIP 122 Dismissing WPS 1.0 process execution)
 * [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
