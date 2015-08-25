@@ -19,8 +19,8 @@ This proposal is for GeoServer 2.8-beta.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
@@ -135,6 +135,8 @@ I propose to make a number of different changes to the resource store API:
 ### Feedback
 
 Jody: Make a note to delete Resources.delete( resource ) as it will no longer be needed after API change.
+
+* https://github.com/geoserver/geoserver/pull/1192
 
 ### Backwards Compatibility
 
