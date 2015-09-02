@@ -18,7 +18,7 @@ The release that this proposal will be implemented for 2.8.
 
 Choose one of:
 
-* [ ] Under Discussion
+* [x] Under Discussion
 * [x] In Progress
 * [ ] Completed
 * [ ] Rejected,
