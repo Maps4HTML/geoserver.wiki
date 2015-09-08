@@ -5,9 +5,9 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
 2015-11-18  | 14.1            | 2.8.1            | &nbsp;              | stable release
 2015-10-18  | 13.4            | 2.7.4            | &nbsp;              | maintenance release
-2015-09-23  | 14.0            | 2.8.0            | &nbsp;              | stable (initial release)
+2015-09-23  | 14.0            | 2.8.0            | Andrea Aime         | stable (initial release)
 2015-09-18  | 13.3            | 2.7.3            | Simone              | bonus: release for GeoNode
-2015-09-09  | 14-RC1          | 2.8-RC1          | &nbsp;              | release candidate, new branch/jobs
+2015-09-09  | 14-RC1          | 2.8-RC1          | Jody / Victoria Office  | release candidate, new branch/jobs
 2015-08-28  | 14-beta         | 2.8-beta         | Jody / Victoria Office | beta release, feature freeze
 2015-08-28  | 12.5            | 2.6.5            | Jody                | maintenance - last 12.x
 2015-07-24  | 14-M1           | &nbsp;           | Jody                | bonus: milestone release
