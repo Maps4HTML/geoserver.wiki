@@ -6,6 +6,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 Layer Group Scale Ranges](GSIP-130)
 * [GSIP 131 - Style Generation for all formats](GSIP-131)
 * [GSIP 132 - Resource Store changes](GSIP-132)
+* [GSIP 133 - Server-wide SRS list rework](GSIP-133)
 
 Active Proposals
 ================
