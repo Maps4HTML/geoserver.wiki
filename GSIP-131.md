@@ -10,12 +10,12 @@ Torben Barsballe
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.8-beta.
+This proposal is for GeoServer 2.8-beta (the API and UI changes are compelte), the REST API will be ready later.
 
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -90,4 +90,4 @@ When a StyleHandler does not implement `getTemplate()`, and `UnsupportedOperatio
 
 [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Support-style-generation-for-all-formats-td5219236.html)
 
-[Pull request](https://github.com/geoserver/geoserver/pull/1182)
+[Pull request](https://github.com/geoserver/geoserver/pull/1182) - initial pull request
