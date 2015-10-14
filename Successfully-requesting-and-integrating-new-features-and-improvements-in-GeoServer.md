@@ -17,6 +17,7 @@ Just sharing an idea, hoping that someone will implement it, in their spare time
 In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand.
 
 The two simple forms of resources are your own time, or money.
+
 If you have developer skills and want to contribute to the project directly, you can just do the coding yourself (following the contribution rules, see below), make a pull request, follow up with the reviews and get it merged. It's normally a good idea to ask directions, while you cannot demand it, core developers are normally happy to give you some pointers to the classes/code areas that will need to be modified, and discussing a bit your implementation plans in advance might avoid unpleasant surprises when the pull request is done.
 
 If instead you have no developer skills but can fund the new feature on your own, you can just go directly to the [commercial support providers](http://geoserver.org/support/) and ask for a quote: in case of successful negotiation they can help you develop the idea, socialize it in the community, and get it implemented for a fixed deadline.
