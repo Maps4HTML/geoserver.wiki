@@ -1,5 +1,5 @@
-GSIP 134 - Promote Multidimensional modules from Community to Extensions
-========================================================================
+GSIP 134 - Promote Multidimensional modules from Community to Extension
+=======================================================================
 
 Overview
 --------
@@ -58,7 +58,7 @@ have a problem with the proposal.
 Backwards Compatibility
 -----------------------
 
-The change doesn't introduce any backwards compatibility being simply a packages reorganization switching modules from community to extensions sections.
+The change doesn't introduce any backwards compatibility being simply a packages reorganization switching modules from community to extension sections.
 
 
 Voting
