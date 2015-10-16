@@ -79,4 +79,4 @@ Links
 -----
 
 -   [[GEOS-7251](https://osgeo-org.atlassian.net/browse/GEOS-7251)] Promote multidimensional modules (GRIB,NetCDF) to Extension
--   [[Email Discussion](update this)]
+-   [[Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-134-Promote-Multidimensional-GRIB-NetCDF-modules-to-Extension-td5230600.html)]
