@@ -78,5 +78,5 @@ Voting
 Links
 -----
 
--   [[GEOS-XXXX](https://osgeo-org.atlassian.net/browse/GEOS-XXXX)] Promote Multidimensional modules from community to extensions
+-   [[GEOS-7251](https://osgeo-org.atlassian.net/browse/GEOS-7251)] Promote multidimensional modules (GRIB,NetCDF) to Extension
 -   [[Email Discussion](update this)]
