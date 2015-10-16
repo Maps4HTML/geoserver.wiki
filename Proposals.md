@@ -6,6 +6,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 Layer Group Scale Ranges](GSIP-130)
 * [GSIP 132 - Resource Store changes](GSIP-132)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
+* [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
 
 Active Proposals
 ================
