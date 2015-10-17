@@ -21,7 +21,7 @@ GitHub wikis are a normal git repository where GitHub draws each page of content
 
 Change control is managed using quick proposals which are reviewed, discussed and approved by the Project Steering Committee. For more information check out our developers guide page on [GeoServer Improvement Proposals](http://docs.geoserver.org/latest/en/developer/policies/gsip.html).
 
-The following [template](Proposal Template) can be cut and pasted when creating a new proposal:
+The following [template](GSIP-XXXX) can be cut and pasted when creating a new proposal (please name your page with a short "GSIP-1234" name so it is easier to link to):
 
 ```Markdown
 # GSIP 1234 - Title
