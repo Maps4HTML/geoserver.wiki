@@ -70,7 +70,7 @@ Voting
 * Christian Mueller:
 * Jody Garnett: +1
 * Jukka Rahkonen:
-* Phil Scadden:
+* Phil Scadden: +1
 * Simone Giannecchini:
 
 Links
