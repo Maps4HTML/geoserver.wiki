@@ -65,13 +65,13 @@ Voting
 ------
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ben Caradoc Davies: +1
 * Christian Mueller:
 * Jody Garnett: +1
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Phil Scadden: +1
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 
 Links
 -----
