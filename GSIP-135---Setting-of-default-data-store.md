@@ -2,7 +2,9 @@
 
 ## Overview
 
-Change how default stores are set to allow for users to set the default store manually. The goal is for the Importer drop down store selector to default to "Create New", unless the user has defined a default data store for the workspace.
+The catalog forces a workspace default datastore to be the first loaded. Allow default datastore to remain unset unless a value is provided by the user (via GUI or REST API).
+
+This change will allow Importer to default to "Create New", unless the user has defined a default data store for a workspace.
 
 ### Proposed By
 
@@ -20,11 +22,13 @@ Morgan Thompson
 
 ### Motivation
 
-Currently the catalog sets the default store to be the first store (alphabetically) in the workspace. There is no way to set the default store manually and if the Workspace is not empty the Importer screen will default to the first available store. It is desired that the store selector defaults to "Create New" to reduce user confusion when importing. 
+Currently the catalog forces the default store to be the first store (alphabetically) in the workspace. 
 
 ## Proposal
 
-Make the default choice of the store selector in Importer be "Create New". Followed by an update to the UI to add a checkbox to set the default store in a workspace. Checkboxes will need to be added to the store edit, Importer, and create new store pages. Additionally a "default" column will be added to the store view table (ie. as in the workspace view table), the store view will have to be sorted by workspace name to make it readable.
+The *CatalogImpl* addStore method will capture the first datastore added for use as a default, we would like to remove this code (and the assumption that every datastore will have a default workspace).
+
+This change will allow the Importer to detect when a default has been set for a workspace, and otherwise default to "Create New". A checkbox to set the default store will be added to the store creation and editting pages. Additionally a "default" column for the store view table (ie. as in the workspace view table), the table will have to be sorted by workspace name to make it readable.
 
 ### Feedback
 
