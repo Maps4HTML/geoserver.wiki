@@ -18,8 +18,8 @@ The release that this proposal will be implemented for is 2.9.
 
 Choose one of:
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
