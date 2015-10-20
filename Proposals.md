@@ -6,7 +6,6 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 132 - Resource Store changes](GSIP-132)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
-* [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
 
 Active Proposals
 ================
@@ -123,6 +122,7 @@ public release.
 * [GSIP 123 - WPS input and execution limits](GSIP 123 WPS input and execution limits)
 * [GSIP 124 - WMS WCS Relative Time Support](GSIP-124)
 * [GSIP 129 - Dev Guide Refresh](GSIP-129)
+* [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
 
 If you get a chance please update the proposal overview excerpt to include a link to the public release.
 
