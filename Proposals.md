@@ -3,7 +3,7 @@ Proposals Under Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 130 Layer Group Scale Ranges](GSIP-130)
+* [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 132 - Resource Store changes](GSIP-132)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
 * [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
@@ -12,7 +12,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress
 
-* [GSIP 111 GetLegendGraphicsRequest Cleanup](GSIP-111)
+* [GSIP 111 - GetLegendGraphicsRequest Cleanup](GSIP-111)
 * [GSIP 131 - Style Generation for all formats](GSIP-131)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
@@ -23,12 +23,12 @@ Completed Proposals
 These proposals have been completed, and have been made available in a
 public release.
 
-* [GSIP 1 - Project Steering Committee formation](GSIP 1 - Project Steering Committee formation)
-* [GSIP 2 - Automated Code Formatting](GSIP 2 - Automated Code Formatting)
-* [GSIP 5 - Release process](GSIP 5 - Release process)
-* [GSIP 6 - Track GeoTools Trunk](GSIP 6 - Track GeoTools Trunk)
-* [GSIP 7 - OWS Dispatching System](GSIP 7 - OWS Dispatching System)
-* [GSIP 8 - New Configuration System](GSIP 8 - New Configuration System)
+* [GSIP  1 - Project Steering Committee formation](GSIP 1 - Project Steering Committee formation)
+* [GSIP  2 - Automated Code Formatting](GSIP 2 - Automated Code Formatting)
+* [GSIP  5 - Release process](GSIP 5 - Release process)
+* [GSIP  6 - Track GeoTools Trunk](GSIP 6 - Track GeoTools Trunk)
+* [GSIP  7 - OWS Dispatching System](GSIP 7 - OWS Dispatching System)
+* [GSIP  8 - New Configuration System](GSIP 8 - New Configuration System)
 * [GSIP 10 - WFS 1.1 Support](GSIP 10 - WFS 1.1 Support)
 * [GSIP 11 - Data configuration handling](GSIP 11 - Data configuration handling)
 * [GSIP 13 - Logging](GSIP 13 - Logging)
@@ -43,7 +43,7 @@ public release.
 * [GSIP 26 - New GeoServer Branding](GSIP 26 - New GeoServer Branding)
 * [GSIP 27 - Long freeze handling procedures](GSIP 27 - Long freeze handling procedures)
 * [GSIP 28 - Subversion Reorganization](GSIP 28 - Subversion Reorganization)
-* [GSIP 29- GeoSearch Index Exposure in GeoServer](GSIP 29- GeoSearch Index Exposure in GeoServer)
+* [GSIP 29 - GeoSearch Index Exposure in GeoServer](GSIP 29- GeoSearch Index Exposure in GeoServer)
 * [GSIP 30 - Roadmap Process](GSIP 30 - Roadmap Process)
 * [GSIP 31 - Use DataAccess API](GSIP 31 - Use DataAccess API)
 * [GSIP 32 - REST support module](GSIP 32 - REST support module)
@@ -63,7 +63,7 @@ public release.
 * [GSIP 50 - GML 3.2 Support](GSIP 50 - GML 3.2 Support)
 * [GSIP 51 - Upgrade to Wicket 1.4](GSIP 51 - Upgrade to Wicket 1.4)
 * [GSIP 52 - Refactor out DAO for Catalog and Configuration](GSIP 52 - Refactor out DAO for Catalog and Configuration)
-* [GSIP 54 Upgrade Geoserver security to Spring Security 2.0](GSIP 54 Upgrade Geoserver security to Spring Security 2.0)
+* [GSIP 54 - Upgrade Geoserver security to Spring Security 2.0](GSIP 54 Upgrade Geoserver security to Spring Security 2.0)
 * [GSIP 55 - Promote WPS to extension](GSIP 55 - Promote WPS to extension)
 * [GSIP 56 - WMS 1.3 Support](GSIP 56 - WMS 1.3 Support)
 * [GSIP 57 - Improving GeoServer authorization framework](GSIP 57 - Improving GeoServer authorization framework)
@@ -95,7 +95,7 @@ public release.
 * [GSIP 90 - Upgrading to GWC 1.4.x](GSIP 90 - Upgrading to GWC 1.4.x)
 * [GSIP 91 - Enhance authentication filter chain configuration](GSIP 91 - Enhance authentication filter chain configuration)
 * [GSIP 92 - Allow plugins to modify WMS MapContent before map rendering](GSIP 92 - Allow plugins to modify WMS MapContent before map rendering)
-* [GSIP 93 promote XSLT community module to extension](GSIP 93 promote XSLT community module to extension)
+* [GSIP 93 - promote XSLT community module to extension](GSIP 93 promote XSLT community module to extension)
 * [GSIP 94 - Graduate the INSPIRE module to extension status](GSIP 94 - Graduate the INSPIRE module to extension status)
 * [GSIP 96 - Machinery to pass thread locals down in thread pools](GSIP 96 - Machinery to pass thread locals down in thread pools)
 * [GSIP 97 - Promote CSS Styling module from Community to Extension](GSIP 97 - Promote CSS Styling module from Community to Extension)
@@ -117,12 +117,12 @@ public release.
 * [GSIP 115 - CoverageView](GSIP 115 - CoverageView)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
 * [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
-* [GSIP 119 WPS clustering of asynchronous requests](GSIP-119)
-* [GSIP 121 WPS process security](GSIP-121)
-* [GSIP 122 Dismissing WPS 1.0 process execution](GSIP 122 Dismissing WPS 1.0 process execution)
-* [GSIP 123 WPS input and execution limits](GSIP 123 WPS input and execution limits)
-* [GSIP 124 WMS WCS Relative Time Support](GSIP-124)
-* [GSIP 129 Dev Guide Refresh](GSIP-129)
+* [GSIP 119 - WPS clustering of asynchronous requests](GSIP-119)
+* [GSIP 121 - WPS process security](GSIP-121)
+* [GSIP 122 - Dismissing WPS 1.0 process execution](GSIP 122 Dismissing WPS 1.0 process execution)
+* [GSIP 123 - WPS input and execution limits](GSIP 123 WPS input and execution limits)
+* [GSIP 124 - WMS WCS Relative Time Support](GSIP-124)
+* [GSIP 129 - Dev Guide Refresh](GSIP-129)
 
 If you get a chance please update the proposal overview excerpt to include a link to the public release.
 
@@ -146,17 +146,17 @@ during the submission process.
 * [GSIP 40 - Review Process](GSIP 40 - Review Process)
 * [GSIP 43 - Roadmap and release handling process](GSIP 43 - Roadmap and release handling process)
 * [GSIP 45 - Moving GeoServer model in a standalone module](GSIP 45 - Moving GeoServer model in a standalone module)
-* [GSIP 53 Geoserver security improvement](GSIP 53 Geoserver security improvement)
+* [GSIP 53 - Geoserver security improvement](GSIP 53 Geoserver security improvement)
 * [GSIP 63 - Encrypt Plaintext Passwords](GSIP 63 - Encrypt Plaintext Passwords)
 * [GSIP 70 - Reduce CatalogFacade API](GSIP 70 - Reduce CatalogFacade API)
 * [GSIP 81 - GetLegendGraphic as text (JSON)](GSIP 81 - GetLegendGraphic as text (JSON))
 * [GSIP 95 - GetLegendGraphics BBOX and SRS parameter](GSIP 95 - GetLegendGraphics BBOX and SRS parameter)
 * [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116) (replaced by [GSIP-118](GSIP-118)
-* [GSIP 120 REST API for access control](GSIP-120)
-* [GSIP 125 Layer with Service Security](GSIP-125---Layer-with-Service-Security)
-* [GSIP 126 Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
+* [GSIP 120 - REST API for access control](GSIP-120)
+* [GSIP 125 - Layer with Service Security](GSIP-125---Layer-with-Service-Security)
+* [GSIP 126 - Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
 
-* [GSIP 127 Name Validation / Migration](GSIP-127)
-* [GSIP 128 JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
+* [GSIP 127 - Name Validation / Migration](GSIP-127)
+* [GSIP 128 - JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
