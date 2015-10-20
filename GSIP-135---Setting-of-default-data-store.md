@@ -38,14 +38,14 @@ This change will allow the Importer to detect when a default has been set for a 
 
 Project Steering Committee:
 
-* Alessio Fabiani
-* Andrea Aime
-* Ben Caradoc-Davies
-* Christian Mueller
-* Jody Garnett
-* Jukka Rahkonen
-* Phil Scadden
-* Simone Giannecchini
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: +0
+* Christian Mueller: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Phil Scadden: 
+* Simone Giannecchini: 
 
 Committers:
 
