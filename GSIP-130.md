@@ -1,10 +1,10 @@
-GSIP 130 - Layer Group Scale Ranges
-===================================
+GSIP 130 - Layer Group Vendor Options
+=====================================
 
 Overview
 --------
 
-Extend the LayerGroupInfo interface and its implementations to store a range of scales for each layer the same way as is done for style.
+Extend the LayerGroupInfo interface and its implementations to vendor options, combined with a new vendor option to define a scale range for a layer (the same way it is done for style).
 
 #### Proposed By
 
@@ -12,7 +12,7 @@ Kevin Smith
 
 #### Assigned to Release
 
-The release that this proposal will be implemented for is 2.8.
+This feature was intended for GeoServer 2.8, but was delayed to GeoServer 2.9.
 
 #### State
 
@@ -27,11 +27,15 @@ Choose one of:
 Motivation
 ----------
 
-The present way to control the visibility of a layer in a scale dependant way is to apply min and max scale denominator attributes to the rules within a style applied to it.
+Two motivations:
 
-When constructing a complex layer group, the scale ranges of the sublayers will be interdependant in a way that makes more sense to keep track of at the layer group level (the upper bound of one is likely to be the lower bound of another).  This would also reduce the need for the creation and maintenance of multiple styles that exist only to apply different scale ranges while otherwise being identical.  A layer used several times with the same style in different layer groups could have different ranges to suite each group.
+* The addition of a vendor option for interpolation method is awkward for layer groups. The vendor option for interpolation needs to know how many layers are in the layer group (a detail that is not visible from client code).
 
-While making the change we can do so in a way allowing for future improvements without further API changes.
+* The present way to control the visibility of a layer in a scale dependant way is to apply min and max scale denominator attributes to the rules within a style applied to it.
+
+  When constructing a complex layer group, the scale ranges of the sublayers will be interdependant in a way that makes more sense to keep track of at the layer group level (the upper bound of one is likely to be the lower bound of another).  This would also reduce the need for the creation and maintenance of multiple styles that exist only to apply different scale ranges while otherwise being identical.  A layer used several times with the same style in different layer groups could have different ranges to suite each group.
+
+While making the change we can do so in a way allowing for future improvements (via well established vendor options facility) without further API change to LayerGroup.
 
 Proposal
 --------
