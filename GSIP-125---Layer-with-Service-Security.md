@@ -15,7 +15,7 @@ Unknown
 
 #### State
 
-**Under Discussion**, In Progress, Completed, Rejected, Deferred
+Under Discussion, In Progress, Completed, **Rejected**, Deferred
 
 Motivation
 ----------
