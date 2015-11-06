@@ -84,8 +84,8 @@ Voting
 * Ben Caradoc Davies: 
 * Christian Mueller:
 * Gabriel Roldan:
-* Jody Garnett: 
-* Jukka Rahkonen:
+* Jody Garnett: +1
+* Jukka Rahkonen: +1
 * Justin Deoliveira:
 * Phil Scadden: 
 * Simone Giannecchini: +0
