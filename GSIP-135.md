@@ -1,4 +1,4 @@
-GSIP 134 - Layer Group Extensions
+GSIP 135 - Layer Group Extensions
 =====================================
 
 Overview
