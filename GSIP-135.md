@@ -8,7 +8,7 @@ Overview
 
 * Move the property `AttributionInfo attribution` from LayerInfo to PublishedInfo, and update all implementations accordingly.
 
-GUI, REST and GetCapabilities would be adjusted accordingly. The LayerGroup GUI Page will now use tabs and look more similar to the Layer/Resource GUI Page.
+GUI, REST and GetCapabilities would be adjusted accordingly. The LayerGroup GUI Page will have tabs and look more similar to the Layer/Resource GUI Page.
 
 #### Proposed By
 
