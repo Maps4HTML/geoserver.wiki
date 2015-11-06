@@ -1,0 +1,88 @@
+GSIP 134 - Layer Group Extensions
+=====================================
+
+Overview
+--------
+
+* Extend the LayerGroupInfo interface and its implementations with the property `List<MetadataLinkInfo> metadataLinks` (similar to ResourceInfo)
+
+* Move the property `AttributionInfo attribution` from LayerInfo to PublishedInfo, and update all implementations accordingly.
+
+GUI, REST and GetCapabilities would be adjusted accordingly. The LayerGroup GUI Page will now use tabs and look more similar to the Layer/Resource GUI Page.
+
+#### Proposed By
+
+Niels Charlier
+
+#### Assigned to Release
+
+This feature is intended for GeoServer 2.9.
+
+#### State
+
+Choose one of:
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+Motivation
+----------
+
+Two motivations:
+
+* User wants Layergroups to have AttributionInfo, similar to Layers.
+
+* User wants to specify MetadataLinks for Layergroups, similar to Layer. At the moment Layergroups show the aggregated MetadataLinks of all their layers. Setting this property would override that behaviour.
+
+Proposal
+--------
+
+### API Change
+
+Prior to this proposal `LayerInfo` declares the following methods:
+
+    AttributionInfo getAttribution()
+    void setAttribution(AttributionInfo attribution);
+
+These would be moved to `PublishedInfo`.
+
+`LayerGroupInfo` would get the following additional methods:
+
+    List<MetadataLinkInfo> getMetadataLinks();
+    void setMetadataLinks(List<MetadataLinkInfo> metaDataLinks)
+
+#### Implementation
+
+* For the LayerGroup to look more similar to the LayerPage, the code be as integrated as possible through abstraction, relying on PublishedInfo where possible, and create an abstract MetaDataLinks Panel that can be save to a Resource as well as to a LayerGroup.
+
+* GetCapabilities: Currently MetaDataLinks are provided for a layergroup, which are aggregated from all of its layers. This will still exist as a fallback method, when there have  been no metadatalinks provided.
+
+#### Notes
+
+Feedback
+--------
+
+This section should contain feedback provided by PSC members who may
+have a problem with the proposal.
+
+Backwards Compatibility
+-----------------------
+There should be no issues. LayerInfo still has the same properties, be it that AttributionInfo is now inherited from its parent. LayerGroupInfo only has additional properties.
+
+Voting
+------
+
+* Alessio Fabiani:
+* Andrea Aime: 
+* Ben Caradoc Davies: 
+* Christian Mueller:
+* Gabriel Roldan:
+* Jody Garnett: 
+* Jukka Rahkonen:
+* Justin Deoliveira:
+* Phil Scadden: 
+* Simone Giannecchini: 
+
