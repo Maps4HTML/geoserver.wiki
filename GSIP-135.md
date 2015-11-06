@@ -60,7 +60,7 @@ All implementations are updated with new properties.
 
 * REST & Catalog store: Should support changes automatically through XStream.
 
-* GUI: For the LayerGroup to look more similar to the LayerPage, the code be as integrated as possible through abstraction, relying on PublishedInfo where possible, and create an abstract MetaDataLinks Panel that can save to a Resource as well as to a LayerGroup.
+* GUI: For the LayerGroup to look more similar to the LayerPage, the code should be as integrated as possible through abstraction, relying on PublishedInfo where possible, and creating an abstract MetaDataLinks Panel that can save to a Resource as well as to a LayerGroup.
 
 * GetCapabilities: Currently MetaDataLinks are provided for a layergroup, which are aggregated from all of its layers. This will still exist as a fallback method, when there have  been no metadatalinks provided.
 
