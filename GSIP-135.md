@@ -80,7 +80,7 @@ Voting
 ------
 
 * Alessio Fabiani:
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc Davies: 
 * Christian Mueller:
 * Gabriel Roldan:
@@ -88,5 +88,5 @@ Voting
 * Jukka Rahkonen:
 * Justin Deoliveira:
 * Phil Scadden: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +0
 
