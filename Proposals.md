@@ -1,3 +1,5 @@
+Use the [template](https://github.com/geoserver/geoserver/wiki/GSIP-XXXX) to create proposals (or cut and paste example from [wiki](https://github.com/geoserver/geoserver/wiki) instructions).
+
 Proposals Under Discussion
 ==========================
 
