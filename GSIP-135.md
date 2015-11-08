@@ -82,7 +82,7 @@ Voting
 * Alessio Fabiani:
 * Andrea Aime: +1
 * Ben Caradoc Davies: +0
-* Christian Mueller:
+* Christian Mueller: +1
 * Gabriel Roldan:
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
