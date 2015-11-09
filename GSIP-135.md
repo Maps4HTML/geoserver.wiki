@@ -83,7 +83,7 @@ Voting
 * Andrea Aime: +1
 * Ben Caradoc Davies: +0
 * Christian Mueller: +1
-* Gabriel Roldan:
+* Gabriel Roldan:+1
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Justin Deoliveira:
