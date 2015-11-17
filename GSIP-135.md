@@ -90,3 +90,8 @@ Voting
 * Phil Scadden: +1
 * Simone Giannecchini: +0
 
+Links
+------
+https://osgeo-org.atlassian.net/browse/GEOS-5888
+https://osgeo-org.atlassian.net/browse/GEOS-7313
+https://github.com/geoserver/geoserver/pull/1335
