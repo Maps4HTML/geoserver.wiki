@@ -22,8 +22,8 @@ This feature is intended for GeoServer 2.9.
 
 Choose one of:
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [X] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
