@@ -15,3 +15,17 @@ The following file references will be maintained:
 ## Data Directory References
 
 When using a ResourceStore access to the GEOSERVER_DATA_DIRECTORY is no longer required, and can instead be used as a "cache" of ResourceStore content.
+
+This value is supplied by GeoServerResourceLoader#lookupGeoServerDataDirectory(ServletContext) is where this location is defined.
+
+It is obtained twice:
+
+* During logging to locate the GEOSERVER_DATA_DIRECTORY/log folder and obtain the logging profile used during startup, and the location of the geoserver.log file.
+* During DataDirectoryResourceStore creation as the location of the "base directory"
+
+This value is published in several locations, we need to ensure that GeoServerResourceLoader.getBaseDirectory().dir() as this would unpack all files.
+
+This occurs in the following locations:
+
+* GeoServer Status Page
+* 
