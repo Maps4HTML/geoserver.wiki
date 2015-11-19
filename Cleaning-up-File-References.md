@@ -8,7 +8,7 @@ The following file references will be maintained:
 
 * Log Files
 * GeoWebCache directory
-* File upload (
+* File upload
 * Spatial data (shapefiles, geotiff, h2 databases)
 * Default H2 databases (default for JDBCConfig, Embedded GeoFence, Monitor Extension)
 
