@@ -25,7 +25,12 @@ It is obtained twice:
 
 This value is published in several locations, we need to ensure that GeoServerResourceLoader.getBaseDirectory().dir() as this would unpack all files.
 
-This occurs in the following locations:
+During normal application use:
 
-* GeoServer Status Page
-* 
+* This is called by the user interface - to provide a location for the file chooser.
+
+During testing this occurs:
+
+* A lot of tests - this is not a problem as they all use FileGeoServerResourceStore 
+* Via GeoServerDataDirectory.root()
+
