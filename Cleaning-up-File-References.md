@@ -23,13 +23,19 @@ It is obtained twice:
 * During logging to locate the GEOSERVER_DATA_DIRECTORY/log folder and obtain the logging profile used during startup, and the location of the geoserver.log file.
 * During DataDirectoryResourceStore creation as the location of the "base directory"
 
-This value is published in several locations, we need to ensure that GeoServerResourceLoader.getBaseDirectory().dir() as this would unpack all files.
+This value is published in several locations, we need to ensure that GeoServerResourceLoader.getBaseDirectory() is safe to use (and does not unpack all files).
+
+* Inject the value?
+* Delegate to ResourceStore.getBaseDirectory() - this would require each implementation to use lookupGeoServerDataDirectory(ServletContext) during application init.
+* Could GeoServerResourceLoader call lookupGeoServerDataDirectory during its lifecycle? yes
+
+### Use of GEOSERVER_DATA_DIRECTORY
 
 During normal application use:
 
 * This is called by the user interface - to provide a location for the file chooser.
 
-During testing this occurs:
+During testing:
 
 * A lot of tests - this is not a problem as they all use FileGeoServerResourceStore 
 * Via GeoServerDataDirectory.root()
