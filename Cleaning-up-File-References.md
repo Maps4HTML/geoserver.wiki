@@ -27,16 +27,19 @@ This value is published in several locations, we need to ensure that GeoServerRe
 
 * Inject the value?
 * Delegate to ResourceStore.getBaseDirectory() - this would require each implementation to use lookupGeoServerDataDirectory(ServletContext) during application init.
+    The FileSystemResourceStore(DataDirectorResourceStore) is already doing this.
+    The JDBCResourceStore
 * Could GeoServerResourceLoader call lookupGeoServerDataDirectory during its lifecycle? yes
 
 ### Use of GEOSERVER_DATA_DIRECTORY
 
 During normal application use:
 
-* This is called by the user interface - to provide a location for the file chooser.
+* This is called by the user interface - to provide a location for the file chooser (see GeoServerFileChooser).
+* To display on the status page
 
 During testing:
 
-* A lot of tests - this is not a problem as they all use FileGeoServerResourceStore 
-* Via GeoServerDataDirectory.root()
+* A lot of tests - this is not a problem as they all use FileSystemResourceStore 
+* Sometimes via GeoServerDataDirectory.root()
 
