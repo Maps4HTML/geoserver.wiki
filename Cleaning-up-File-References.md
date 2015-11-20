@@ -27,8 +27,8 @@ This value is published in several locations, we need to ensure that GeoServerRe
 
 * Inject the value?
 * Delegate to ResourceStore.getBaseDirectory() - this would require each implementation to use lookupGeoServerDataDirectory(ServletContext) during application init.
-    The FileSystemResourceStore(DataDirectorResourceStore) is already doing this.
-    The JDBCResourceStore
+   - The FileSystemResourceStore(DataDirectorResourceStore) is already doing this.
+   - The JDBCResourceStore has access to the FileSystemResourceStore, so need not do this itself.
 * Could GeoServerResourceLoader call lookupGeoServerDataDirectory during its lifecycle? yes
 
 ### Use of GEOSERVER_DATA_DIRECTORY
