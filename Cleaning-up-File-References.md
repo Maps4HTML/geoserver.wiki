@@ -1,4 +1,4 @@
-This activity completes the transition to the [ResourceStore API](GSIP-106).
+This activity completes the transition to the [ResourceStore API](GSIP-106). See [examples](ResourceStore-API-Examples) for the kind of changes covered here.
 
 ## File References
 
