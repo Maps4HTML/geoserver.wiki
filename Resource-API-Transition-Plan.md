@@ -41,59 +41,44 @@ function unchanged
 * [x] Update security to use Resource and Resource events directly
 rather than FileWatcher
 
-Update GeoServer codebase module by module
-  * Direct use of ResourceStore/Resource and Resource.out () for
+Update GeoServer codebase module by module (see also https://github.com/geoserver/geoserver/wiki/Cleaning%20up%20File%20References)
+  * [x] Direct use of ResourceStore/Resource and Resource.out () for
 “stream access”
-  * Replace GeoServerDataDirectory.findOrCreateDir() by ResourceStore.get()
-  * Use of Resource.file () for “file access” (i.e. to pass file or URL
+  * [x]  Replace GeoServerDataDirectory.findOrCreateDir() by ResourceStore.get()
+  * [x] Use of Resource.file () for “file access” (i.e. to pass file or URL
 reference to external library)
-  * Replace GeoServerResourceLoader “directory access” with use of
+  * [x] Replace GeoServerResourceLoader “directory access” with use of
 Resource
   * Modules:
-    * main
-    * geowebcache
-    * wms
-    * wfs
-    * web
-    * kml
-    * rest & restconfig
-    * security
-    * extensions
-      * importer
-      * wps
-      * csw
-      * xslt    
-      * app-schema
-      * monitor
-      * css
-      * h2
-      * feature-prefeneralized
-      * control-flow
-      * printing
-      * imagemap
-      * ogr
-    * community
-      * geofence, geofence-server
-      * script
-      * netcdf
-      * gss
-      * w3ds
-      * dbconfig
-      * validation
-      * dds
-      * rest-upload
-      * wms-eo
-      * wps-download
-      * hz-cluster
-      * wfs-notification
-      * python
-      * colormap
-      * geopkg
-      * proxy
-      * scriptlet
-      * jms-cluster
-      * ftp
-      * spatialite
+    * [x] main
+    * [x] geowebcache
+    * [x] wms
+    * [x] wfs
+    * [x] web
+    * [x] kml
+    * [x] rest & restconfig
+    * [x] security
+    * [x] extensions
+      * [x] importer
+      * [x] wps
+      * [x] csw
+      * [x] xslt    
+      * [x] monitor
+      * [x] css
+      * [x] control-flow
+      * [x] printing
+      * [x] ogr
+    * [x] community
+      * [x] geofence, geofence-server
+      * [x] script
+      * [x] netcdf
+      * [x] validation
+      * [x] rest-upload
+      * [x] wms-eo
+      * [x] wps-download
+      * [x] hz-cluster
+      * [x] jms-cluster
+      * [x] ftp
 
 
 
@@ -104,9 +89,9 @@ GeoServerResourceLoader
   * This “migrates” the codebase to use ResourceStore for lookup
 * [x] Introduce methods for Resource access
 * [x] Remove use of GeoServerResourceLoader search locations
-  * GeoServerExtensions.file ( path ) provided for access to
+  * [x]  GeoServerExtensions.file ( path ) provided for access to
 servletContext
-  * Fix GeoServerJ2eeRoleService access of WEB*INF/web.xml
+  * [x] Fix GeoServerJ2eeRoleService access of WEB*INF/web.xml
 * Transition checklist 
   * org.geoserver
   * org.geoserver.catalog
@@ -169,9 +154,9 @@ context:
 GeoServerDataDirectory
 ======================
 
-* Update internals of GeoServerDataDirectory
-* Add Resource access methods to GeoServerDataDirectory
-* Transition to Resource use where possible
+* [x]  Update internals of GeoServerDataDirectory
+* [x] Add Resource access methods to GeoServerDataDirectory
+* [x] Transition to Resource use where possible
 * Checklist (106 references)
   * org.geoserver.catalog
   * org.geoserver.community.css.web
@@ -305,4 +290,4 @@ File Events
 
 * [x] Platform FileWatcher
 * [x] Security FileWatcher
-* [ ] :warning: GeoServerTeamplateLoader - looks to be complicated
+* [ ] :warning: GeoServerTemplateLoader - looks to be complicated
