@@ -41,7 +41,7 @@ function unchanged
 * [x] Update security to use Resource and Resource events directly
 rather than FileWatcher
 
-Update GeoServer codebase module by module (see also https://github.com/geoserver/geoserver/wiki/Cleaning%20up%20File%20References)
+Update GeoServer codebase module by module (see also [technical debt](https://github.com/geoserver/geoserver/wiki/Cleaning%20up%20File%20References))
   * [x] Direct use of ResourceStore/Resource and Resource.out () for
 “stream access”
   * [x]  Replace GeoServerDataDirectory.findOrCreateDir() by ResourceStore.get()
@@ -291,3 +291,4 @@ File Events
 * [x] Platform FileWatcher
 * [x] Security FileWatcher
 * [ ] :warning: GeoServerTemplateLoader - looks to be complicated
+***
