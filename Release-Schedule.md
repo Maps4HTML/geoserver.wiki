@@ -4,7 +4,7 @@ each release.
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
 2016-01-18  | 14.2            | 2.8.2            | &nbsp;              | stable release
-2015-12-18  | 13.5            | 2.7.5            | &nbsp;              | maintenance release
+2015-12-18  | 13.5            | 2.7.5            | Ian Turton          | maintenance release
 2015-12-15  | 15-M0           | 2.9-M0           | Jody                | milestone
 2015-11-18  | 13.4            | 2.7.4            | Alessio             | maintenance release (for GeoNode project)
 2015-11-18  | 14.1            | 2.8.1            | Ben                 | stable release
