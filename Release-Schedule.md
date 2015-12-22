@@ -1,8 +1,12 @@
-This page is a time table for future releases. It is used to track dates and volunteers for 
+This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
+2016-02-18  | 15.0            | 2.9.0            | &nbsp;              | initial stable release
+2016-02-04  | 15-RC1          | 2.9-RC1          | &nbsp;              | release candidate
+2016-02-04  | 15-RC1          | 2.9-RC1          | &nbsp;              | (delayed due to code sprint)
+2016-01-18  | 15-beta         | 2.9-beta         | &nbsp;              | (delayed due to code sprint)
 2016-01-18  | 14.2            | 2.8.2            | &nbsp;              | stable release
 2015-12-18  | 13.5            | 2.7.5            | Ian Turton          | maintenance release
 2015-12-15  | 15-M0           | 2.9-M0           | Jody                | milestone
