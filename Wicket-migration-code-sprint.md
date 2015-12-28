@@ -1,0 +1,11 @@
+# References
+
+Getting started: https://dzone.com/refcardz/getting-started-apache-wicket
+
+Migration references:
+* [Migrate from 1.4 to 1.5](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+1.5)
+* [Migrate from 1.5 to 6.0](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+6.0)
+* [Migrate from 6.0 to 7.0](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+7.0)
+
+Old branch [migrating a 2013 GeoServer towards 6.0 (https://github.com/geoserver/geoserver/tree/feature-upgrade-wicket16)]
+
