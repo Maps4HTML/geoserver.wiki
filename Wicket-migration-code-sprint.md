@@ -7,5 +7,5 @@ Migration references:
 * [Migrate from 1.5 to 6.0](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+6.0)
 * [Migrate from 6.0 to 7.0](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+7.0)
 
-Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver/geoserver/tree/feature-upgrade-wicket16)
+Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver/geoserver/tree/feature-upgrade-wicket16) and [full diff against its baseline](https://github.com/geoserver/geoserver/compare/6e5da7666600570970db20389384bcd6fd3b89b4...feature-upgrade-wicket16)
 
