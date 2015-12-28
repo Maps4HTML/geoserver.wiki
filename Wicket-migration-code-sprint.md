@@ -11,4 +11,5 @@ Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver
 
 # Mass changes
 
+* All missing generics
 * ResourceReference -> PackageResourceReference
