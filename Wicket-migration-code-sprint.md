@@ -1,6 +1,7 @@
 # References
 
 Getting started: https://dzone.com/refcardz/getting-started-apache-wicket
+Wicket official docs: https://ci.apache.org/projects/wicket/guide/7.x/guide/single.html
 
 Migration references:
 * [Migrate from 1.4 to 1.5](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+1.5)
