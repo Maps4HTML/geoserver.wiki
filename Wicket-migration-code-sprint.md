@@ -25,3 +25,4 @@ Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver
 * Check that WicketCallback changes did not break the callbacks (some are pretty important)
 * Check that the PageParameters migration picked the right ``to<TargetType>`` vs ``toOptional<TargetType>`` form
 * AbstractValidator is no more there, see the guide on [how to implement from interface](https://ci.apache.org/projects/wicket/guide/7.x/guide/single.html#forms2_2)
+* Component visit has changed, see [this bit of the Wicket 1.5 migration guide for reference](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+1.5#MigrationtoWicket1.5-Visitors)
