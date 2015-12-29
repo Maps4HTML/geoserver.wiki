@@ -14,7 +14,7 @@ Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver
 * All missing generics
 * ResourceReference -> PackageResourceReference
 * ParamResourceModel -> StringResourceModel (the Wicket 7 class is fluent enough that we don't need ParamResourceModel anymore)
-* ~~ PageParameters -> has been moved in a different pakage, the way to fill it is different ~~
+* ~~PageParameters -> has been moved in a different pakage, the way to fill it is different~~
 
 # TODOs
 
