@@ -24,3 +24,4 @@ Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver
 * Check internationalization
 * Check that WicketCallback changes did not break the callbacks (some are pretty important)
 * Check that the PageParameters migration picked the right ``to<TargetType>`` vs ``toOptional<TargetType>`` form
+* AbstractValidator is no more there, see the guide on [how to implement from interface](https://ci.apache.org/projects/wicket/guide/7.x/guide/single.html#forms2_2)
