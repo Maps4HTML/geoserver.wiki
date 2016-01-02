@@ -19,7 +19,9 @@ If you are in a pinch there is a set of review steps that you can perform in a s
 * **No commented out code sections**. The version control is able to tell differences between existing and past versions of a certain file, thus, the commit should not contain commented out code sections.
 * **Javadocs and comments**. Public classes and methods should have a minimum of javadoc (a simple sentence explaning what the method or class does will be sufficient), difficult parts of the code should have some comments explaining what the code does (how it does it, is evident by the code). Comments should be professional (no personal opinions or jokes), current to the code (no need to explain what was there before, unless there is a high risk of it coming back), with no reference to the comment author (in case we need to know that information, a ``git blame`` will do)
 
-All of the above checks are quick to perform, and do not require significant knowledge about the code being modified. Providing just them on one side can be seen as a follow up, better than no attention at all, on the other side might come out as petty and discourage the contributor.
+All of the above checks are quick to perform, and do not require significant knowledge about the code being modified. 
+
+Providing just them on one side can be seen as a follow up, better than no attention at all, on the other side might come out as petty and discourage the contributor.
 If the above are the only ones performed due to lack of time, it's probably a good idea to state in the review that some formal checks have been made, but that a more substantive review will follow.
 
 Substantive checks
