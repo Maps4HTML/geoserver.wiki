@@ -31,4 +31,17 @@ The following checks are the real "meat" of a review, are performed to make sure
 
 * **Backwards compatibility**. The change being proposed should not hamper backwards compatibility, every change must be performed ensuring that users can keep on upgrading the GeoServer behind their services and application without functional regressions.
 * **Standards conformance**. The change being proposed must not be at odds with GeoServer OGC standard conformance, in particular, after the change the CITE tests must keep on passing properly, and there should be no visible violation of known standards. This is not to say that we cannot occasionally break compliance, but that doing so must be controlled by a configuration flag that the admin chooses to enable, and that by default, the flag is turned off. Extensions to the standard are also welcomed, but are better discussed on the list and setup in such a way that they look like a natural extension.
-* **Performance and stability**. The change should not introduce evident performance or stability regressions. This is not to say that every pull request must be load tested, but some attention should be paid during the review to 
+* **Performance and stability**. The change should not introduce evident performance or stability regressions. This is not to say that every pull request must be load tested, but some attention should be paid during the review to changes that might be damaging in those respects, looking for heavy code, or leaks of some nature (resources that ought to to closed, heavy memory allocation, significant usage of classes with finalizers are all red flags to be checked).
+* **Thread safety**. GeoServer is, like all Java server side application, serving one request per thread. In this respect thread safety is of paramount importance. Be on the lookout for lazy initialization, stateful classes shared among threads, thread locals that fail to be properly cleaned at the end of the request.
+* **Good usage and fit with the existing code and architecture**. The code is easier to understand and maintain when it follows common pattern across the code base, and when there is little or no code duplication. Check the pull request for conformance with the existing code, and proper usage of existing facilities.
+* **Proper module usage**. There is often a strong temptation to put new functionality in core as opposed to a new community module. If this is the case, verify the functionality is indeed core worthy, that is, relevant for many users, properly documented, has core developers interested in maintaining it long term, and heavily tested.
+* **IP checks**. When there is evidence that some of the code is coming from a different code base, check the contributor actually has the rights to donate it to GeoServer, and that the original licence is compatible (or that the author owns the code, and can thus relicense it under the GPL terms).
+
+This kind of review often requires some experience with the code being modified, and will require more time and focus than the quick formal checks described in the previous section.
+
+A note for community modules
+----------------------------
+
+Community modules are a playground where little or no control is exerted, in order to ease up the development of new functionality and allow the contributors of it to come to terms with the relatively "high bar" of GeoServer code gently.
+
+Thus, most of the checks above should be toned down from demands to suggestions. However, copyright assignment and IP checks, when required, still have to be performed so that we don't get tainted code among the sources.
