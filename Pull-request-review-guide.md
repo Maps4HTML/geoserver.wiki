@@ -18,6 +18,8 @@ If you are in a pinch there is a set of review steps that you can perform in a s
 * **Copyright headers are present or have been updated**. Every source file needs a copyright header to be present and up to date. For new files ask the contributor to add the header, for files that have been updated for the first time this year, ask the header to have been updated to include the current year.
 * **No commented out code sections**. The version control is able to tell differences between existing and past versions of a certain file, thus, the commit should not contain commented out code sections.
 * **Javadocs and comments**. Public classes and methods should have a minimum of javadoc (a simple sentence explaning what the method or class does will be sufficient), difficult parts of the code should have some comments explaining what the code does (how it does it, is evident by the code). Comments should be professional (no personal opinions or jokes), current to the code (no need to explain what was there before, unless there is a high risk of it coming back), with no reference to the comment author (in case we need to know that information, a ``git blame`` will do)
+* **Code formatting**. The project has code formatting guidelines embodied in a [Eclipse code formatting template](https://github.com/geotools/geotools/tree/master/build/eclipse), for every other IDEs it's basically the official Java coding conventions (spaces instead of tabs) with "long" lines.
+* **Reformats and other changes obfuscating the actual patch**. We recommend contributors to limit changes to a minimum and avoid reformatting the code, even if the existing code is not following the existing coding conventions. Reformats can be put in separate commits if necessary.
 
 All of the above checks are quick to perform, and do not require significant knowledge about the code being modified. 
 
@@ -36,6 +38,7 @@ The following checks are the real "meat" of a review, are performed to make sure
 * **Good usage and fit with the existing code and architecture**. The code is easier to understand and maintain when it follows common pattern across the code base, and when there is little or no code duplication. Check the pull request for conformance with the existing code, and proper usage of existing facilities.
 * **Proper module usage**. There is often a strong temptation to put new functionality in core as opposed to a new community module. If this is the case, verify the functionality is indeed core worthy, that is, relevant for many users, properly documented, has core developers interested in maintaining it long term, and heavily tested.
 * **IP checks**. When there is evidence that some of the code is coming from a different code base, check the contributor actually has the rights to donate it to GeoServer, and that the original licence is compatible (or that the author owns the code, and can thus relicense it under the GPL terms).
+* **Current Java version and library usage**. Check the new code uses the current version of Java and current library facilities (JUnit, Spring) instead of using outdated structures, rolling its own replacements or adding new dependencies.
 
 This kind of review often requires some experience with the code being modified, and will require more time and focus than the quick formal checks described in the previous section.
 
