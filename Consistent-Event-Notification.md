@@ -18,7 +18,7 @@ Here are examples of stateful features along with options for making them work i
 
 * gwc cluster - TBD
 
-* wps hazelcast - uses a distributed hashmap to preserve asynchronous job status across nodes in cluster
+* wps hazelcast - uses a distributed hz hashmap to preserve asynchronous job status across nodes in cluster
 
 # GeoServer Recommendation
 
