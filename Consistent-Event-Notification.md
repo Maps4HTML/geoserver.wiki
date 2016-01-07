@@ -11,9 +11,13 @@ Here are examples of stateful features along with options for making them work i
   * hz cluster plugin - events invalidate catalog data structure, allowing it be lazily restored from jdbc config
 
 * resources - TBD
+
 * geofence - stores security configuration in a BDB database
+
 * importer - store status in a BDB backend
+
 * gwc cluster - TBD
+
 * wps hazelcast - uses a distributed hashmap to preserve asynchronous job status across nodes in cluster
 
 # GeoServer Recommendation
