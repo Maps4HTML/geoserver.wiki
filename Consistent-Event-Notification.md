@@ -5,15 +5,18 @@ Since clustering is an advanced deployment operation new functionality is not ne
 Here are examples of stateful features along with options for making them work in a clustered environment:
 
 * catalog:
-** jms cluster notification - events include enough detail to keep catalog data structure up to date
-** hz cluster plugin - events invalidate catalog data structure, allowing it be lazily restored from jdbc config
+
+  * jms cluster notification - events include enough detail to keep catalog data structure up to date
+
+  * hz cluster plugin - events invalidate catalog data structure, allowing it be lazily restored from jdbc config
+
 * resources - TBD
 * geofence - stores security configuration in a BDB database
 * importer - store status in a BDB backend
 * gwc cluster - TBD
 * wps hazelcast - uses a distributed hashmap to preserve asynchronous job status across nodes in cluster
 
-# Recommendation
+# GeoServer Recommendation
 
 Some work has already been started, both jms and hz clustering listen to catalog change events and react accordingly.
 
@@ -23,4 +26,4 @@ If we general this approach:
 2. If it helps we can consider this a "GeoServer Message Bus" used to carry events
 3. Wire catalog, resource, import, wps status, gwc status events to "GeoServer Message Bus"
 3. Refactor existing jms cluster implementation into a partial implementation handling catalog change events
-4. 
+4. Refactor hz cluster to handle catalog and resource changes
