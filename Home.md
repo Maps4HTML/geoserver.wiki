@@ -2,10 +2,11 @@ GeoServer maintains a small GitHub wiki to document our change control process. 
 
 Contents:
 
-* [Proposals](Proposals)
-* [CITE Sprint](CITE Sprint)
-* [GSOC Ideas](GSOC Ideas)
-* [Technical Debt](Technical Debt)
+* [[Proposals]]
+* [[CITE Sprint]]
+* [[Wicket migration code sprint]]
+* [[GSOC Ideas]]
+* [[Technical Debt]]
 
 ## Wiki Tips and Instructions
 
