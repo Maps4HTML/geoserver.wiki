@@ -1,4 +1,4 @@
-# GSIP 1234 - Title
+# GSIP 136 - Resource Notification Dispatcher
 
 ## Overview
 
