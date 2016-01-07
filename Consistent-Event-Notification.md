@@ -10,7 +10,7 @@ Here are examples of stateful features along with options for making them work i
 
   * hz cluster plugin - events invalidate catalog data structure, allowing it be lazily restored from jdbc config
 
-* resources - TBD
+* resources - looks like a ResourceNotificationDispatcher based on hazelcast is taking shape
 
 * geofence - stores security configuration in a BDB database
 
