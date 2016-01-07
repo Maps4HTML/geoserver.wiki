@@ -58,14 +58,15 @@ This proposal is for GeoServer 2.6-beta.
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
-* Ben Caradoc-Davies: 
-* Christian Mueller: 
-* Jody Garnett: 
-* Jukka Rahkonen: 
-* Phil Scadden: 
-* Simone Giannecchini: 
+* Alessio Fabiani
+* Andrea Aime
+* Ben Caradoc-Davies
+* Christian Mueller
+* Ian Turton
+* Jody Garnett
+* Jukka Rahkonen
+* Kevin Smith
+* Simone Giannecchini 
 
 Committers:
 
