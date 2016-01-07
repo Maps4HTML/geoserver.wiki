@@ -31,3 +31,12 @@ If we general this approach:
 3. Wire catalog, resource, import, wps status, gwc status events to "GeoServer Message Bus"
 3. Refactor existing jms cluster implementation into a partial implementation handling catalog change events
 4. Refactor hz cluster to handle catalog and resource changes
+
+# GWC Recommendation
+
+The GeoServer integration code makes use of the GeoServer Catalog Change events and provides its own implementation of GWCConfiguration.
+
+* Internally GWC has a partial event system - used to monitor disk quota (and is not cluster aware).
+* Alternatively GWC has been clustered with a shared in memory cache.
+
+The recent changes to use ResourceStore API may of improved this story (via resource change events on config file).
