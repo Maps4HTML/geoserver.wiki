@@ -4,7 +4,7 @@ Since clustering is an advanced deployment operation new functionality is not ne
 
 Here are examples of stateful features along with options for making them work in a clustered environment:
 
-* catalog:
+* config / catalog events:
 
   * jms cluster notification - events include enough detail to keep catalog data structure up to date
 
