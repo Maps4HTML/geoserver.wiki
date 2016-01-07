@@ -20,7 +20,7 @@ This proposal is for GeoServer 2.9.
 
 ### Motivation
 
-Niels has been working hard on #1361 which introduces the concept of a [ResourceNotificationDispatcher](https://github.com/NielsCharlier/geoserver/blob/jdbc_resource_store/src/platform/src/main/java/org/geoserver/platform/resource/ResourceNotificationDispatcher.java). 
+Niels has been working hard on [#1361](https://github.com/geoserver/geoserver/pull/1361) which introduces the concept of a [ResourceNotificationDispatcher](https://github.com/NielsCharlier/geoserver/blob/jdbc_resource_store/src/platform/src/main/java/org/geoserver/platform/resource/ResourceNotificationDispatcher.java). 
 
 ResourceNotificationDispatcher is injected into the ResourceStore implementation providing a centralized location to register for all resource change events. More importantly by injecting ResourceNotificationDispatcher into a ResourceStore the implementation of notification is independent of the ResourceStore being used (storage is now orthogonal to event notification).
 
