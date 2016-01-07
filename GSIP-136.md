@@ -20,13 +20,16 @@ This proposal is for GeoServer 2.9.
 
 ### Motivation
 
-Niels has been working hard on [#1361](https://github.com/geoserver/geoserver/pull/1361) which introduces the concept of a [ResourceNotificationDispatcher](https://github.com/NielsCharlier/geoserver/blob/jdbc_resource_store/src/platform/src/main/java/org/geoserver/platform/resource/ResourceNotificationDispatcher.java). 
-
-ResourceNotificationDispatcher is injected into the ResourceStore implementation providing a centralized location to register for all resource change events. More importantly by injecting ResourceNotificationDispatcher into a ResourceStore the implementation of notification is independent of the ResourceStore being used (storage is now orthogonal to event notification).
+Niels has been working hard on [#1361](https://github.com/geoserver/geoserver/pull/1361) which introduces the concept of a [ResourceNotificationDispatcher](https://github.com/NielsCharlier/geoserver/blob/jdbc_resource_store/src/platform/src/main/java/org/geoserver/platform/resource/ResourceNotificationDispatcher.java) - factoring out event handling from resource storage. 
 
 ## Proposal
 
-This proposal is a slight modification of the original ResourceStore API and the work Niels has done in #1361.
+Create an API **ResourceNotificationDispatcher** to inject into the ResourceStore implementation for management of event notification. 
+
+This provides:
+
+* A centralized location to register for all resource change events (ResourceStore.addListener / removeListener).
+* The implementation of notification is independent of the ResourceStore being used (storage is now orthogonal to event notification).
 
 ````
 public interface ResourceNotificationDispatcher {
@@ -50,6 +53,8 @@ public interface Resource {
    ...
 }
 ````
+
+This proposal is a slight modification of the original ResourceStore API and the work Niels has done in #1361 using a String path when managing listeners.
 
 ### Feedback
 
