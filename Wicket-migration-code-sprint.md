@@ -10,6 +10,8 @@ Migration references:
 
 Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver/geoserver/tree/feature-upgrade-wicket16) and [full diff against its baseline](https://github.com/geoserver/geoserver/compare/6e5da7666600570970db20389384bcd6fd3b89b4...feature-upgrade-wicket16)
 
+Previous wicket page [Wicket-UI-TODOs]
+
 # Semi-automatable Mass changes
 
 * ~~ResourceReference -> PackageResourceReference~~
