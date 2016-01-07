@@ -4,11 +4,11 @@
 
 ### Proposed By
 
-John Doe
+Ana Caroline Ferreira
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.6-beta.
+This proposal is for GeoServer 2.7.0 and later
 
 ### State
 
@@ -19,9 +19,9 @@ This proposal is for GeoServer 2.6-beta.
 * [ ] Deferred
 
 ### Motivation
-
+Optimize pushing features from database in a complete way became necessary when my work place decided to create a unique database to publish all the old shapefile in only one MER to apply Business Intelligence on it. I've already accomplished to create a pushing script using rest for workspace datasource and featureTypes using sql especific selects but I could'nt find a way to publish styles from a style table
 ## Proposal
-
+ I would like to propose for geoserver developers to create a way to push styles using a postgis table.
 ### Feedback
 
 ### Backwards Compatibility
