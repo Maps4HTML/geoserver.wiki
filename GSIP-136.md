@@ -77,6 +77,6 @@ Committers:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-113-ResourceAccessManager-to-Build-Security-Filter-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2014-05-27-tt5142734.html)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/jdbc-resource-store-platform-additions-td5241558.html)
+* [Pull Request 1361](https://github.com/geoserver/geoserver/pull/1361)
+* [GeoTools / GeoServer Meeting 2015-12-29](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2015-12-29-td5243237.html)
