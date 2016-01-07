@@ -10,4 +10,17 @@ Here are examples of stateful features along with options for making them work i
 * resources - TBD
 * geofence - stores security configuration in a BDB database
 * importer - store status in a BDB backend
+* gwc cluster - TBD
 * wps hazelcast - uses a distributed hashmap to preserve asynchronous job status across nodes in cluster
+
+# Recommendation
+
+Some work has already been started, both jms and hz clustering listen to catalog change events and react accordingly.
+
+If we general this approach:
+
+1. Review each of the of the integration points above and construct a list of the events we need to distribute
+2. If it helps we can consider this a "GeoServer Message Bus" used to carry events
+3. Wire catalog, resource, import, wps status, gwc status events to "GeoServer Message Bus"
+3. Refactor existing jms cluster implementation into a partial implementation handling catalog change events
+4. 
