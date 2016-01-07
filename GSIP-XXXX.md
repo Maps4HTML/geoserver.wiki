@@ -34,9 +34,10 @@ Project Steering Committee:
 * Andrea Aime
 * Ben Caradoc-Davies
 * Christian Mueller
+* Ian Turton
 * Jody Garnett
 * Jukka Rahkonen
-* Phil Scadden
+* Kevin Smith
 * Simone Giannecchini
 
 Committers:
