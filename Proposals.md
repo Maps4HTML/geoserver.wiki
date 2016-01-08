@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 130 - Layer Group Scale Ranges](GSIP-1305
+* [GSIP 130 - Layer Group Scale Ranges](GSIP-1305)
 * [GSIP 132 - Resource Store changes](GSIP-132)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
 * [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
