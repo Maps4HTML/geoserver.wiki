@@ -69,6 +69,8 @@ Direct migration of logic to use Resource list:
 
 ### File Example
 
+Resources should only be converted to files or directory when **absolutely necessary**.
+
 ApplicationSchemaXSD is an example that requires the use of a File:
 
     File schemaFile = null;
@@ -82,6 +84,9 @@ Migrated:
     ftSchema = Schemas.parse(schemaFile.getAbsolutePath(), locators, null);
 
 ## GeoServerResourceLoader Cut and Paste Examples
+
+**The methods below are depecrated and should not be used any longer. Files and directories
+should only be used when absolutely necessary. Stick to Resources as long as possible. **
 
 The following examples can be used during refactoring (or accomplished
 by inlining the appropriate method).
