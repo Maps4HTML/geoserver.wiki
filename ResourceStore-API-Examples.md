@@ -85,8 +85,7 @@ Migrated:
 
 ## GeoServerResourceLoader Cut and Paste Examples
 
-**The methods below are depecrated and should not be used any longer. Files and directories
-should only be used when absolutely necessary. Stick to Resources as long as possible. **
+_The methods below to create directories and files are depecrated and should not be used any longer. Files and directories should only be used when absolutely necessary. Instead, just create resources._
 
 The following examples can be used during refactoring (or accomplished
 by inlining the appropriate method).
