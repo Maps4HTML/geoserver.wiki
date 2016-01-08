@@ -69,7 +69,7 @@ Direct migration of logic to use Resource list:
 
 ### File Example
 
-Resources should only be converted to files or directory when **absolutely necessary**.
+_Resources should only be converted to files or directory when **absolutely necessary**._
 
 ApplicationSchemaXSD is an example that requires the use of a File:
 
