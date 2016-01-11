@@ -71,7 +71,7 @@ Project Steering Committee:
 * Ben Caradoc-Davies: +1
 * Christian Mueller
 * Ian Turton
-* Jody Garnett
+* Jody Garnett +1
 * Jukka Rahkonen
 * Kevin Smith: +1
 * Simone Giannecchini 
