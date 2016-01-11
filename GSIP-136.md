@@ -73,7 +73,7 @@ Project Steering Committee:
 * Ian Turton
 * Jody Garnett
 * Jukka Rahkonen
-* Kevin Smith
+* Kevin Smith: +1
 * Simone Giannecchini 
 
 Committers:
