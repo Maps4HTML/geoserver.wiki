@@ -113,7 +113,7 @@ public release.
 * [GSIP 107 - Extended Release Schedule](GSIP 107 - Extended Release Schedule)
 * [GSIP 109 - Customizable dimension default values for WMS layers](GSIP 109 - Customizable dimension default values for WMS layers)
 * [GSIP 110 - Promoting the Printing community module to extension](GSIP 110 - Promoting the Printing community module to extension)
-* [GSIP 106 - ResourceStore API](GSIP 106)
+* [GSIP 106 - ResourceStore API](GSIP-106)
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
 * [GSIP 114 - PathMapper extension point to control REST file upload locations](GSIP 114 - PathMapper extension point to control REST file upload locations)
