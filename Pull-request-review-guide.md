@@ -2,6 +2,8 @@ This guide tries to provide some guidance about pull requests code reviews, tryi
 
 First off, before reviewing, read and consider what we ask of contributors in the [official contribution guide](https://github.com/geoserver/geoserver/blob/master/CONTRIBUTING.md), as anything in there could be linked to as a minimum requirement for a pull request (GitHub also links at the document every time a new pull request is made... which is too late, but better than never).
 
+When reviewing be clear between review directives (MUST,FIX), and suggestions or ideas for improvements (SHOULD, MAY, IDEA).
+
 Fast formal checks
 ------------------
 
