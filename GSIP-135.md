@@ -23,8 +23,8 @@ This feature is intended for GeoServer 2.9.
 Choose one of:
 
 * [ ] Under Discussion
-* [X] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [X] Completed
 * [ ] Rejected
 * [ ] Deferred
 
