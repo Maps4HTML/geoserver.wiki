@@ -1,4 +1,4 @@
-# GSIP 1347 -  ResourceStore Rest API
+# GSIP 137 -  ResourceStore Rest API
 
 ## Overview
 
