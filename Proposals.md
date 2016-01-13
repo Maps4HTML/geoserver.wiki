@@ -16,7 +16,6 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 * [GSIP 111 - GetLegendGraphicsRequest Cleanup](GSIP-111)
 * [GSIP 131 - Style Generation for all formats](GSIP-131)
-* [GSIP 135 - Layer Group Extensions](GSIP-135)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -162,5 +161,6 @@ during the submission process.
 
 * [GSIP 127 - Name Validation / Migration](GSIP-127)
 * [GSIP 128 - JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
+* [GSIP 135 - Layer Group Extensions](GSIP-135)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
