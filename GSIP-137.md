@@ -65,7 +65,7 @@ Example of configuration information stored as resources:
    * PUT
      - Upload a zip file as a directory (overwrite recursively if exists)
      - return 200 (exists) 201 (new)
-   * - DELETE
+   * DELETE
      - Delete directory recursively (fail if exists but not directory, pass if doesn't exist)
      - return 200
 
