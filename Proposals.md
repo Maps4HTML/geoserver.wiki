@@ -8,6 +8,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-1305)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
 * [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
+* [GSIP 137 - ResourceStore Rest API](GSIP-137)
 
 Active Proposals
 ================
