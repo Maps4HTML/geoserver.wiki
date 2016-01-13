@@ -36,7 +36,7 @@ Example of configuration information stored as resources:
      - Download a resource (fail if directory)
      - return 200
    * POST
-     - Upload a resource, create directories on the fly (fail if exists or directory)
+     - Upload a resource, create directories on the fly (fail if exists)
      - return 201
    * PUT
      - Upload a resource, create directories on the fly (overwrite if exists, fail if directory)
