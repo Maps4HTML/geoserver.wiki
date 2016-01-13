@@ -79,9 +79,10 @@ Example of configuration information stored as resources:
 
 Email Discussion:
 
-* [Proposal: ResourceStore Rest API|http://osgeo-org.1560.x6.nabble.com/Proposal-ResourceStore-Rest-API-tt5244956.html]
-* [New REST community module supporting resumable uploads|http://osgeo-org.1560.x6.nabble.com/New-REST-community-module-supporting-resumable-uploads-tt5187967.html] (geoserver-devel)
-* [Jdbc resource store|http://osgeo-org.1560.x6.nabble.com/Jdbc-resource-store-tp5216415p5216966.html]
+* [Proposal: ResourceStore Rest API](http://osgeo-org.1560.x6.nabble.com/Proposal-ResourceStore-Rest-API-tt5244956.html)
+* [New REST community module supporting resumable uploads](http://osgeo-org.1560.x6.nabble.com/New-REST-community-module-supporting-resumable-uploads-tt5187967.html)
+* [Jdbc resource store](http://osgeo-org.1560.x6.nabble.com/Jdbc-resource-store-tp5216415p5216966.html)
+
 ### Backwards Compatibility
 
 This is new functionality, does not apply.
