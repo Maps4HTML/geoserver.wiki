@@ -30,52 +30,40 @@ Example of configuration information stored as resources:
 
 ## Proposal
 
-### `/resource</path/to/resource>`
+### `/resource</path/to/resource>[?metadata]`
 
    * GET
-     - Download a resource (fail if directory)
+     - Download a resource OR return a list of children if it is directory
      - return 200
+     - formats (for directory): HTML (default), XML, JSON
+   * GET with [?metadata]
+     - Get metadata of resource
+     - return 200
+     - formats (for directory): HTML (default), XML, JSON
    * POST
      - Upload a resource, create directories on the fly (fail if exists)
+       (Optional: Zip-file to directory is unpacked?)
      - return 201
    * PUT
-     - Upload a resource, create directories on the fly (overwrite if exists, fail if directory)
+     - Upload a resource, create directories on the fly (overwrite if exists)
+       (Optional: Zip-file to directory is unpacked?)
      - return 200 (exists) 201 (new)
    * DELETE
-     - Delete a resource (fail if directory)
+     - Delete a resource (recursive if directory)
      - return 200
 
 #### Exceptions
    * GET or DELETE for a resource that does not exist
      - return 404
-   * GET, POST, PUT or DELETE on directory
-     - return 405
    * POST for a resource that exists
      - return 405
-
-### `/dir</path/to/resource>[.<format>]`
----------------------------------
-   * GET
-     - List contents of directory with metadata. If not a directory, display metadata of single resource. If doesn't exists, return empty list.
-     - return 200
-     - format HTML (default), XML, JSON
-   * POST
-     - Upload a zip file as a directory (fail if exists)
-     - return 201
-   * PUT
-     - Upload a zip file as a directory (overwrite recursively if exists)
-     - return 200 (exists) 201 (new)
-   * DELETE
-     - Delete directory recursively (fail if exists but not directory, pass if doesn't exist)
-     - return 200
-
-#### Exceptions
-   * POST for a resource that exists
-     - 405 
+   * PUT on directory
+     - return 405
 
 ### Feedback
 
 * Q: Do we need both a resource and a dir endpoint?
+* A: made changes to use one endpoint
 
 Email Discussion:
 
