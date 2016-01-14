@@ -66,12 +66,12 @@ This change only adds methods, and clarifies javadoc behaviour, and will not bre
 
 Project Steering Committee:
 
-* Alessio Fabiani
-* Andrea Aime
+* Alessio Fabiani: 0
+* Andrea Aime: 0
 * Ben Caradoc-Davies: +1
 * Brad Hards: +1
-* Christian Mueller
-* Ian Turton
+* Christian Mueller: 0
+* Ian Turton: 0
 * Jody Garnett +1
 * Jukka Rahkonen
 * Kevin Smith: +1
