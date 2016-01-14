@@ -52,6 +52,8 @@ Example of configuration information stored as resources:
      - Delete a resource (recursive if directory)
      - return 200
 
+Also: research support for HEAD requests for metadata.
+
 #### Exceptions
    * GET or DELETE for a resource that does not exist
      - return 404
