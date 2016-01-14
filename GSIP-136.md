@@ -72,8 +72,8 @@ Project Steering Committee:
 * Brad Hards: +1
 * Christian Mueller: 0
 * Ian Turton: 0
-* Jody Garnett +1
-* Jukka Rahkonen
+* Jody Garnett: +1
+* Jukka Rahkonen: 0
 * Kevin Smith: +1
 * Simone Giannecchini 
 
