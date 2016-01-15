@@ -34,6 +34,9 @@ Justin's previous page [[Wicket-UI-TODOs]] on this subject.
 
 Some ideas for making use of Java 8 features when updating wicket code.
 
+## Lambda Expressions
+
+Lambda expressions can be automagically for interfaces that have one "abstract" method (ie @FunctionalInterface). This replaces the use of anonymous classes in many wicket examples.
 
 Use of lambda to replace IVisitor:
 
