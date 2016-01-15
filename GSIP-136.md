@@ -62,10 +62,10 @@ This proposal is a slight modification of the original ResourceStore API and the
 
 The proposal offers an explicit API for event notification, the alternative is to registering a single ResourceListener on data directory root.
 
-''''
+````
 Resource root = GeoServerResourceLoader.get( Paths.ROOT );
 root.addListener( synchronizeResources );
-''''
+````
 
 Such an alternative would quietly introduce technical debt, providing additional event notifications that must be handled in a consistent order with CatalogChangeEvents to prevent deadlock. See [[Consistent Event Notification]] for more information and additional examples.
 
