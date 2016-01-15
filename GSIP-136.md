@@ -2,7 +2,7 @@
 
 ## Overview
 
-Create an ResourceNotificationDispatcher API, to inject into the ResourceStore implementation allowing dispatch of event notification to be handled differently for a clustered environment.
+Create an **ResourceNotificationDispatcher API**, to inject into the ResourceStore implementation allowing dispatch of event notification to be handled differently for a clustered environment.
 
 ### Proposed By
 
@@ -56,7 +56,7 @@ public interface Resource {
 }
 ````
 
-This proposal is a slight modification of the original ResourceStore API and the work Niels has done in #1361 using a String path when managing listeners.
+This proposal uses String paths when managing listeners, Resources are intended to be "Flyweight" objects and delegate to the ResoruceStore add/remove listener methods to take advantage of the single dispatch provided by **ResourceNotificationDispatcher**.
 
 #### ROOT ResourceListener Alternative
 
