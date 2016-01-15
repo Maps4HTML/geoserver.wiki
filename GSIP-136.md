@@ -2,6 +2,8 @@
 
 ## Overview
 
+Create an ResourceNotificationDispatcher API, to inject into the ResourceStore implementation allowing dispatch of event notification to be handled differently for a clustered environment.
+
 ### Proposed By
 
 Jody Garnett
@@ -55,6 +57,17 @@ public interface Resource {
 ````
 
 This proposal is a slight modification of the original ResourceStore API and the work Niels has done in #1361 using a String path when managing listeners.
+
+#### ROOT ResourceListener Alternative
+
+The proposal offers an explicit API for event notification, the alternative is to registering a single ResourceListener on data directory root.
+
+''''
+Resource root = GeoServerResourceLoader.get( Paths.ROOT );
+root.addListener( synchronizeResources );
+''''
+
+Such an alternative would quietly introduce technical debt, providing additional event notifications that must be handled in a consistent order with CatalogChangeEvents to prevent deadlock. See [[Consistent Event Notification]] for more information and additional examples.
 
 ### Feedback
 
