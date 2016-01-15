@@ -14,10 +14,10 @@ This proposal is for GeoServer 2.9.
 
 ### State
 
-* [ ] Under Discussion
+* [x] Under Discussion
 * [ ] In Progress
 * [ ] Completed
-* [x] Rejected
+* [ ] Rejected
 * [ ] Deferred
 
 ### Motivation
