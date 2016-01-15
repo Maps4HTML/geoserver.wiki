@@ -29,3 +29,16 @@ Justin's previous page [[Wicket-UI-TODOs]] on this subject.
 * AbstractValidator is no more there, see the guide on [how to implement from interface](https://ci.apache.org/projects/wicket/guide/7.x/guide/single.html#forms2_2)
 * Component visit has changed, see [this bit of the Wicket 1.5 migration guide for reference](https://cwiki.apache.org/confluence/display/WICKET/Migration+to+Wicket+1.5#MigrationtoWicket1.5-Visitors)
 * IAjaxCallDecorator -> IAjaxCallListener, see the [Ajax guide for details](https://cwiki.apache.org/confluence/display/WICKET/Wicket+Ajax)
+
+# Java 8
+
+Some ideas for making use of Java 8 features when updating wicket code.
+
+
+Use of lambda to replace IVisitor:
+
+````
+visitChildren((Component c, final IVisit<Void> visit) -> {
+   c.setEnabled(enabled);
+});
+````
