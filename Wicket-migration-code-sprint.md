@@ -23,7 +23,7 @@ Justin's previous page [[Wicket-UI-TODOs]] on this subject.
 # TODOs
 
 * Add all missing generics
-* Check internationalization
+* Check internationalization (in particular, that params are properly passed down into messages, as a bonus, find a way to check for i18n keys that are no more in use).
 * Check that WicketCallback changes did not break the callbacks (some are pretty important)
 * Check that the PageParameters migration picked the right ``to<TargetType>`` vs ``toOptional<TargetType>`` form
 * AbstractValidator is no more there, see the guide on [how to implement from interface](https://ci.apache.org/projects/wicket/guide/7.x/guide/single.html#forms2_2)
