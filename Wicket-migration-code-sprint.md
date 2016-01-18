@@ -12,6 +12,8 @@ Old branch [migrating a 2013 GeoServer towards 6.0](https://github.com/geoserver
 
 Justin's previous page [[Wicket-UI-TODOs]] on this subject.
 
+Who's working on what https://docs.google.com/spreadsheets/d/1yzE9W4ZaIUcmE1XRcHCTih2mLEhMhVoZxKQl_k1n7D8/edit?ts=569d2137#gid=0
+
 # Semi-automatable Mass changes
 
 * ~~ResourceReference -> PackageResourceReference~~
