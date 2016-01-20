@@ -6,7 +6,7 @@ Create an **ResourceNotificationDispatcher API**, to inject into the ResourceSto
 
 ### Proposed By
 
-Jody Garnett
+Jody Garnett, Niels Charlier
 
 ### Assigned to Release
 
@@ -22,13 +22,18 @@ This proposal is for GeoServer 2.9.
 
 ### Motivation
 
-Niels has been working hard on [#1361](https://github.com/geoserver/geoserver/pull/1361) which introduces the concept of a [ResourceNotificationDispatcher](https://github.com/NielsCharlier/geoserver/blob/jdbc_resource_store/src/platform/src/main/java/org/geoserver/platform/resource/ResourceNotificationDispatcher.java) - factoring out event handling from resource storage. 
+Niels has been working hard on JDBCResourceStore, pull request [#1361](https://github.com/geoserver/geoserver/pull/1361), which introduces the concept of a [ResourceNotificationDispatcher](https://github.com/NielsCharlier/geoserver/blob/jdbc_resource_store/src/platform/src/main/java/org/geoserver/platform/resource/ResourceNotificationDispatcher.java) - factoring out event handling from resource storage.
 
 ## Proposal
 
-Create an API **ResourceNotificationDispatcher** to inject into the ResourceStore implementation for management of event notification. 
+We have two implementations of ResourceStore:
 
-This provides:
+* FileSystemResourceStore - stores resources as files, using a FileSystemWatcher to notice changes to files or directories
+* JDBCResourceStore - stores resources as blobs, noticing changes as they are applied via ResourceStore
+
+Right now notification is built into each implementation. The proposal is to create an API **ResourceNotificationDispatcher** to inject into the ResourceStore for management of event notification.
+
+This approach provides:
 
 * A centralized location to register for all resource change events (ResourceStore.addListener / removeListener).
 * The implementation of notification is independent of the ResourceStore being used (storage is now orthogonal to event notification).
@@ -39,24 +44,46 @@ public interface ResourceNotificationDispatcher {
    void removeListener(String path, ResourceListener listener);
    void changed(ResourceNotification notification);
 }
-// inject ResourceNotificationDispatcher into ResourceStore during construction
+````
+
+The ResourceNotificationDispatcher can be injected into the ResourceStore during construction. We will need a method to access the resulting implementation:
+
+````
 public interface ResourceStore {
    ...
-   void addListener(String path, ResourceListener listener);
-   void removeListener(String path, ResourceListener listener);
+   ResourceNotificationDispatcher getResourceNotificationDispatcher();
    ...
 }
+````
+
+To complete the API we need to adjust the Resource javadocs to be clear ResourceNotificationDispatcher is being used:
+
+````
 public interface Resource {
    ...
-   // adjust javadocs to indicate this is syntatic sugar for calling ResourceStore.addListener
+   /**
+    * ..
+    * Registers listener with ResourceNotificationDispatcher.
+    * 
+    * @See ResourceNotificationDispatcher.addListener
+    */
    void addListener( ResourceListener listener);
-   // adjust javadocs to indicate this is syntatic sugar for calling ResourceStore.removeListener
+   /**
+    * ..
+    * Removes listener from ResourceNotificationDispatcher.
+    * 
+    * @See ResourceNotificationDispatcher.addListener.addListener
+    */
    void removeListener( ResourceListener listener);
    ...
 }
 ````
 
-This proposal uses String paths when managing listeners, Resources are intended to be "Flyweight" objects and delegate to the ResoruceStore add/remove listener methods to take advantage of the single dispatch provided by **ResourceNotificationDispatcher**.
+Design notes:
+
+* Email list discussion clarified that listener notification is not recursive (the Java 7 FileSystemWatcher API will only listen to a directory change, rather than recursively listen to sub folders)
+* ResourceNotificationDispatcher can take advantage of paths when notifying listeners based on a single Notification, changes to individual files can trigger Directory listener for example
+* This proposal uses String paths when managing listeners, Resources are intended to be "Flyweight" objects and delegate to the ResoruceStore add/remove listener methods to take advantage of the single dispatch provided by **ResourceNotificationDispatcher**.
 
 #### ROOT ResourceListener Alternative
 
