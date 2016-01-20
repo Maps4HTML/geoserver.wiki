@@ -2,6 +2,7 @@ This page is devoted to cleanup activities (sometimes the results of incomplete 
 
 * [Wicket-migration](Wicket-migration-code-sprint) - code sprint
 * [[Consistent Event Notification]]
+* [[UI improvements]]
 
 Completed:
 
