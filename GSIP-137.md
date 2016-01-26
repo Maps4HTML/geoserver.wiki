@@ -57,7 +57,7 @@ Methods
      - Upload a resource, create directories on the fly (overwrite if exists)
        (Optional: Zip-file to directory is unpacked?)
      - return 200 (exists) 201 (new)
-   * POST with [method=copy/move]
+   * PUT with [method=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists)
      - return 200 (exists) 201 (new)
    * DELETE
@@ -98,9 +98,9 @@ Project Steering Committee:
 * Ben Caradoc-Davies
 * Christian Mueller
 * Ian Turton
-* Jody Garnett
+* Jody Garnett +1
 * Jukka Rahkonen
-* Kevin Smith
+* Kevin Smith +1
 * Simone Giannecchini
 
 Committers:
