@@ -96,6 +96,8 @@ root.addListener( synchronizeResources );
 
 Such an alternative would quietly introduce technical debt, providing additional event notifications that must be handled in a consistent order with CatalogChangeEvents to prevent deadlock. See [[Consistent Event Notification]] for more information and additional examples.
 
+Update: Inspecting the code shows that listening to a directory is not recursive - so the proposed alternative above (listening to the ROOT directory would not work).
+
 ### Feedback
 
 ### Backwards Compatibility
