@@ -42,7 +42,7 @@ Methods
      - Download a resource OR return a list of children if it is directory
      - return 200
      - formats (for directory): HTML (default), XML, JSON
-   * GET with [?metadata=1]
+   * GET with [metadata=1]
      - Get metadata of resource
      - return 200
      - formats (for directory): HTML (default), XML, JSON
@@ -50,14 +50,14 @@ Methods
      - Upload a resource, create directories on the fly (fail if exists)
        (Optional: Zip-file to directory is unpacked?)
      - return 201
-   * POST with method=copy/move
+   * POST with [method=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (fail if exists)
      - return 201
    * PUT
      - Upload a resource, create directories on the fly (overwrite if exists)
        (Optional: Zip-file to directory is unpacked?)
      - return 200 (exists) 201 (new)
-   * POST with method=copy/move
+   * POST with [method=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists)
      - return 200 (exists) 201 (new)
    * DELETE
