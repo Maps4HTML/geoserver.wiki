@@ -30,8 +30,14 @@ Example of configuration information stored as resources:
 
 ## Proposal
 
-### `/resource</path/to/resource>[?format=<extension>][&metadata=1]]`
+### `/resource</path/to/resource>[?arguments]`
 
+Arguments
+   * format = xml | html | json
+   * metadata = 1
+   * method = copy | move
+
+Methods
    * GET
      - Download a resource OR return a list of children if it is directory
      - return 200
@@ -44,9 +50,15 @@ Example of configuration information stored as resources:
      - Upload a resource, create directories on the fly (fail if exists)
        (Optional: Zip-file to directory is unpacked?)
      - return 201
+   * POST with method=copy/move
+     - Copy/move a resource (source path specified in body), create directories on the fly (fail if exists)
+     - return 201
    * PUT
      - Upload a resource, create directories on the fly (overwrite if exists)
        (Optional: Zip-file to directory is unpacked?)
+     - return 200 (exists) 201 (new)
+   * POST with method=copy/move
+     - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists)
      - return 200 (exists) 201 (new)
    * DELETE
      - Delete a resource (recursive if directory)
