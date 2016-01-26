@@ -30,13 +30,13 @@ Example of configuration information stored as resources:
 
 ## Proposal
 
-### `/resource</path/to/resource>[?metadata]`
+### `/resource</path/to/resource>[?format=<extension>][&metadata=1]]`
 
    * GET
      - Download a resource OR return a list of children if it is directory
      - return 200
      - formats (for directory): HTML (default), XML, JSON
-   * GET with [?metadata]
+   * GET with [?metadata=1]
      - Get metadata of resource
      - return 200
      - formats (for directory): HTML (default), XML, JSON
