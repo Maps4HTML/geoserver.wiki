@@ -59,7 +59,7 @@ Also: research support for HEAD requests for metadata.
      - return 404
    * POST for a resource that exists
      - return 405
-   * PUT on directory
+   * POST/PUT file to directory
      - return 405
 
 ### Feedback
