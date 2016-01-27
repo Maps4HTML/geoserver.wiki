@@ -41,21 +41,19 @@ Methods
    * GET
      - Download a resource OR return a list of children if it is directory
      - return 200
-     - formats (for directory): HTML (default), XML, JSON
+     - formats (for directory | metadata): HTML (default), XML, JSON
    * GET with [operation=metadata]
      - Get metadata of resource
      - return 200
-     - formats (for directory): HTML (default), XML, JSON
+     - formats (for directory | metadata): HTML (default), XML, JSON
    * POST
      - Upload a resource, create directories on the fly (fail if exists)
-       (Optional: Zip-file to directory is unpacked?)
      - return 201
    * POST with [operation=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (fail if exists)
      - return 201
    * PUT
      - Upload a resource, create directories on the fly (overwrite if exists)
-       (Optional: Zip-file to directory is unpacked?)
      - return 200 (exists) 201 (new)
    * PUT with [operation=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists)
@@ -73,6 +71,34 @@ Also: research support for HEAD requests for metadata.
      - return 405
    * POST/PUT file to directory
      - return 405
+
+#### Format
+
+Examples are given in XML. The JSON and HTML formats are analogue.
+
+##### Metadata
+
+> <ResourceMetaData>
+>     <name> nameOfFile </name>
+>     <parent> path/to/parent </parent>
+>     <lastModified> date </lastModified>
+>     <type> UNDEFINED | RESOURCE | DIRECTORY </type>
+> </ResourceMetaData>
+
+##### Directories
+
+> <ResourceDirectory>
+>     <name> nameOfDirectory </name>
+>     <parent> path/to/parent </parent>
+>     <lastModified> date </lastModified>
+>     <type> DIRECTORY </type>
+>     <children>
+>         <ResourceMetaData> ... </ResourceMetadata>
+>         <ResourceMetaData> ... </ResourceMetadata>
+>         ...
+>     </children>
+> </ResourceDirectory>
+  
 
 ### Feedback
 
