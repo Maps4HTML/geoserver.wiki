@@ -93,7 +93,7 @@ This is new functionality, does not apply.
 
 Project Steering Committee:
 
-* Alessio Fabiani
+* Alessio Fabiani +1
 * Andrea Aime
 * Ben Caradoc-Davies
 * Christian Mueller
