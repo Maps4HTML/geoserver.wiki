@@ -78,27 +78,30 @@ Examples are given in XML. The JSON and HTML formats are analogue.
 
 ##### Metadata
 
-```  <ResourceMetaData>
+``` 
+   <ResourceMetaData>
       <name> nameOfFile </name>
       <parent> path/to/parent </parent>
       <lastModified> date </lastModified>
       <type> UNDEFINED | RESOURCE | DIRECTORY </type>
-  </ResourceMetaData>```
+  </ResourceMetaData>
+```
 
 ##### Directories
 
-`  <ResourceDirectory>`
-      `<name> nameOfDirectory </name>`
-      `<parent> path/to/parent </parent>`
-      `<lastModified> date </lastModified>`
-      `<type> DIRECTORY </type>`
-      `<children>`
-          `<ResourceMetaData> ... </ResourceMetadata>`
-          `<ResourceMetaData> ... </ResourceMetadata>`
-          `...`
-      `</children>`
-  `</ResourceDirectory>`
-  
+```
+<ResourceDirectory>`
+      <name> nameOfDirectory </name>
+      <parent> path/to/parent </parent>
+      <lastModified> date </lastModified>
+      <type> DIRECTORY </type>
+      <children>
+          <ResourceMetaData> ... </ResourceMetadata>
+          <ResourceMetaData> ... </ResourceMetadata>
+          ...
+      </children>` 
+</ResourceDirectory>
+```
 
 ### Feedback
 
