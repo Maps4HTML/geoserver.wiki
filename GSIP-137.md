@@ -33,9 +33,9 @@ Example of configuration information stored as resources:
 ### `/resource</path/to/resource>[?arguments]`
 
 Arguments
-   * format = xml | html | json (GET)
-   * operation = metadata (GET)
-   * operation = copy | move (POST/PUT)
+   * (GET) format = xml | html | json
+   * (GET) operation = default | metadata
+   * (PUT/POST) operation = default | copy | move
 
 Methods
    * GET
