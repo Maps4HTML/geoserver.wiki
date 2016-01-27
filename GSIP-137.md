@@ -71,6 +71,8 @@ Also: research support for HEAD requests for metadata.
      - return 405
    * POST/PUT file to directory
      - return 405
+   * POST/PUT copy/move with source path doesn't exist
+     - return 404
 
 #### Format
 
