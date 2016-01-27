@@ -33,16 +33,16 @@ Example of configuration information stored as resources:
 ### `/resource</path/to/resource>[?arguments]`
 
 Arguments
-   * format = xml | html | json
-   * metadata = 1
-   * method = copy | move
+   * format = xml | html | json (GET)
+   * operation = metadata (GET)
+   * operation = copy | move (POST/PUT)
 
 Methods
    * GET
      - Download a resource OR return a list of children if it is directory
      - return 200
      - formats (for directory): HTML (default), XML, JSON
-   * GET with [metadata=1]
+   * GET with [operation=metadata]
      - Get metadata of resource
      - return 200
      - formats (for directory): HTML (default), XML, JSON
@@ -50,14 +50,14 @@ Methods
      - Upload a resource, create directories on the fly (fail if exists)
        (Optional: Zip-file to directory is unpacked?)
      - return 201
-   * POST with [method=copy/move]
+   * POST with [operation=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (fail if exists)
      - return 201
    * PUT
      - Upload a resource, create directories on the fly (overwrite if exists)
        (Optional: Zip-file to directory is unpacked?)
      - return 200 (exists) 201 (new)
-   * PUT with [method=copy/move]
+   * PUT with [operation=copy/move]
      - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists)
      - return 200 (exists) 201 (new)
    * DELETE
