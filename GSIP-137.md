@@ -56,7 +56,7 @@ Methods
      - Upload a resource, create directories on the fly (overwrite if exists)
      - return 200 (exists) 201 (new)
    * PUT with [operation=copy/move]
-     - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists)
+     - Copy/move a resource (source path specified in body), create directories on the fly (overwrite if exists). Copying is not supported for directories.
      - return 200 (exists) 201 (new)
    * DELETE
      - Delete a resource (recursive if directory)
