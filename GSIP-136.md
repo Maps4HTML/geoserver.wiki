@@ -81,17 +81,18 @@ public interface Resource {
 
 Design notes:
 
-* Email list discussion clarified that listener notification is not recursive (the Java 7 FileSystemWatcher API will only listen to a directory change, rather than recursively listen to sub folders). This information prevents registering  single ResourceListener on the data directory root from being a viable alternative.
 * ResourceNotificationDispatcher can take advantage of paths when notifying listeners based on a single Notification, changes to individual files can trigger Directory listener for example
 * This proposal uses String paths when managing listeners, Resources are intended to be "Flyweight" objects and delegate to the ResoruceStore add/remove listener methods to take advantage of the single dispatch provided by **ResourceNotificationDispatcher**.
 
 ### Feedback
 
-Initial response was largely +0 due to lack of time stalling the proposal.
+Initial vote stalled (too many +0 votes to pass) largely due to lack of time to review.
 
 Further discussion clarified the above proposal but did not change the approach.
 
 Providing access to ResourceNotificationDispatcher replaced use of additional add/remove Listener methods.
+
+Email list discussion clarified that listener notification is not recursive (the Java 7 FileSystemWatcher API will only listen to a directory change, rather than recursively listen to sub folders). This information prevents registering  single ResourceListener on the data directory root from being a viable alternative.
 
 Discussion also highlights that use of Java FileSystemWatcher as a desirable undertaking (that is out of scope of this proposal).
 
