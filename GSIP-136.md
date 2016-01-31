@@ -81,24 +81,19 @@ public interface Resource {
 
 Design notes:
 
-* Email list discussion clarified that listener notification is not recursive (the Java 7 FileSystemWatcher API will only listen to a directory change, rather than recursively listen to sub folders)
+* Email list discussion clarified that listener notification is not recursive (the Java 7 FileSystemWatcher API will only listen to a directory change, rather than recursively listen to sub folders). This information prevents registering  single ResourceListener on the data directory root from being a viable alternative.
 * ResourceNotificationDispatcher can take advantage of paths when notifying listeners based on a single Notification, changes to individual files can trigger Directory listener for example
 * This proposal uses String paths when managing listeners, Resources are intended to be "Flyweight" objects and delegate to the ResoruceStore add/remove listener methods to take advantage of the single dispatch provided by **ResourceNotificationDispatcher**.
 
-#### ROOT ResourceListener Alternative
-
-The proposal offers an explicit API for event notification, the alternative is to registering a single ResourceListener on data directory root.
-
-````
-Resource root = GeoServerResourceLoader.get( Paths.ROOT );
-root.addListener( synchronizeResources );
-````
-
-Such an alternative would quietly introduce technical debt, providing additional event notifications that must be handled in a consistent order with CatalogChangeEvents to prevent deadlock. See [[Consistent Event Notification]] for more information and additional examples.
-
-Update: Inspecting the code shows that listening to a directory is not recursive - so the proposed alternative above (listening to the ROOT directory would not work).
-
 ### Feedback
+
+Initial response was largely +0 due to lack of time stalling the proposal.
+
+Further discussion clarified the above proposal but did not change the approach.
+
+Providing access to ResourceNotificationDispatcher replaced use of additional add/remove Listener methods.
+
+Discussion also highlights that use of Java FileSystemWatcher as a desirable undertaking (that is out of scope of this proposal).
 
 ### Backwards Compatibility
 
