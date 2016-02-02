@@ -35,7 +35,7 @@ Example of configuration information stored as resources:
 Arguments
    * (GET) format = xml | html | json
    * (GET) operation = default | metadata
-   * (PUT/POST) operation = default | copy | move
+   * (PUT) operation = default | copy | move
 
 Methods
    * GET
@@ -46,12 +46,6 @@ Methods
      - Get metadata of resource
      - return 200
      - formats (for directory | metadata): HTML (default), XML, JSON
-   * POST
-     - Upload a resource, create directories on the fly (fail if exists)
-     - return 201
-   * POST with [operation=copy/move]
-     - Copy/move a resource (source path specified in body), create directories on the fly (fail if exists)
-     - return 201
    * PUT
      - Upload a resource, create directories on the fly (overwrite if exists)
      - return 200 (exists) 201 (new)
@@ -67,11 +61,9 @@ Also: research support for HEAD requests for metadata.
 #### Exceptions
    * GET or DELETE for a resource that does not exist
      - return 404
-   * POST for a resource that exists
+   * PUT file to directory / copy directory
      - return 405
-   * POST/PUT file to directory / copy directory
-     - return 405
-   * POST/PUT copy/move with source path doesn't exist
+   * PUT copy/move with source path doesn't exist
      - return 404
 
 #### Format
@@ -83,7 +75,11 @@ Examples are given in XML. The JSON and HTML formats are analogue.
 ``` 
    <ResourceMetaData>
       <name> nameOfFile </name>
-      <parent> path/to/parent </parent>
+      <parent> <path> path/to/parent </path>
+           <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate"
+      href="http://localhost:8080/geoserver/rest/resource/path/to/parent?operation=metadata&format=xml" 
+            type="application/xml"/>
+      </parent>
       <lastModified> date </lastModified>
       <type> UNDEFINED | RESOURCE | DIRECTORY </type>
   </ResourceMetaData>
@@ -94,12 +90,22 @@ Examples are given in XML. The JSON and HTML formats are analogue.
 ```
 <ResourceDirectory>`
       <name> nameOfDirectory </name>
-      <parent> path/to/parent </parent>
+      <parent> <path> path/to/parent </path>
+           <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate"
+      href="http://localhost:8080/geoserver/rest/resource/path/to/parent?operation=metadata&format=xml" 
+            type="application/xml"/>
+      </parent>
       <lastModified> date </lastModified>
       <type> DIRECTORY </type>
       <children>
-          <ResourceMetaData> ... </ResourceMetadata>
-          <ResourceMetaData> ... </ResourceMetadata>
+          <child>
+                  <ResourceMetaData> ... </ResourceMetadata>
+                  <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate"
+                   href="http://localhost:8080/geoserver/rest/resource/path/to/child"/>
+          </child>
+          <child>
+                  <ResourceMetaData> ... </ResourceMetadata>
+          </child>
           ...
       </children>` 
 </ResourceDirectory>
