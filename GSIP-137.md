@@ -130,15 +130,15 @@ This is new functionality, does not apply.
 
 Project Steering Committee:
 
-* Alessio Fabiani +1
-* Andrea Aime +1
-* Ben Caradoc-Davies
-* Christian Mueller
-* Ian Turton
-* Jody Garnett +1
-* Jukka Rahkonen +0
-* Kevin Smith +1
-* Simone Giannecchini
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ben Caradoc-Davies: +1
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: +1
+* Jukka Rahkonen: +0
+* Kevin Smith: +1
+* Simone Giannecchini: 
 
 Committers:
 
