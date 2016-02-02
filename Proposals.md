@@ -7,7 +7,6 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-1305)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
-* [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
 * [GSIP 137 - ResourceStore Rest API](GSIP-137)
 
 Active Proposals
@@ -163,5 +162,6 @@ during the submission process.
 * [GSIP 127 - Name Validation / Migration](GSIP-127)
 * [GSIP 128 - JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
 * [GSIP 135 - Layer Group Extensions](GSIP-135)
+* [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
