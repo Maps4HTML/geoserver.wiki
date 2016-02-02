@@ -42,6 +42,7 @@ Methods
      - Download a resource OR return a list of children if it is directory
      - return 200
      - formats (for directory | metadata): HTML (default), XML, JSON
+       For resource downloads, mime type will be guessed from name and then content. If both fail, "application/octet-stream" will be returned.
    * GET with [operation=metadata]
      - Get metadata of resource
      - return 200
