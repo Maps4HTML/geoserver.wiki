@@ -14,8 +14,8 @@ This proposal is for GeoServer 2.9.
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [X] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -105,7 +105,7 @@ This change only adds methods, and clarifies javadoc behaviour, and will not bre
 Project Steering Committee:
 
 * Alessio Fabiani: 0
-* Andrea Aime: 0
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: +1
 * Christian Mueller: 0
