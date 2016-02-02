@@ -97,7 +97,6 @@ Examples are given in XML. The JSON and HTML formats are analogue.
             type="application/xml"/>
       </parent>
       <lastModified> date </lastModified>
-      <type> DIRECTORY </type>
       <children>
           <child>
                   <name> ... </name>
