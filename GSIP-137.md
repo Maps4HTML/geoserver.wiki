@@ -100,7 +100,7 @@ Examples are given in XML. The JSON and HTML formats are analogue.
       <type> DIRECTORY </type>
       <children>
           <child>
-                  <name> ... </name>
+                  <path> ... </path>
                   <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate"
                    href="http://localhost:8080/geoserver/rest/resource/path/to/child"/>
           </child>
