@@ -12,8 +12,8 @@ This proposal is for GeoServer 2.9.0 and later
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [X] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -66,6 +66,8 @@ Also: research support for HEAD requests for metadata.
      - return 405
    * PUT copy/move with source path doesn't exist
      - return 404
+   * POST
+     - return 405
 
 #### Format
 
@@ -82,7 +84,7 @@ Examples are given in XML. The JSON and HTML formats are analogue.
             type="application/xml"/>
       </parent>
       <lastModified> date </lastModified>
-      <type> UNDEFINED | RESOURCE | DIRECTORY </type>
+      <type> undefined | resource | directory </type>
   </ResourceMetaData>
 ```
 
