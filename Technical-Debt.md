@@ -1,6 +1,6 @@
 This page is devoted to cleanup activities (sometimes the results of incomplete [Proposals](Proposals)).
 
-* [Wicket-migration](Wicket-migration-code-sprint) - code sprint
+* [[Wicket migration code sprint]]
 * [[Consistent Event Notification]]
 * [[UI improvements]]
 
