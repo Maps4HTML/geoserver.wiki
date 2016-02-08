@@ -4,7 +4,6 @@ Contents:
 
 * [[Proposals]]
 * [[CITE Sprint]]
-* [[Wicket migration code sprint]]
 * [[GSOC Ideas]]
 * [[Technical Debt]]
 
