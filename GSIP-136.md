@@ -124,3 +124,4 @@ Committers:
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/jdbc-resource-store-platform-additions-td5241558.html)
 * [Pull Request 1361](https://github.com/geoserver/geoserver/pull/1361)
 * [GeoTools / GeoServer Meeting 2015-12-29](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2015-12-29-td5243237.html)
+* https://osgeo-org.atlassian.net/browse/GEOS-7407
