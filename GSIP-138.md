@@ -58,6 +58,10 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
   Boundless has signed a contributor license agreement covering all participants.
 
+* [ ] Ensure Copyright headers are present in all files
+
+* [ ] Run code formatter to ensure coding style consistency
+
 ### Feedback
 
 ### Backwards Compatibility
