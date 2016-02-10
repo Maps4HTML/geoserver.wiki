@@ -28,6 +28,8 @@ To supporting vector tiles as a WMS output format.
 
 ## Proposal
 
+The [following checklist](http://docs.geoserver.org/latest/en/developer/policies/community-modules.html#promoting-a-community-module) is from the developers guide:
+
 * [x] The module has at least a “handful” of users
 
   This module is included in the downstream OpenGeo Suite 4.8 release, and has been the subject of several feature requests on the mailing list.
