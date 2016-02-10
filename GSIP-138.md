@@ -42,9 +42,9 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
   TBD
 
-* [ ] The module maintains 40% test coverage
+* [x] The module maintains 40% test coverage
 
-  This requirement is not yet met.
+  Cobertura reports 59% total code coverage.
 
 * [x] The module has no IP violations
 
