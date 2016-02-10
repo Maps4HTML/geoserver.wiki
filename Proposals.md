@@ -15,6 +15,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 * [GSIP 111 - GetLegendGraphicsRequest Cleanup](GSIP-111)
 * [GSIP 131 - Style Generation for all formats](GSIP-131)
 * [GSIP 137 - ResourceStore Rest API](GSIP-137)
+* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
