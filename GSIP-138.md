@@ -1,4 +1,4 @@
-# GSIP 138 - Vector Tiles Extension
+# GSIP 138 - Promote Vector Tiles to Extension
 
 ## Overview
 
