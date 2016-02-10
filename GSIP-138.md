@@ -28,33 +28,33 @@ To supporting vector tiles as a WMS output format.
 
 ## Proposal
 
-1. The module has at least a “handful” of users
+* [x] The module has at least a “handful” of users
 
-This module is included in the downstream OpenGeo Suite 4.8 release.
+  This module is included in the downstream OpenGeo Suite 4.8 release, and has been the subject of several feature requests on the mailing list.
 
-2. The module has a designated and active maintainer
+* [x] The module has a designated and active maintainer
 
-David Blasby has actively responded to pull requests.
+  The original author Gabriel has asked David Blasby to look after pull requests.
 
-3. The module is considered “stable” by the majority of the PSC.
+* [ ] The module is considered “stable” by the majority of the PSC.
 
-We expect the codebase to be stable.
+  TBD
 
-4. The module maintains 40% test coverage
+* [ ] The module maintains 40% test coverage
 
-This requirement is not yet met.
+  This requirement is not yet met.
 
-5. The module has no IP violations
+* [x] The module has no IP violations
 
-Boundless has signed a contributor license agreement covering all participants, and is aware of GPL terms.
+  Boundless has signed a contributor license agreement covering all participants, and is aware of GPL terms.
 
-6. The module has a page in the user manual
+* [ ] The module has a page in the user manual
 
-Pending.
+  Pending.
 
-7. The maintainer has signed the GeoServer Contributor Agreement
+* [x] The maintainer has signed the GeoServer Contributor Agreement
 
-Boundless has signed a contributor license agreement covering all participants.
+  Boundless has signed a contributor license agreement covering all participants.
 
 ### Feedback
 
