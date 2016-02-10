@@ -106,7 +106,7 @@ Examples are given in XML. The JSON and HTML formats are analogue.
                    href="http://localhost:8080/geoserver/rest/resource/path/to/child"/>
           </child>
           <child>
-                  <ResourceMetaData> ... </ResourceMetadata>
+                  ...
           </child>
           ...
       </children>` 
