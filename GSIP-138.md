@@ -66,6 +66,8 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
 ### Backwards Compatibility
 
+N/A
+
 ## Voting
 
 Project Steering Committee:
