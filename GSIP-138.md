@@ -1,6 +1,8 @@
-# GSIP 138 - Promote Vector Tiles from community 
+# GSIP 138 - Vector Tiles Extension
 
 ## Overview
+
+The vector tiles community module is seeing active use, this proposal captures the steps required to make it a supported extension.
 
 ### Proposed By
 
@@ -22,8 +24,37 @@ This proposal is for GeoServer 2.10
 
 ### Motivation
 
+To supporting vector tiles as a WMS output format.
 
 ## Proposal
+
+1. The module has at least a “handful” of users
+
+This module is included in the downstream OpenGeo Suite 4.8 release.
+
+2. The module has a designated and active maintainer
+
+David Blasby has actively responded to pull requests.
+
+3. The module is considered “stable” by the majority of the PSC.
+
+We expect the codebase to be stable.
+
+4. The module maintains 40% test coverage
+
+This requirement is not yet met.
+
+5. The module has no IP violations
+
+Boundless has signed a contributor license agreement covering all participants, and is aware of GPL terms.
+
+6. The module has a page in the user manual
+
+Pending.
+
+7. The maintainer has signed the GeoServer Contributor Agreement
+
+Boundless has signed a contributor license agreement covering all participants.
 
 ### Feedback
 
@@ -45,6 +76,6 @@ Project Steering Committee:
 
 Committers:
 
-
 ## Links
 
+* https://github.com/geoserver/geoserver/tree/master/src/community/vectortiles
