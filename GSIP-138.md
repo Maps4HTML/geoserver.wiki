@@ -8,9 +8,11 @@ David Blasby
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.10 and later
+This proposal is for GeoServer 2.10
 
 ### State
+
+(writing GSIP and reviewing code)
 
 * [x] Under Discussion
 * [ ] In Progress
@@ -43,7 +45,6 @@ Project Steering Committee:
 
 Committers:
 
-* 
 
 ## Links
 
