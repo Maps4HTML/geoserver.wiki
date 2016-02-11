@@ -58,7 +58,7 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
   Boundless has signed a contributor license agreement covering all participants.
 
-### Other Task
+### Other Tasks
 
 * [ ] Ensure Copyright headers are present in all files
 
