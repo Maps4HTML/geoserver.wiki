@@ -3,6 +3,7 @@ each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
+2016-04-18  | 14.3            | 2.8.3            |                     | maintenance release
 2016-03-18  | 15.0            | 2.9.0            | &nbsp;              | initial stable release
 2016-03-04  | 15-RC1          | 2.9-RC1          | &nbsp;              | release candidate
 2016-02-18  | 15-beta         | 2.9-beta         | Jody                | 
