@@ -44,7 +44,7 @@ GeoServer 2.7
 * [GSIP 121 - WPS process security](GSIP-121)
 * [GSIP 119 - WPS clustering of asynchronous requests](GSIP-119)
 
-Earlier
+GeoServer 2.6
 
 * [GSIP 118 - Use OSGeo Corporate/Individual License](GSIP-118)
 * [GSIP 117 - Pluggable Styles](GSIP-117)
@@ -52,6 +52,9 @@ Earlier
 * [GSIP 114 - PathMapper extension point to control REST file upload locations](GSIP 114 - PathMapper extension point to control REST file upload locations)
 * [GSIP 113 - ResourceAccessManager to Build Security Filter](GSIP 113 - ResourceAccessManager to Build Security Filter)
 * [GSIP 112 - Upgrade master to Java 7](GSIP 112 - Upgrade master to Java 7)
+
+GeoServer 2.5
+
 * [GSIP 110 - Promoting the Printing community module to extension](GSIP 110 - Promoting the Printing community module to extension)
 * [GSIP 109 - Customizable dimension default values for WMS layers](GSIP 109 - Customizable dimension default values for WMS layers)
 * [GSIP 107 - Extended Release Schedule](GSIP 107 - Extended Release Schedule)
@@ -62,6 +65,9 @@ Earlier
 * [GSIP 102 -  Promoting WCS 2.0 module to core](GSIP 102 -  Promoting WCS 2.0 module to core)
 * [GSIP 101 - Promoting the DXF community module to extension](GSIP 101 - Promoting the DXF community module to extension)
 * [GSIP 100 - merge fast pure java PNG encoder as default PNG encoder](GSIP 100 - merge fast pure java PNG encoder as default PNG encoder)
+
+Earlier
+
 * [GSIP 99 - Promote CSW Module to Extensions](GSIP 99 - Promote CSW Module to Extensions)
 * [GSIP 98 - replace old KML module with new one](GSIP 98 - replace old KML module with new one)
 * [GSIP 97 - Promote CSS Styling module from Community to Extension](GSIP 97 - Promote CSS Styling module from Community to Extension)
