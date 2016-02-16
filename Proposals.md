@@ -23,7 +23,7 @@ Completed Proposals
 These proposals have been completed, and have been made available in a
 public release.
 
-GeoServer 15
+GeoServer 2.8
 
 * [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
 * [GSIP 135 - Layer Group Extensions](GSIP-135)
@@ -31,12 +31,12 @@ GeoServer 15
 * [GSIP 132 - Resource Store changes](GSIP-132)
 * [GSIP 111 - GetLegendGraphicsRequest Cleanup](GSIP-111)
 
-GeoServer 14
+GeoServer 2.8
 
 * [GSIP 129 - Dev Guide Refresh](GSIP-129)
 * [GSIP 131 - Style Generation for all formats](GSIP-131)
 
-GeoServer 13
+GeoServer 2.7
 
 * [GSIP 124 - WMS WCS Relative Time Support](GSIP-124)
 * [GSIP 123 - WPS input and execution limits](GSIP 123 WPS input and execution limits)
