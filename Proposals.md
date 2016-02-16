@@ -7,13 +7,13 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
+* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress
 
 * [GSIP 137 - ResourceStore Rest API](GSIP-137)
-* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
