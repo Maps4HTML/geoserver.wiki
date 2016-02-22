@@ -1,4 +1,4 @@
-# GSIP 139 - GeoServer Resource API
+# GSIP 139 - GeoServer Resource Browser GUI
 
 ## Overview
 
