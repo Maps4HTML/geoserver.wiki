@@ -33,7 +33,7 @@ Upload
 ![](GSIP-139/upload.png)
 
 * The 'directory' form fields will be initialised with the current directory selected in the left panel. The _..._ buttons will display another pop-up window that looks identical to the file chooser but shows resources instead of files, in which users can select a directory.  A new directory can be created by typing the appropriate path.
-* The 'name' field defaults to the name of the file on the local system. 
+* The name of the file on the local system will be the resource name. 
 * All fields are required. 
 * On clicking _Cancel_ the user is returned to the resource browser and the action is cancelled. The selected directory in the resource browser is preserved.
 * On clicking _OK_ the user is returned to the resource browser after the action is performed. The selected directory in the resource browser is preserved.
