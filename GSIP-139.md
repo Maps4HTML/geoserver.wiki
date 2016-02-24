@@ -52,7 +52,8 @@ Move/Rename
 * On clicking _OK_ the user is returned to the resource browser after the action is performed. The selected directory in the resource browser is preserved.
 
 Copy
-![](GSIP-139/create.png)
+![](GSIP-139/copy.png)
+
 * Only enabled if a resource has been selected in the right panel.
 * The 'directory' form field handled as for upload.
 * The 'name' form field will automatically be initialised with the current name
@@ -61,7 +62,7 @@ Copy
 * On clicking _OK_ the user is returned to the resource browser after the action is performed. The selected directory in the resource browser is preserved.
 
 New
-![](GSIP-139/copy.png)
+![](GSIP-139/create.png)
 
 * The 'directory' form field handled as for upload.
 * the 'name' form field will be empty
