@@ -48,11 +48,11 @@ march 1st:
 short-term:
 - Start the 2.9.x branch and back out java 8 use
 - Estimate: 1-2 days to set target=1.7 and backout any use of Java 8
-- Issue 2.9-RC1 on March 3rd
+- Issue 2.9-RC1 on March 3rd, 2.9.0 March 18th (according to schedule)
 
 long-term:
-- Spring 4 migration would still represent an outstanding risk (nobody wants to go through another wicket sprint experience)
 - Spring 4 upgrade would be required for GeoServer 2.10 March-August timeframe
+- Spring 4 migration would still represent an outstanding risk (nobody wants to go through another wicket sprint experience)
 
 **research**
 
@@ -65,6 +65,8 @@ Q: How many classes effected on master?
 Q: How stable is 2.9 series?
 > Andrea has some experience running GeoServer 2.9 in production: building on Java 8 for 2 months, a couple 2.9 systems in preproduction testing
 
+Q: Would we need to make a target=1.7 change to GeoTools?
+> Looks like Spring ASM also touches on constructor arguments, so maybe ...
 ### Upgrade Now: Delay Release and Migrate to Spring 4
 
 Migrate to Spring 4 now, delaying the GeoServer 2.9 release.
@@ -181,4 +183,3 @@ In particular, it's split in three commits:
 * If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
 * If we do not go for the Spring upgrade, no problem, it's still useful work, let's merge it right after the RC gets cut, on the new 2.10.x master? Downside, we'll have to live longer with some difficulty in backporting for new tests that are low level enough to care about servlet API
 * Continue work on community modules in -PcommunityRelease (script, rest-ext)
-
