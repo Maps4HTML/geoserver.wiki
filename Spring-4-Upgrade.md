@@ -130,34 +130,45 @@ What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
 - How much will geofence rest be affected? due to use of spring rest api
 
-## Mock Runner to Spring Migration
+## Servlet API upgrade
+
+Upgrade to Servlet 3.0.
+
+## Security
+
+Security api tends to change quite a bit between spring release.
+
+### CAS
+
+This module has been identified as heavily broken by api change.
+
+### LDAP
+
+Requires integration/test plan. 
+
+## Mock Runner to Spring-Test Migration
 
 This is likely to be the most lines of code changed, but very low risk.
 
 * branch: https://github.com/aaime/geoserver/tree/mockrunner-spring
 
-From Andrea's email:
-
-***
-
-After the discussion about the Spring upgrade Friday I thought a bit about the mockrunner removal, which is one of the items that needs to be addressed during a potential upgrade, and decided to see if I could get it off the table during the weekend.
-
-The plan was simple, use sprint-test, which provides similar classes, by:
+The plan was simple, use spring-test, which provides similar classes, by:
 
 1) creating a set of mockrunner replacements that were simple subclases of the spring-test ones (put in the platform module, which everything depends on)
 
 2) remove the mockrunner dependencies and replace them with spring-test in pom files
 
 3) perform any adaptation necessary for method and behavior incompatibilities between the two sets of classes
-
+   
 4) refactor out the subclasses leaving the code using directly sprint-test
 
-Step 3 was ... ughh... significantly less than mechanical, and I could not fix everything in community
-modules (was running out of time), but managed to get core and extension building.
+### Progress
 
-The result of this work can be found here:
+* core building
+* extension building
+* community modules - could not fix everything
 
-* https://github.com/aaime/geoserver/tree/mockrunner-spring
+Initial work can be found here https://github.com/aaime/geoserver/tree/mockrunner-spring
 
 In particular, it's split in three commits:
 
@@ -165,14 +176,9 @@ In particular, it's split in three commits:
 * set up the sprint-test subclasses as mockrunner wannabes and work out the differences in API and behavior: https://github.com/aaime/geoserver/commit/7ad36b3e3d967b28b8c9d177705724be44e2b78a
 * refactor away the mockrunner wannabe sublasses: https://github.com/aaime/geoserver/commit/2d5839e21aea1267533df2467e7b53cbcc630309
 
-Now... what to do with it? My suggestion would be:
-* If we go for the Spring upgrade, see that as my contribution to the upgrade, and merge it soon
+### Planning
+
+* If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
 * If we do not go for the Spring upgrade, no problem, it's still useful work, let's merge it right after the RC gets cut, on the new 2.10.x master? Downside, we'll have to live longer with some difficulty in backporting for new tests that are low level enough to care about servlet API
+* Continue work on community modules in -PcommunityRelease (script, rest-ext)
 
-As said, I could not get all community modules in -PcommunityRelease to pass tests, and I believe there are failures due to the switch in:
-* script
-* rest-ext
-
-Also, I did not check at all modules that are not in the -PcommunityRelease profile.
-
-***
