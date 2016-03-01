@@ -5,7 +5,7 @@ Contents:
 * [[Proposals]]
 * [[CITE Sprint]]
 * [[GSOC Ideas]]
-* [[Technical Debt]]
+* [[Maintenance]]
 
 ## Wiki Tips and Instructions
 
