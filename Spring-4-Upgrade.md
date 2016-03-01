@@ -32,7 +32,9 @@ This is likely to be the most lines of code changed, but very low risk.
 * branch: https://github.com/aaime/geoserver/tree/mockrunner-spring
 
 From Andrea's email:
-````
+
+***
+
 After the discussion about the Spring upgrade Friday I thought a bit about the mockrunner removal, which is one of the items that needs to be addressed during a potential upgrade, and decided to see if I could get it off the table during the weekend.
 
 The plan was simple, use sprint-test, which provides similar classes, by:
@@ -67,4 +69,5 @@ As said, I could not get all community modules in -PcommunityRelease to pass tes
 * rest-ext
 
 Also, I did not check at all modules that are not in the -PcommunityRelease profile.
-````
+
+***
