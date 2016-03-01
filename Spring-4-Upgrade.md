@@ -42,12 +42,13 @@ Cons
 **timeframe**
 
 march 1st:
+- (done) review amount of work to back out java 8 use, minimal work needed
 - ask PSC to decide on course of action
  
 short-term:
+- Start the 2.9.x branch and back out java 8 use
 - Estimate: 1-2 days to set target=1.7 and backout any use of Java 8
-- Estimate: 1 day to set target=1.7 and backout any use of Java 8
-- Estimate: 1-2 days to set target=1.7 and backout any use of Java 8
+- Issue 2.9-RC1 on March 3rd
 
 long-term:
 - Spring 4 migration would still represent an outstanding risk (nobody wants to go through another wicket sprint experience)
@@ -71,28 +72,48 @@ Migrate to Spring 4 now, delaying the GeoServer 2.9 release.
 This requires us to Extend GeoServer 2.8 time line:
 - We will need to backport some work need to backport (UTF-GRID for geosolutions customer commitments, wps remote, etc...)
 
+Pros:
+- We would update spring now ... and avoid what happened to wicket
+- Developers able to use Java 8 features
+- less project risk
+- Users could run with confidence on Java 8 (Meeting security policies without licensing Java 7 from oracle).
+
+Cons:
+- Delay to release schedule (2-3 months), would need to restore schedule or use 9 month schedule
+- can we do this quickly and safely?
+
+**timeframe**
+
+march 1st:
+- (done) andrea has looked into migration to spring mock library - thanks!
+- Ask christian about cas security changes identified by justin
+- Ask PSC to decide on course of action
+ 
+short-term:
+- adjust roadmap, write blog post
+- two or three weeks to get core working
+- breakout groups to migrate / test problem areas
+  - migrate tests to spring mock library
+  - security
+  - security cas
+- release 2.9-beta2
+- test plan 
+  - core well covered by tests, cite
+  - security integration will require 
+- release 2.9-rc1 and 2.9.0 release
+
+long-term:
+- release would be delayed 2-3 months, see spring 4 upgrade plan below
+- spring 4 migration would be taken care of immediately and would not represent an outstanding risk
+
 **research**
 
 Checking with key stakeholders:
 * Boundless - in favour of this, willing to commit resources to see this happen
 * GeoSolutions - require a release delay of three months, in favour but will need to scramble to meet customer contracts (example backporting work).
 
-**timeframe**
-
-short-term:
-- release would be delayed 2-3 months, see spring 4 upgrade plan below
-
-long-term:
-- spring 4 migration would be taken care of immediately and would not represent an outstanding risk
-
-Pros:
-- We would update spring now ... and avoid what happened to wicket
-- Developers able to use Java 8 features
-- less project risk
-- Users could run with confidence on Java 8 (Meeting security policies without licensing Java 7 from oracle).
-Cons:
-- Delay to release schedule (2-3 months), would need to restore schedule or use 9 month schedule
-- can we do this quickly and safely?
+Q: How difficult is it to update security CAS?
+> Want to hear back from christian (CAS is a risk identified above)
 
 # Spring 4 Upgrade
 
@@ -105,20 +126,9 @@ Justin has done some checks in October:
     - Andrea emphasis manual testing
     - Especially manual testing for CAS (it is a rewrite, not just an update)
 
-What would a timeframe look like?
-1. Two or three weeks to get something working at all
-2. Migrate/Test problem areas (such as security cas)
-3. Go through careful release and test plan
-    1. Q: could we make a test plan over the next couple of days?
-
 What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
 - How much will geofence rest be affected? due to use of spring rest api
-
-## Spring 3 to Spring Migration
-
-Q: How difficult is it to update security CAS?
-> Want to hear back from christian (CAS is a risk identified above)
 
 ## Mock Runner to Spring Migration
 
