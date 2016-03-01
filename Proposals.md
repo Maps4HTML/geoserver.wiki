@@ -24,6 +24,7 @@ public release.
 
 GeoServer 2.9
 
+* [GSIP 111 - GetLegendGraphicsRequest Cleanup](GSIP-111)
 * [GSIP 132 - Resource Store changes](GSIP-132)
 * [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
 * [GSIP 135 - Layer Group Extensions](GSIP-135)
