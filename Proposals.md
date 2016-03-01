@@ -30,7 +30,6 @@ GeoServer 2.8
 * [GSIP 135 - Layer Group Extensions](GSIP-135)
 * [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
 * [GSIP 132 - Resource Store changes](GSIP-132)
-* [GSIP 111 - GetLegendGraphicsRequest Cleanup](GSIP-111)
 
 GeoServer 2.8
 
