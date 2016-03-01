@@ -5,6 +5,9 @@ There are two plans:
 **GeoServer 2.9 with target=1.7 bytecode**
 
 short-term:
+- Estimate: 2-3 days to set target=1.7 and backout any use of Java 8
+- Estimate: 1 day to set target=1.7 and backout any use of Java 8
+- Estimate: 2-3 days to set target=1.7 and backout any use of Java 8
 
 long-term:
 - Spring 4 migration would represent an outstanding risk
