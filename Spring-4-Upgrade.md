@@ -1,7 +1,28 @@
-With the GeoServer 2.8-beta going out we have found an incompatibility with 
+With the GeoServer 2.8-beta going out we have found an incompatibility with Java 8 and the *asm* bytecode manipulation library used by Spring 4.
+
+There are two plans:
+
+**GeoServer 2.9 with target=1.7 bytecode**
+
+short-term:
+
+long-term:
+- Spring 4 migration would represent an outstanding risk
+
+**GeoServer 2.9 with Spring 4**
+
+short-term:
+- release would be delayed 2-3 months
+
+long-term:
+- spring 4 migration would be taken care of immediately and would not represent an outstanding risk
+
+# Spring 4 Upgrade
+
+## Spring 3 to Spring Migration
 
 
-h2. Mock Runner to Spring Migration
+## Mock Runner to Spring Migration
 
 * branch: https://github.com/aaime/geoserver/tree/mockrunner-spring
 
