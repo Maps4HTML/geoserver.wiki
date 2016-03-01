@@ -14,8 +14,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress
 
-* [GSIP 137 - ResourceStore Rest API](GSIP-137)
-
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
 Completed Proposals
@@ -24,12 +22,13 @@ Completed Proposals
 These proposals have been completed, and have been made available in a
 public release.
 
-GeoServer 2.8
+GeoServer 2.9
 
-* [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
-* [GSIP 135 - Layer Group Extensions](GSIP-135)
-* [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
 * [GSIP 132 - Resource Store changes](GSIP-132)
+* [GSIP 134 - Promote multidim modules from community to extensions](GSIP-134)
+* [GSIP 135 - Layer Group Extensions](GSIP-135)
+* [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
+* [GSIP 137 - ResourceStore Rest API](GSIP-137)
 
 GeoServer 2.8
 
