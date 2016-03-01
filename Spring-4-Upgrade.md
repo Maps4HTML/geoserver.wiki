@@ -1,29 +1,124 @@
-With the GeoServer 2.8-beta going out we have found an incompatibility with Java 8 and the *asm* bytecode manipulation library used by Spring 4 - resulting in two plans:
+This page gathers together Spring 4 upgrade information and planning activities.
 
-**GeoServer 2.9 with target=1.7 bytecode**
+## ASM incompatible with Java 8 Byte Code
 
-The use of target=1.7 bytecode is not strictly required, it is just safer.
+With the GeoServer 2.9-beta going out we have found an incompatibility with Java 8 and the *asm* bytecode manipulation library used by Spring 4.
 
+Q: Like what?
+> Internet research indicates ASM used to recreate dynamic proxies, so this should only happen if classes uses Java 8 byte code. Andrea researches shows the surefire way to cause this try to proxy a bean that uses Java 8 default method.
+
+Q: Where is this happening? A: Kevin working on a GWC feature branch that causes this issue
+> The feature branch introduces this problem by writing a method using java 8 syntax, no change to GeoServer interfaces, no introduction of default methods etc...
+>
+> Kevin has found the problem here (https://github.com/smithkm/geowebcache/commits/wmscap-refresh) in a feature branch of GWC. It actually looks like ASM will die when creating a proxy for any bean that uses Java 8 byte code. Unit tests for GWC do not use spring, so this was only found late in the game during manual testing.
+
+
+### Temp Fix: Build and Run with Java 8 carefully
+
+Build and run with Java 8, be careful, and depend on testing.
+
+For this plan we *can* set the compile target=1.7 byte code to catch any use of Java 8 syntax in the codebase. The use of target=1.7 bytecode is not strictly required, it is just safer.
+
+The approach would be to avoid the use of any Java 8 features ... in any bean that will be instantiated by spring.
+
+Without the use of target=1.7 any java code that is not created by spring could make use of Java 8 features.
+
+Pros:
+- This would keep our current release schedule, opening master up to spring 4 migration in march for a GeoServer 2.10 timeframe.
+- No change to bi-annual release schedule
+- Users could run with confidence on Java 8? Meeting security policies without licensing Java 7 from oracle.
+- Andrea strongly advocated for this solution
+- This would keep our current release schedule, opening master up to spring 4 migration in march for a GeoServer 2.10 timeframe.
+- No change to bi-annual release schedule
+- Users could run with "some" confidence (safety in numbers) on Java 8, would really reply on build box and user list testing
+
+Cons
+- This plan risks application stability, possibly an acceptable risk for a bad situation
+- Developers would be unwise (or prevented with target=1.8) from use Java 8 features (since they are risky and may accidentally breaking things)
+- Even with target=1.7 we are at risk from GeoTools 15 beans (or those working on custom extensions built with Java 8)
+- We would still need to migrate to Spring 4 pretty much now, but would have "more time" to get it right
+- Less "pressure" means less chance to get this issue handled promptly, funded and resolved
+
+**timeframe**
+
+march 1st:
+- ask PSC to decide on course of action
+ 
 short-term:
-- Estimate: 2-3 days to set target=1.7 and backout any use of Java 8
+- Estimate: 1-2 days to set target=1.7 and backout any use of Java 8
 - Estimate: 1 day to set target=1.7 and backout any use of Java 8
-- Estimate: 2-3 days to set target=1.7 and backout any use of Java 8
+- Estimate: 1-2 days to set target=1.7 and backout any use of Java 8
 
 long-term:
-- Spring 4 migration would represent an outstanding risk
+- Spring 4 migration would still represent an outstanding risk (nobody wants to go through another wicket sprint experience)
+- Spring 4 upgrade would be required for GeoServer 2.10 March-August timeframe
 
-**GeoServer 2.9 with Spring 4**
+**research**
+
+Q: How much work to backup Java 8 use for GeoServer 2.9?
+> This would be a 2-3 days. Is this worth it?
+
+Q: How many classes effected on master?
+> Changing jre and target=1.7 in eclipse show 35 errors (mostly lambda and function use)
+
+Q: How stable is 2.9 series?
+> Andrea has some experience running GeoServer 2.9 in production: building on Java 8 for 2 months, a couple 2.9 systems in preproduction testing
+
+### Upgrade Now: Delay Release and Migrate to Spring 4
+
+Migrate to Spring 4 now, delaying the GeoServer 2.9 release.
+
+This requires us to Extend GeoServer 2.8 time line:
+- We will need to backport some work need to backport (UTF-GRID for geosolutions customer commitments, wps remote, etc...)
+
+**research**
+
+Checking with key stakeholders:
+* Boundless - in favour of this, willing to commit resources to see this happen
+* GeoSolutions - require a release delay of three months, in favour but will need to scramble to meet customer contracts (example backporting work).
+
+**timeframe**
 
 short-term:
-- release would be delayed 2-3 months
+- release would be delayed 2-3 months, see spring 4 upgrade plan below
 
 long-term:
 - spring 4 migration would be taken care of immediately and would not represent an outstanding risk
 
+Pros:
+- We would update spring now ... and avoid what happened to wicket
+- Developers able to use Java 8 features
+- less project risk
+- Users could run with confidence on Java 8 (Meeting security policies without licensing Java 7 from oracle).
+Cons:
+- Delay to release schedule (2-3 months), would need to restore schedule or use 9 month schedule
+- can we do this quickly and safely?
+
 # Spring 4 Upgrade
+
+Justin has done some checks in October:
+- servlet api upgrade (at least 3.0)
+- mock runner library does not go that high (spring has its own mock runner)
+  - mechanical change, but not dropin replacing
+- security
+  - cas, ldap, security modules in general:
+    - Andrea emphasis manual testing
+    - Especially manual testing for CAS (it is a rewrite, not just an update)
+
+What would a timeframe look like?
+1. Two or three weeks to get something working at all
+2. Migrate/Test problem areas (such as security cas)
+3. Go through careful release and test plan
+    1. Q: could we make a test plan over the next couple of days?
+
+What will be affected?
+- Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
+- How much will geofence rest be affected? due to use of spring rest api
 
 ## Spring 3 to Spring Migration
 
+Q: How difficult is it to update security CAS?
+> Want to hear back from christian (CAS is a risk identified above)
 
 ## Mock Runner to Spring Migration
 
