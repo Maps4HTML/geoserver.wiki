@@ -1,7 +1,8 @@
-This page is devoted to cleanup activities (sometimes the results of incomplete [Proposals](Proposals)).
+This page is devoted to upcoming maintenance, version upgrades and cleanup activities (sometimes the results of incomplete [Proposals](Proposals)).
 
 Upgrades:
 
+* Java 9 - will require replacement of service provider registry (as used in GeoTools)
 * [[Spring 4 Upgrade]] - required for Java 8 compatibility
 
 Inspiration:
@@ -11,7 +12,8 @@ Inspiration:
 Technical Debt:
 * [[Consistent Event Notification]]
 
-Completed:
+## GeoServer 2.9
 
+* Upgrade to Java 8 - thanks Justin
 * [[Wicket migration code sprint]] - see [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) for details and sponsors
 * [Cleaning up File References](Cleaning up File References) - follow up to resource store api work
