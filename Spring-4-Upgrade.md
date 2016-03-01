@@ -5,12 +5,12 @@ This page gathers together Spring 4 upgrade information and planning activities.
 With the GeoServer 2.9-beta going out we have found an incompatibility with Java 8 and the *asm* bytecode manipulation library used by Spring 4.
 
 Q: Like what?
-> Internet research indicates ASM used to recreate dynamic proxies, so this should only happen if classes uses Java 8 byte code. Andrea researches shows the surefire way to cause this try to proxy a bean that uses Java 8 default method.
+> Internet research indicates ASM used to inspect a class structure and create dynamic proxies, so this should only happen if classes uses Java 8 byte code. Andrea researches shows the surefire way to cause this try to proxy a bean that uses Java 8 default method, or use java 8 syntax in a class that needs to be instantiated by Spring.
 
 Q: Where is this happening? A: Kevin working on a GWC feature branch that causes this issue
 > The feature branch introduces this problem by writing a method using java 8 syntax, no change to GeoServer interfaces, no introduction of default methods etc...
 >
-> Kevin has found the problem here (https://github.com/smithkm/geowebcache/commits/wmscap-refresh) in a feature branch of GWC. It actually looks like ASM will die when creating a proxy for any bean that uses Java 8 byte code. Unit tests for GWC do not use spring, so this was only found late in the game during manual testing.
+> Kevin has found the problem here (https://github.com/smithkm/geowebcache/commits/wmscap-refresh) in a feature branch of GWC. This is happening as Spring reads the class via asm to figure out the constructor arguments. Unit tests for GWC do not use spring, so this was only found late in the game during manual testing.
 
 
 ### Temp Fix: Build and Run with Java 8 carefully
