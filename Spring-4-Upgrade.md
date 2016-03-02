@@ -22,7 +22,7 @@ Q: Where is this happening? A: Kevin working on a GWC feature branch that causes
 | Ian Turton          | | |
 | Jody Garnett        |                        | :white_check_mark:         |
 | Jukka Rahkonen      | | |
-| Kevin Smith         | | |
+| Kevin Smith         |                        | :white_check_mark:         |
 | Simone Giannecchini | | |
 
 
