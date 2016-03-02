@@ -184,6 +184,18 @@ The plan was simple, use spring-test, which provides similar classes, by:
    
 4) refactor out the subclasses leaving the code using directly sprint-test
 
+## GeoWebCache
+
+- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
+- Spring 3.1.1
+- Very old predecessor to Spring Security: Acegi 1.0.7
+- Spring JDBC
+ - Metastore Remover
+  - Rarely used (only when upgrading from versions <= 1.3
+  - No unit tests
+ - Diskquota JDBC
+
+
 ### Progress
 
 * core building
