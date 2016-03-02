@@ -12,6 +12,8 @@ Q: Where is this happening? A: Kevin working on a GWC feature branch that causes
 >
 > Kevin has found the problem here (https://github.com/smithkm/geowebcache/commits/wmscap-refresh) in a feature branch of GWC. This is happening as Spring reads the class via asm to figure out the constructor arguments. Unit tests for GWC do not use spring, so this was only found late in the game during manual testing.
 
+Response:
+
 | member              | Buld & Run with Java 8 | Delay for Spring 4 Update  |
 | ------------------- | ---------------------- | -------------------------- |
 | Alessio Fabiani     | | |
@@ -21,7 +23,7 @@ Q: Where is this happening? A: Kevin working on a GWC feature branch that causes
 | Christian Mueller   | | |
 | Ian Turton          | | |
 | Jody Garnett        |                        | :white_check_mark:         |
-| Jukka Rahkonen      | | |
+| Jukka Rahkonen      |                        | :white_check_mark:         |
 | Kevin Smith         |                        | :white_check_mark:         |
 | Simone Giannecchini | | |
 
@@ -101,20 +103,25 @@ Cons:
 
 march 1st:
 - (done) andrea has looked into migration to spring mock library - thanks!
-- Ask christian about cas security changes identified by justin
-- Ask PSC to decide on course of action
+- (done) Ask christian about cas security changes identified by justin
+- (pending) Ask PSC to decide on course of action
  
 short-term:
 - adjust roadmap, write blog post
-- two or three weeks to get core working
-- breakout groups to migrate / test problem areas
-  - migrate tests to spring mock library
-  - security
-  - security cas
+- compile: expect 2-3 weeks to get core application working
+   - start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
+   - :white_check_mark: all core modules compile
+   - extensions
+     - security
+     - security cas
+   - community
+- test: breakout groups to migrate / test problem areas
+  - migrate tests from mock runner to spring-test
 - release 2.9-beta2
-- test plan 
-  - core well covered by tests, cite
-  - security integration will require 
+- integration testing: will require test plan and environment
+  - cite tests
+  - security LDAP testing
+  - security CAS testing
 - release 2.9-rc1 and 2.9.0 release
 
 long-term:
