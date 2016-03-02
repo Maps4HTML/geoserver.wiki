@@ -12,6 +12,19 @@ Q: Where is this happening? A: Kevin working on a GWC feature branch that causes
 >
 > Kevin has found the problem here (https://github.com/smithkm/geowebcache/commits/wmscap-refresh) in a feature branch of GWC. This is happening as Spring reads the class via asm to figure out the constructor arguments. Unit tests for GWC do not use spring, so this was only found late in the game during manual testing.
 
+| member              | Buld & Run with Java 8 | Delay for Spring 4 Update  |
+| ------------------- | ---------------------- | -------------------------- |
+| Alessio Fabiani     | | |
+| Andrea Aime         |                        | :white_check_mark:         |
+| Ben Caradoc-Davies  | | |
+| Brad Hards          | | |
+| Christian Mueller   | | |
+| Ian Turton          | | |
+| Jody Garnett        |                        | :white_check_mark:         |
+| Jukka Rahkonen      | | |
+| Kevin Smith         | | |
+| Simone Giannecchini | | |
+
 
 ### Temp Fix: Build and Run with Java 8 carefully
 
