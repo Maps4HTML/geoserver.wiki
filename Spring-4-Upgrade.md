@@ -21,7 +21,7 @@ Response:
 | Ben Caradoc-Davies  |                        | :white_check_mark:         |
 | Brad Hards          | | |
 | Christian Mueller   | | |
-| Ian Turton          | | |
+| Ian Turton          | |:white_check_mark: |
 | Jody Garnett        |                        | :white_check_mark:         |
 | Jukka Rahkonen      |                        | :white_check_mark:         |
 | Kevin Smith         |                        | :white_check_mark:         |
