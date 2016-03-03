@@ -18,7 +18,7 @@ Response:
 | ------------------- | ---------------------- | -------------------------- |
 | Alessio Fabiani     | | |
 | Andrea Aime         |                        | :white_check_mark:         |
-| Ben Caradoc-Davies  | | |
+| Ben Caradoc-Davies  |                        | :white_check_mark:         |
 | Brad Hards          | | |
 | Christian Mueller   | | |
 | Ian Turton          | | |
