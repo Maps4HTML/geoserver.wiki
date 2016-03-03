@@ -16,7 +16,7 @@ Response:
 
 | member              | Buld & Run with Java 8 | Delay for Spring 4 Update  |
 | ------------------- | ---------------------- | -------------------------- |
-| Alessio Fabiani     | | |
+| Alessio Fabiani     |                        | :white_check_mark:         |
 | Andrea Aime         |                        | :white_check_mark:         |
 | Ben Caradoc-Davies  |                        | :white_check_mark:         |
 | Brad Hards          | | |
