@@ -19,7 +19,7 @@ Response:
 | Alessio Fabiani     |                        | :white_check_mark:         |
 | Andrea Aime         |                        | :white_check_mark:         |
 | Ben Caradoc-Davies  |                        | :white_check_mark:         |
-| Brad Hards          | | |
+| Brad Hards          | :8ball: | :8ball: |
 | Christian Mueller   | | |
 | Ian Turton          | |:white_check_mark: |
 | Jody Garnett        |                        | :white_check_mark:         |
