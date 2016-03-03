@@ -9,6 +9,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 139 - GeoServer Resource Browser GUI](GSIP-139)
+* [GSIP 140 - Coverage statistics calculation](GSIP-140)
 
 Active Proposals
 ================
