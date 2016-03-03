@@ -151,14 +151,14 @@ What will be affected?
 2. Upgrades
    - Upgrade to Servlet 3.0
    - Migrate tests from mock runner to spring-test
-3. GWC
+3. GWC - also uses spring and will require update
 4. GeoFence
 5. Extensions
    - security
-   - security cas
-6. community
+   - security cas - no feedback from christian (may not be ready in time for release)
+6. community modules
 7. test: breakout groups to migrate / test problem areas
-8. release 2.9-beta2
+8. merge feature branch, release 2.9-beta2
 9. integration testing: will require test plan and environment
    - cite tests
    - security LDAP testing
