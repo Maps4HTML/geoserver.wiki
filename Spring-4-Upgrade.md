@@ -66,7 +66,7 @@ short-term:
 - Issue 2.9-RC1 on March 3rd, 2.9.0 March 18th (according to schedule)
 
 long-term:
-- Spring 4 upgrade would be required for GeoServer 2.10 March-August timeframe
+- Find finding/support to do the Spring 4 upgrade for GeoServer 2.10 (six month development window)
 - Spring 4 migration would still represent an outstanding risk (nobody wants to go through another wicket sprint experience)
 
 **research**
@@ -108,25 +108,16 @@ march 1st:
  
 short-term:
 - adjust roadmap, write blog post
-- compile: expect 2-3 weeks to get core application working
-   - start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
-   - :white_check_mark: all core modules compile
-   - extensions
-     - security
-     - security cas
-   - community
-- test: breakout groups to migrate / test problem areas
-  - migrate tests from mock runner to spring-test
-- release 2.9-beta2
-- integration testing: will require test plan and environment
-  - cite tests
-  - security LDAP testing
-  - security CAS testing
-- release 2.9-rc1 and 2.9.0 release
+- perform spring 4 upgrade immediately
+  - compile: 2-3 weeks to get core application working
+  - extensions (special attention to security, and security-cas)
+  - community
+  - test: migrate tests from mock runner to spring-test
+  - integration: CITE, security LDAP, security CAS
 
 long-term:
-- release would be delayed 2-3 months, see spring 4 upgrade plan below
-- spring 4 migration would be taken care of immediately and would not represent an outstanding risk
+- GeoServer 2.9 release would be delayed 2-3 months
+- Spring 4 migration would be taken care of immediately (and would not represent an outstanding risk)
 
 **research**
 
@@ -152,7 +143,24 @@ What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
 - How much will geofence rest be affected? due to use of spring rest api
 
-## Servlet API upgrade
+## Schedule
+
+# start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
+  - :white_check_mark: all core modules compile
+  - merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
+# Upgrade to Servlet 3.0
+# Extensions
+  - security
+  - security cas
+# community
+# test: breakout groups to migrate / test problem areas
+  - migrate tests from mock runner to spring-test
+# release 2.9-beta2
+# integration testing: will require test plan and environment
+  - cite tests
+  - security LDAP testing
+  - security CAS testing
+# release 2.9-rc1 and 2.9.0 release
 
 Upgrade to Servlet 3.0.
 
