@@ -145,24 +145,43 @@ What will be affected?
 
 ## Schedule
 
-# start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
-  - :white_check_mark: all core modules compile
-  - merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
-# Upgrade to Servlet 3.0
-# Extensions
-  - security
-  - security cas
-# community
-# test: breakout groups to migrate / test problem areas
-  - migrate tests from mock runner to spring-test
-# release 2.9-beta2
-# integration testing: will require test plan and environment
-  - cite tests
-  - security LDAP testing
-  - security CAS testing
-# release 2.9-rc1 and 2.9.0 release
+1. start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
+   - :white_check_mark: all core modules compile
+   - merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
+2. Upgrades
+   - Upgrade to Servlet 3.0
+   - Migrate tests from mock runner to spring-test
+3. GWC
+4. GeoFence
+5. Extensions
+   - security
+   - security cas
+6. community
+7. test: breakout groups to migrate / test problem areas
+8. release 2.9-beta2
+9. integration testing: will require test plan and environment
+   - cite tests
+   - security LDAP testing
+   - security CAS testing
+10. release 2.9-rc1 and 2.9.0 release
 
-Upgrade to Servlet 3.0.
+See headings below for research and planning on specific topics.
+
+## Upgrade to Servlet 3.0.
+
+Only thing like to be tricky is additional security methods (login and logout).
+
+Q: Use annotations rather than web.xml?
+> May be useful, ask on mailing list
+
+Q: split web.xml into web-fragment.xml?
+> Not really needed since we use spring to allow jars to advertise a new servlet
+
+Q: Use of Asynchronous?
+> May be useful for long running WPS requests
+
+References:
+* http://stackoverflow.com/questions/1638865/what-are-the-differences-between-servlet-2-5-and-3
 
 ## Security
 
