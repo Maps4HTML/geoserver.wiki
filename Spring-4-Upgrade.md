@@ -14,7 +14,7 @@ Q: Where is this happening? A: Kevin working on a GWC feature branch that causes
 
 Response:
 
-| member              | Buld & Run with Java 8 | Delay for Spring 4 Update  |
+| member              | Build & Run with Java 8 | Delay Release for Spring 4 Update  |
 | ------------------- | ---------------------- | -------------------------- |
 | Alessio Fabiani     |                        | :white_check_mark:         |
 | Andrea Aime         |                        | :white_check_mark:         |
@@ -25,7 +25,7 @@ Response:
 | Jody Garnett        |                        | :white_check_mark:         |
 | Jukka Rahkonen      |                        | :white_check_mark:         |
 | Kevin Smith         |                        | :white_check_mark:         |
-| Simone Giannecchini | | |
+| Simone Giannecchini |                        | :white_check_mark:         |
 
 
 ### Temp Fix: Build and Run with Java 8 carefully
