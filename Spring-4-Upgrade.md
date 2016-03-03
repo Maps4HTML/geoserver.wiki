@@ -184,19 +184,7 @@ The plan was simple, use spring-test, which provides similar classes, by:
    
 4) refactor out the subclasses leaving the code using directly sprint-test
 
-## GeoWebCache
-
-- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
-- Spring 3.1.1
-- Very old predecessor to Spring Security: Acegi 1.0.7
-- Spring JDBC
- - Metastore Remover
-  - Rarely used (only when upgrading from versions <= 1.3
-  - No unit tests
- - Diskquota JDBC
-
-
-### Progress
+**Progress**
 
 * core building
 * extension building
@@ -210,8 +198,19 @@ In particular, it's split in three commits:
 * set up the sprint-test subclasses as mockrunner wannabes and work out the differences in API and behavior: https://github.com/aaime/geoserver/commit/7ad36b3e3d967b28b8c9d177705724be44e2b78a
 * refactor away the mockrunner wannabe sublasses: https://github.com/aaime/geoserver/commit/2d5839e21aea1267533df2467e7b53cbcc630309
 
-### Planning
+**Planning**
 
 * If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
 * If we do not go for the Spring upgrade, no problem, it's still useful work, let's merge it right after the RC gets cut, on the new 2.10.x master? Downside, we'll have to live longer with some difficulty in backporting for new tests that are low level enough to care about servlet API
 * Continue work on community modules in -PcommunityRelease (script, rest-ext)
+
+## GeoWebCache
+
+- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
+- Spring 3.1.1
+- Very old predecessor to Spring Security: Acegi 1.0.7
+- Spring JDBC
+ - Metastore Remover
+  - Rarely used (only when upgrading from versions <= 1.3
+  - No unit tests
+ - Diskquota JDBC
