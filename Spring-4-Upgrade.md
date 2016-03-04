@@ -135,8 +135,8 @@ Response:
 | Andrea Aime         |                        | :white_check_mark:         |
 | Ben Caradoc-Davies  |                        | :white_check_mark:         |
 | Brad Hards          | :8ball: | :8ball: |
-| Christian Mueller   | | |
-| Ian Turton          | |:white_check_mark: |
+| Christian Mueller   |                        | :white_check_mark:         |
+| Ian Turton          |                        |:white_check_mark: |
 | Jody Garnett        |                        | :white_check_mark:         |
 | Jukka Rahkonen      |                        | :white_check_mark:         |
 | Kevin Smith         |                        | :white_check_mark:         |
