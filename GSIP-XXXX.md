@@ -1,4 +1,4 @@
-# GSIP 1234 - Title
+# GSIP 1234 - TITLE_OF_PROPOSAL
 
 ## Overview
 
