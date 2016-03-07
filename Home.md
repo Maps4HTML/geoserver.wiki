@@ -68,7 +68,6 @@ Project Steering Committee:
 * Kevin Smith: 
 * Simone Giannecchini:  
 
-
 ## Links
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-113-ResourceAccessManager-to-Build-Security-Filter-tt5135281.html)
