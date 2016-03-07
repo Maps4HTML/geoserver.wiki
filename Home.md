@@ -64,7 +64,7 @@ Project Steering Committee:
 * Christian Mueller: 
 * Ian Turton: 
 * Jody Garnett: 
-* Jukka Rahkonen
+* Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
 
