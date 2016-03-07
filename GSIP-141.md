@@ -20,7 +20,7 @@ This proposal affects all GeoServer Improvement Proposals.
 
 ### Motivation
 
-As the GeoServer Project Steering Committee has grown in size, the GSIP voting rules have had an unintended consequence: a GSIP with several supporters can be defeated by the +0 votes of well-meaning PSC members expressing their lack of concern. For example, [voting for "GSIP 136 - Resource Notification Dispatcher"](http://osgeo-org.1560.x6.nabble.com/GSIP-137-ResourceStore-REST-API-Proposal-td5247409.html) resulted in the initial defeat of the proposal by +0 votes that diluted the required majority. This GSIP would have passed if those voting +0 had simply failed to vote.
+As the GeoServer Project Steering Committee has grown in size, the GSIP voting rules have had an unintended consequence: a GSIP with several supporters can be defeated by the +0 votes of well-meaning PSC members expressing their lack of concern. For example, [voting for "GSIP-136 Resource Notification Dispatcher"](http://osgeo-org.1560.x6.nabble.com/GSIP-136-Resource-Notification-Dispatcher-td5244035.html) resulted in the initial defeat of the proposal by +0 votes that diluted the required majority. This GSIP would have passed if those voting +0 had simply failed to vote.
 
 The problem with the current GSIP voting rules is that, because every PSC member has a conditional veto (-1 vote), negative votes are never considered in the calculation of a majority, so the vote becomes a contest between supporters and those not opposed to the GSIP, which is an absurd consequence that does not seem to be understood by PSC members.
 
@@ -54,4 +54,4 @@ Project Steering Committee:
 
 ## Links
 
-* [Mailing list discussion "GSIP 136 - Resource Notification Dispatcher"](http://osgeo-org.1560.x6.nabble.com/GSIP-137-ResourceStore-REST-API-Proposal-td5247409.html)
+* [Mailing list discussion "GSIP-136 Resource Notification Dispatcher"](http://osgeo-org.1560.x6.nabble.com/GSIP-136-Resource-Notification-Dispatcher-td5244035.html)
