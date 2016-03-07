@@ -49,28 +49,25 @@ This proposal is for GeoServer 2.6-beta.
 
 ## Proposal
 
-### Feedback
-
 ### Backwards Compatibility
+
+## Feedback
 
 ## Voting
 
 Project Steering Committee:
 
-* Alessio Fabiani
-* Andrea Aime
-* Ben Caradoc-Davies
-* Brad Hards
-* Christian Mueller
-* Ian Turton
-* Jody Garnett
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: 
+* Brad Hards: 
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: 
 * Jukka Rahkonen
-* Kevin Smith
-* Simone Giannecchini 
+* Kevin Smith: 
+* Simone Giannecchini:  
 
-Committers:
-
-* 
 
 ## Links
 
