@@ -36,6 +36,8 @@ The problem with the current GSIP voting rules is that, because every PSC member
 
 * The problem of vote dilution has arisen through the increase in PSC size and activity. The change in voting rules reduces the threshold required for a GSIP to that required for a smaller PSC. The purpose of the increase in PSC size was to increase representation and the number of workers, not to increase the work required (+1 votes) to pass a single PSC.
 
+* Three +1 votes is similar to the process for granting GeoTools commit access.
+
 ## Voting
 
 Project Steering Committee:
