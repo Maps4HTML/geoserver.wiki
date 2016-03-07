@@ -26,7 +26,7 @@ The problem with the current GSIP voting rules is that, because every PSC member
 
 ## Proposal
 
-* Change the GSIP voting rule so that a GSIP is accepted if it receives three "+1" votes and no "-1" votes.
+* Change the GSIP voting rules so that a GSIP is accepted if it receives three "+1" votes and no "-1" votes.
 
 * Minor language clarifications to permit "+0"/"0"/"-0" votes, which all have no impact on voting, but permit PSC members to have their vote and opinion recorded and express their active status.
 
