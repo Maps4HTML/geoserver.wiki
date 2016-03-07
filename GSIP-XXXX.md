@@ -4,11 +4,11 @@
 
 ### Proposed By
 
-Ana Caroline Ferreira
+NAME_OF_PROPOSER
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.7.0 and later
+This proposal is for GeoServer PROPOSED_RELEASE and later.
 
 ### State
 
@@ -19,33 +19,37 @@ This proposal is for GeoServer 2.7.0 and later
 * [ ] Deferred
 
 ### Motivation
-Optimize pushing features from database in a complete way became necessary when my work place decided to create a unique database to publish all the old shapefile in only one MER to apply Business Intelligence on it. I've already accomplished to create a pushing script using rest for workspace datasource and featureTypes using sql especific selects but I could'nt find a way to publish styles from a style table
+
+WHY_YOU_WANT_THIS_CHANGE
+
 ## Proposal
- I would like to propose for geoserver developers to create a way to push styles using a postgis table.
-### Feedback
+
+WHAT_YOU_WANT_TO_CHANGE
 
 ### Backwards Compatibility
+
+LIST_ANY_BACKWARDS_COMPATIBILITY_CONSIDERATIONS
+
+## Discussion
+
+RECORD_RELEVANT_DISCUSSION_HERE
 
 ## Voting
 
 Project Steering Committee:
 
-* Alessio Fabiani
-* Andrea Aime
-* Ben Caradoc-Davies
-* Christian Mueller
-* Ian Turton
-* Jody Garnett
-* Jukka Rahkonen
-* Kevin Smith
-* Simone Giannecchini
-
-Committers:
-
-* 
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: 
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Kevin Smith: 
+* Simone Giannecchini: 
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-113-ResourceAccessManager-to-Build-Security-Filter-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2014-05-27-tt5142734.html)
+* [Email discussion](URL_OF_EMAIL_DISCUSSION_THREAD_EG_NABBLE)
+* [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/PULL_REQUEST_NUMBER)
+* [GeoTools / GeoServer Meeting MEETING_DATE ](URL_OF_MEETING_NOTES_EMAIL_EG_NABBLE)
