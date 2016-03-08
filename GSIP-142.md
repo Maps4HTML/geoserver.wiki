@@ -1,4 +1,4 @@
-# GSIP 142
+# GSIP 142 - Delay 2.8 Release for Spring 4 upgrade
 
 ## Overview
 
