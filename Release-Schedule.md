@@ -7,7 +7,7 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 ?  | 15-RC1          | 2.9-RC1          | &nbsp;              | release candidate
 2016-04-18  | 15-beta2        | 2.9-beta2        |                     | 
 2016-04-18  | 13.7            | 2.7.7            |                     | maintenance release
-2016-03-18  | 14.3            | 2.8.3            |                     | maintenance release
+2016-03-18  | 14.3            | 2.8.3            |                     | stable release
 2016-02-18  | 15-beta         | 2.9-beta         | Jody                | 
 2016-02-18  | 13.6            | 2.7.6            | Andrea              | maintenance release
 2016-01-18  | 14.2            | 2.8.2            | J&J (Jody and Jim)  | stable release
