@@ -16,7 +16,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 142 - Delay 2.8 Release for SPring 4 upgrade](GSIP-142)
+* [GSIP 142 - Delay 2.8 Release for Spring 4 upgrade](GSIP-142)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
