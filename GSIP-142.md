@@ -135,11 +135,16 @@ Q: How difficult is it to update security CAS?
 
 ### Backwards Compatibility
 
-LIST_ANY_BACKWARDS_COMPATIBILITY_CONSIDERATIONS
+Update to spring 4 will break backwards compatibility, and require updating many additional dependencies.
+
+The following will require extensive work due to api change:
+
+* spring jdbc use
+* security
 
 ## Discussion
 
-RECORD_RELEVANT_DISCUSSION_HERE
+See wiki [Spring 4 Upgrade](Spring 4 Upgrade).
 
 ## Voting
 
@@ -158,6 +163,7 @@ RECORD_RELEVANT_DISCUSSION_HERE
 
 ## Links
 
+* [Spring 4 Upgrade](Spring 4 Upgrade)
 * [Email discussion](URL_OF_EMAIL_DISCUSSION_THREAD_EG_NABBLE)
 * [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/PULL_REQUEST_NUMBER)
 * [GeoTools / GeoServer Meeting MEETING_DATE ](URL_OF_MEETING_NOTES_EMAIL_EG_NABBLE)
