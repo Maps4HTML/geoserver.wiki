@@ -164,6 +164,7 @@ See wiki [Spring 4 Upgrade](Spring 4 Upgrade).
 ## Links
 
 * [Spring 4 Upgrade](Spring 4 Upgrade)
+* [Release Schedule](Release Schedule)
 * [Email discussion](URL_OF_EMAIL_DISCUSSION_THREAD_EG_NABBLE)
 * [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/PULL_REQUEST_NUMBER)
 * [GeoTools / GeoServer Meeting MEETING_DATE ](URL_OF_MEETING_NOTES_EMAIL_EG_NABBLE)
