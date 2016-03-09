@@ -2,18 +2,21 @@ This page gathers together Spring 4 upgrade information and planning activities,
 
 # Spring 4 Upgrade
 
-Justin has done some checks in October:
+Rough idea of scope (based on Justin's research in October):
 - servlet api upgrade (at least 3.0)
 - mock runner library does not go that high (spring has its own mock runner)
   - mechanical change, but not dropin replacing
 - security
   - cas, ldap, security modules in general:
     - Andrea emphasis manual testing
-    - Especially manual testing for CAS (it is a rewrite, not just an update)
+    - EspeI wocially manual testing for CAS (it is a rewrite, not just an update)
+- rest
+  - restlet depends on servlet 2.5 (was able to get it working with exclusions)
 
 What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
-- How much will geofence rest be affected? due to use of spring rest api
+- Q: How much will geofence rest be affected? due to use of spring rest api
+- 
 
 ## Schedule
 
@@ -27,9 +30,13 @@ What will be affected?
 4. GeoFence
 5. Extensions
    - security
-   - security cas - no feedback from christian (may not be ready in time for release)
+   - security ldap
+   - security cas - some feedback from christian (may not be ready in time for release)
 6. community modules
 7. test: breakout groups to migrate / test problem areas
+   - security
+   - security ldap
+   - test rest api - look at using gsconfig for bulk testing
 8. merge feature branch, release 2.9-beta2
 9. integration testing: will require test plan and environment
    - cite tests
