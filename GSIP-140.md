@@ -19,7 +19,7 @@ This proposal is for GeoServer 2.9.
 * [ ] Deferred
 
 ### Motivation
-The interface CoverageDimensionInfo has a range of valid values (a NumberRange specifying the min and max values of the coverage band). This information is available/editable on Geoserver web interface and the REST API, but it is actually never read from the coverage, so the values are not valid unless updated by hand.
+The interface CoverageDimensionInfo has a range of valid values (a NumberRange specifying the min and max values of the coverage band). This information is available/editable on Geoserver web interface and the REST API, but it is actually never loaded from the coverage, so the values are unset unless updated by hand.
 
 The min and max values are very useful for some symbolization methods, so there should be some method to request Geoserver to read the statistics from the coverage and store them on the CoverageDimensionInfo for future usage.
 
