@@ -1,4 +1,4 @@
-This page gathers together Spring 4 upgrade information and planning activities, it also documents the discussion/decision around delaying the GeoServer 2.9 release (due to Spring 3 incompatibility with Java 8).
+This page gathers together Spring 4 upgrade information and planning activities, see [GSIP-142](GSIP=142) for the discussion/decision around delaying the GeoServer 2.9 release (due to Spring 3 incompatibility with Java 8).
 
 # Spring 4 Upgrade
 
@@ -16,7 +16,6 @@ Rough idea of scope (based on Justin's research in October):
 What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
 - Q: How much will geofence rest be affected? due to use of spring rest api
-- 
 
 ## Schedule
 
