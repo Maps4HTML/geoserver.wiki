@@ -1,4 +1,4 @@
-This page gathers together Spring 4 upgrade information and planning activities, see [GSIP-142](GSIP=142) for the discussion/decision around delaying the GeoServer 2.9 release (due to Spring 3 incompatibility with Java 8).
+This page gathers together Spring 4 upgrade information and planning activities, see [GSIP-142](GSIP-142) for the discussion/decision around delaying the GeoServer 2.9 release (due to Spring 3 incompatibility with Java 8).
 
 # Spring 4 Upgrade
 
