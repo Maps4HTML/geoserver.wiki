@@ -111,6 +111,13 @@ Planning:
 
 ## Testing 
 
+### REST API Test
+
+The rest api has undergone significant modification and requires integration testing:
+
+* Run [gsconfig](https://github.com/boundlessgeo/gsconfig) tests - should cover the geonode project
+* Run [qgis-geoserver-plugin](https://github.com/boundlessgeo/qgis-geoserver-plugin/) tests
+
 ### Security Test Plan 
 
 Test security [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html):
@@ -122,18 +129,3 @@ Test security [tutorials](http://docs.geoserver.org/latest/en/user/security/tuto
 ** Optional test against QGIS
 * [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 * [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
-
-Test PKI:
-#. Confirm the following See http://suite.opengeo.org/opengeo-docs/geoserver/security/tutorials/cert/index.html
-
-
-
-### CAS Test Plan
-
-This module has been identified as heavily broken by api change.
-
-Christian do you have any specific tests you wish to run?
-
-### Security LDAP
-
-Requires integration/test plan. 
