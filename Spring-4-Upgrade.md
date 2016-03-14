@@ -47,11 +47,13 @@ What will be affected?
    - :grey_question: define user/groups/roles
    - :grey_question: verify publication via getcapabilities
    - :grey_question: verify access via GetMap
-11. integration test rest api
+11. integration test security cas
+   - if available
+12. integration test rest api
     - :grey_question: test rest api against docs
     - look at using gsconfig for bulk testing
-12. release 2.9-rc1 (end of feature freeze)
-13. 2.9.0 release
+13. release 2.9-rc1 (end of feature freeze)
+14. 2.9.0 release
 
 See headings below for research and planning on specific topics.
 
