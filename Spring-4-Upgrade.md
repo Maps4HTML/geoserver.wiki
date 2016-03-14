@@ -19,24 +19,29 @@ What will be affected?
 
 ## Schedule
 
-1. start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
+1. Start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
    - :white_check_mark: all core modules compile
-   - merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
-2. GeoServer version upgrades and migrations
-   - :white_check_mark: Upgrade to Servlet 3.0
-   - :grey_question: Migrate tests from mock runner to spring-test
-3. GWC - also uses spring and will require update
+   - :white_check_mark: merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
+2. :white_check_mark: Upgrade to Servlet 3.0
+3. Migrate tests from mock runner to spring-test
+   * (/) core building
+   * (/) extension building
+   * :grey_question: community modules (-PcommunityRelease) could not fix everything
+4. GWC - also uses spring and will require update
    - :white_check_mark: Upgrade to Servlet 3.0
    - :grey_question: Migrate from Acegi 1.0.7 to Spring Security
-4. GeoFence
+5. GeoFence
    - status unknown 
-5. Extensions
+6. Extensions
    - :white_check_mark: security
    - :white_check_mark: security ldap
    - :white_check_mark: security cas - some feedback from christian (may not be ready in time for release)
-6. community modules
-   - communityRelease
-   - jdbconfig
+7. community modules (-PcommunityRelease)
+   - :grey_question: Migrate to spring-test
+8. test geoserver security
+   - :grey_question: define user/groups/roles
+   - :grey_question: verify publication via getcapabilities
+9. test security ldap
 7. test: breakout groups to migrate / test problem areas
    - security
    - security ldap
@@ -96,13 +101,11 @@ The plan was simple, use spring-test, which provides similar classes, by:
 
 **Progress**
 
-* core building
-* extension building
-* community modules - could not fix everything
+* (/) core building
+* (/) extension building
+* community modules (-PcommunityRelease) could not fix everything
 
-Initial work can be found here https://github.com/aaime/geoserver/tree/mockrunner-spring
-
-In particular, it's split in three commits:
+Initial work https://github.com/aaime/geoserver/tree/mockrunner-spring has now been merged:
 
 * pom file modifications: https://github.com/aaime/geoserver/commit/144a178bd8618b0c6b96d1ef91ce3f83a8132ed3
 * set up the sprint-test subclasses as mockrunner wannabes and work out the differences in API and behavior: https://github.com/aaime/geoserver/commit/7ad36b3e3d967b28b8c9d177705724be44e2b78a
