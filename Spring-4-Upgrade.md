@@ -113,6 +113,21 @@ Planning:
 
 ### Security Test Plan 
 
+Test security [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html):
+
+* [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html) (or [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
+* [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html)
+* Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html)
+** This requires Tomcat
+** Optional test against QGIS
+* [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
+* [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
+
+Test PKI:
+#. Confirm the following See http://suite.opengeo.org/opengeo-docs/geoserver/security/tutorials/cert/index.html
+
+
+
 ### CAS Test Plan
 
 This module has been identified as heavily broken by api change.
