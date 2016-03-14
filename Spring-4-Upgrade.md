@@ -24,8 +24,8 @@ What will be affected?
    - :white_check_mark: merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
 2. :white_check_mark: Upgrade to Servlet 3.0
 3. Migrate tests from mock runner to spring-test
-   * (/) core building
-   * (/) extension building
+   * :white_check_mark: core building
+   * :white_check_mark: extension building
    * :grey_question: community modules (-PcommunityRelease) could not fix everything
 4. GWC - also uses spring and will require update
    - :white_check_mark: Upgrade to Servlet 3.0
@@ -51,7 +51,7 @@ What will be affected?
     - :grey_question: test rest api against docs
     - look at using gsconfig for bulk testing
 12. release 2.9-rc1 (end of feature freeze)
-13. and 2.9.0 release
+13. 2.9.0 release
 
 See headings below for research and planning on specific topics.
 
