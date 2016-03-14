@@ -17,6 +17,12 @@ What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
 - Q: How much will geofence rest be affected? due to use of spring rest api
 
+Q: Upgrade to Servlet 3.0.
+>  Only thing like to be tricky is additional security methods (login and logout).
+
+Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
+> option to split web.xml into web-fragment.xml, use of of Asynchronous (see [reference](http://stackoverflow.com/questions/1638865/what-are-the-differences-between-servlet-2-5-and-3) ).
+
 ## Schedule
 
 1. Start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
@@ -57,33 +63,16 @@ What will be affected?
 
 See headings below for research and planning on specific topics.
 
-## Upgrade to Servlet 3.0.
+## GeoWebCache
 
-Only thing like to be tricky is additional security methods (login and logout).
-
-Q: Use annotations rather than web.xml?
-> May be useful, ask on mailing list
-
-Q: split web.xml into web-fragment.xml?
-> Not really needed since we use spring to allow jars to advertise a new servlet
-
-Q: Use of Asynchronous?
-> May be useful for long running WPS requests
-
-References:
-* http://stackoverflow.com/questions/1638865/what-are-the-differences-between-servlet-2-5-and-3
-
-## Security
-
-Security api tends to change quite a bit between spring release.
-
-### CAS
-
-This module has been identified as heavily broken by api change.
-
-### LDAP
-
-Requires integration/test plan. 
+- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
+- Spring 3.1.1
+- Very old predecessor to Spring Security: Acegi 1.0.7
+- Spring JDBC
+ - Metastore Remover
+  - Rarely used (only when upgrading from versions <= 1.3
+  - No unit tests
+ - Diskquota JDBC
 
 ## Mock Runner to Spring-Test Migration
 
@@ -101,7 +90,7 @@ The plan was simple, use spring-test, which provides similar classes, by:
    
 4) refactor out the subclasses leaving the code using directly sprint-test
 
-**Progress**
+Progress:
 
 * (/) core building
 * (/) extension building
@@ -113,19 +102,23 @@ Initial work https://github.com/aaime/geoserver/tree/mockrunner-spring has now b
 * set up the sprint-test subclasses as mockrunner wannabes and work out the differences in API and behavior: https://github.com/aaime/geoserver/commit/7ad36b3e3d967b28b8c9d177705724be44e2b78a
 * refactor away the mockrunner wannabe sublasses: https://github.com/aaime/geoserver/commit/2d5839e21aea1267533df2467e7b53cbcc630309
 
-**Planning**
+Planning:
 
-* If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
-* If we do not go for the Spring upgrade, no problem, it's still useful work, let's merge it right after the RC gets cut, on the new 2.10.x master? Downside, we'll have to live longer with some difficulty in backporting for new tests that are low level enough to care about servlet API
-* Continue work on community modules in -PcommunityRelease (script, rest-ext)
+* (/) If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
+  
+  This was merged to the feature branch.
+* :grey_question: Continue work on community modules in -PcommunityRelease (script, rest-ext)
 
-## GeoWebCache
+## Testing 
 
-- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
-- Spring 3.1.1
-- Very old predecessor to Spring Security: Acegi 1.0.7
-- Spring JDBC
- - Metastore Remover
-  - Rarely used (only when upgrading from versions <= 1.3
-  - No unit tests
- - Diskquota JDBC
+### Security Test Plan 
+
+### CAS Test Plan
+
+This module has been identified as heavily broken by api change.
+
+Christian do you have any specific tests you wish to run?
+
+### Security LDAP
+
+Requires integration/test plan. 
