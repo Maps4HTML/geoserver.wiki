@@ -125,7 +125,9 @@ Test security [tutorials](http://docs.geoserver.org/latest/en/user/security/tuto
 * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html) (or [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
 * [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html)
 * Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html)
-** This requires Tomcat
-** Optional test against QGIS
+
+  * This requires Tomcat
+  * Optional test against QGIS
+
 * [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 * [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
