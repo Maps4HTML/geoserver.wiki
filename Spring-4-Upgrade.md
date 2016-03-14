@@ -92,8 +92,8 @@ The plan was simple, use spring-test, which provides similar classes, by:
 
 Progress:
 
-* (/) core building
-* (/) extension building
+* :white_check_mark: core building
+* :white_check_mark: extension building
 * community modules (-PcommunityRelease) could not fix everything
 
 Initial work https://github.com/aaime/geoserver/tree/mockrunner-spring has now been merged:
