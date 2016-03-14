@@ -41,17 +41,20 @@ What will be affected?
 8. test geoserver security
    - :grey_question: define user/groups/roles
    - :grey_question: verify publication via getcapabilities
+   - :grey_question: verify access via GetMap
 9. test security ldap
-7. test: breakout groups to migrate / test problem areas
-   - security
-   - security ldap
-   - test rest api - look at using gsconfig for bulk testing
-8. merge feature branch, release 2.9-beta2
-9. integration testing: will require test plan and environment
+   - :grey_question: define user/groups/roles
+   - :grey_question: verify publication via getcapabilities
+   - :grey_question: verify access via GetMap
+10. test rest api
+    - :grey_question: test rest api against docs
+    - look at using gsconfig for bulk testing
+11. merge feature branch, release 2.9-beta2
+12. integration testing: will require test plan and environment
    - cite tests
    - security LDAP testing
    - security CAS testing
-10. release 2.9-rc1 and 2.9.0 release
+13. release 2.9-rc1 and 2.9.0 release
 
 See headings below for research and planning on specific topics.
 
