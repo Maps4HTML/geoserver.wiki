@@ -104,7 +104,7 @@ Initial work https://github.com/aaime/geoserver/tree/mockrunner-spring has now b
 
 Planning:
 
-* (/) If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
+* :white_check_mark: If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
   
   This was merged to the feature branch.
 * :grey_question: Continue work on community modules in -PcommunityRelease (script, rest-ext)
