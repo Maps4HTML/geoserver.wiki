@@ -118,16 +118,41 @@ The rest api has undergone significant modification and requires integration tes
 * Run [gsconfig](https://github.com/boundlessgeo/gsconfig) tests - should cover the geonode project
 * Run [qgis-geoserver-plugin](https://github.com/boundlessgeo/qgis-geoserver-plugin/) tests
 
-### Security Test Plan 
+### Security Test
 
 Test security [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html):
 
-* [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html) (or [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
+Authentication:
 * [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html)
-* Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html)
-
-  * This requires Tomcat
-  * Optional test against QGIS
-
+* Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html) - requires tomcat, consider optional qgis testing
 * [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 * [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
+
+Authorization:
+
+* Roles: Reader, Editor (with parent Reader)
+* Groups: Employees, Visitors
+* Users: Bob (Employee), Alice (Visitor)
+
+Data security:
+* topp.* read ROLE_AUTHENTICATED 
+
+Service security:
+
+* wfs.* Reader, ADMIN
+* wfs.Transaction Editor, ADMIN
+
+Test:
+* Test GetCapabilities to verify data authorization
+* Test GetMap to verify data authorization
+* Test DescribeFeatureType to verify service authorization
+* Test GetMap Transaction to verify service authorization
+
+### Security LDAP
+
+Either:
+
+* [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
+* [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
+
+Tutorials provide adequate test.
