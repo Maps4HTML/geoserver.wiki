@@ -22,16 +22,21 @@ What will be affected?
 1. start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
    - :white_check_mark: all core modules compile
    - merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
-2. Upgrades
-   - Upgrade to Servlet 3.0
-   - Migrate tests from mock runner to spring-test
+2. GeoServer version upgrades and migrations
+   - :white_check_mark: Upgrade to Servlet 3.0
+   - :grey_question: Migrate tests from mock runner to spring-test
 3. GWC - also uses spring and will require update
+   - :white_check_mark: Upgrade to Servlet 3.0
+   - :grey_question: Migrate from Acegi 1.0.7 to Spring Security
 4. GeoFence
+   - status unknown 
 5. Extensions
-   - security
-   - security ldap
-   - security cas - some feedback from christian (may not be ready in time for release)
+   - :white_check_mark: security
+   - :white_check_mark: security ldap
+   - :white_check_mark: security cas - some feedback from christian (may not be ready in time for release)
 6. community modules
+   - communityRelease
+   - jdbconfig
 7. test: breakout groups to migrate / test problem areas
    - security
    - security ldap
