@@ -37,28 +37,32 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
    - :white_check_mark: Upgrade to Servlet 3.0
    - :grey_question: Migrate from Acegi 1.0.7 to Spring Security
 5. GeoFence
-   - status unknown 
+   - :grey_question: status unknown 
 6. Extensions
    - :white_check_mark: security
    - :white_check_mark: security ldap
    - :white_check_mark: security cas - some feedback from christian (may not be ready in time for release)
 7. community modules (-PcommunityRelease)
-   - :grey_question: Migrate to spring-test
+   - :white_check_mark: Migrate modules to spring4 and spring-test
+   - :warning: geofence-server
+   - :warning: geofence-server
 8. merge feature branch, release 2.9-beta2
 9. integration test geoserver security
    - :grey_question: define user/groups/roles
    - :grey_question: verify publication via getcapabilities
    - :grey_question: verify access via GetMap
 10. integration test security ldap
-   - :grey_question: define user/groups/roles
-   - :grey_question: verify publication via getcapabilities
-   - :grey_question: verify access via GetMap
+    - :grey_question: define user/groups/roles
+    - :grey_question: verify publication via getcapabilities
+    - :grey_question: verify access via GetMap
 11. integration test security cas
-   - if available
+    - if available
 12. integration test rest api
     - :grey_question: test rest api against docs
     - look at using gsconfig for bulk testing
-13. release 2.9-rc1 (end of feature freeze)
+13. Two options
+    - a) release 2.9-RC1 (end of feature freeze)
+    - b) release 2.9-beta3 (open master up to commits again while we await production feedback)
 14. 2.9.0 release
 
 See headings below for research and planning on specific topics.
