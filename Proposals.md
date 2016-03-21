@@ -11,6 +11,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 139 - GeoServer Resource Browser GUI](GSIP-139)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 141 - Change GSIP voting rules from majority to three positive votes](GSIP-141)
+* [GSIP 143 - Extension Status](GSIP-143)
 
 Active Proposals
 ================
