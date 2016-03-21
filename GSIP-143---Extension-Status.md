@@ -27,6 +27,14 @@ It's tricky/tedious to tell which extensions are installed and what versions are
 
 ## Proposal
 
+### Status Page
+
+Open to suggestions, recommend adding an "extensions" tab to the existing status page.
+
+### REST API
+
+Similar to about/manifest we propose an about/extension endpoint.
+
 ### Backwards Compatibility
 
 ## Feedback
