@@ -20,7 +20,7 @@ Choose one of:
 
 * [x] Under Discussion
 * [x] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected,
 * [ ] Deferred
 
@@ -144,21 +144,21 @@ Voting
 Links
 -----
 
--   [[https://github.com/geoserver/geoserver/pull/551](https://github.com/geoserver/geoserver/pull/551)]
+-   [https://github.com/geoserver/geoserver/pull/551](https://github.com/geoserver/geoserver/pull/551)
     Revised GetCapabilities/GetLegendGraphics Pull Request
 -   [Email
     Discussion](http://osdir.com/ml/geoserver-development-geospatial-java/2014-03/msg00518.html)
     GSIP 111 email discussion
--   [[http://jira.codehaus.org/browse/GEOS-6425](http://jira.codehaus.org/browse/GEOS-6425)]
+-   [http://jira.codehaus.org/browse/GEOS-6425](http://jira.codehaus.org/browse/GEOS-6425)
     Allow ExternalGraphics reference in WMS GetCapabilities
 
 Previous:
 
--   [[http://jira.codehaus.org/browse/GEOS-6245](http://jira.codehaus.org/browse/GEOS-6245)]
+-   [http://jira.codehaus.org/browse/GEOS-6245](http://jira.codehaus.org/browse/GEOS-6245)
     Not reporting correct style width/height in GetCaps
--   [[https://github.com/geoserver/geoserver/pull/349](https://github.com/geoserver/geoserver/pull/349)]
+-   [https://github.com/geoserver/geoserver/pull/349](https://github.com/geoserver/geoserver/pull/349)
     Initial GetCapabilities/ExternalGraphics Pull Request
--   [[https://github.com/geoserver/geoserver/pull/400](https://github.com/geoserver/geoserver/pull/400)]
+-   [https://github.com/geoserver/geoserver/pull/400](https://github.com/geoserver/geoserver/pull/400)
     Revised GetCapabilities/ExternalGraphics Pull Request
 -   [Email
     Discussion](http://osgeo-org.1560.x6.nabble.com/Style-with-pre-rendered-legend-td5090799.html)
