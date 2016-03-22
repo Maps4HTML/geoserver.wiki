@@ -43,17 +43,29 @@ interface ExtensionStatus {
    /** Optional status message */
    String getMessage();
 
-   /** Relative documentation link link to user manual */
+   /** Optional relative link to user manual */
    String getDocumentation();
-
-   // as requested by kevin
-   boolean canUserEnable();
-   boolean getUserEnabled();
-   void setUserEnabled( boolean enabled );
 }
 ```
 
-Kevin has requested `canUserDisable()`, `getUserEnabled()` and `setUserEnabled(boolean)` to control services such as WFS, WFS and WCS in a single location.
+Idea: Kevin has requested the ability to control extensions in a similar fashion to how WFS, WMS and WCS can be enabled/disabled.
+
+````Java
+   boolean canUserEnable();
+   boolean getUserEnabled();
+   void setUserEnabled( boolean enabled );
+````
+
+Idea: Dave indicates getMessage() may become more concrete - benefiting from some structure for extensions that need to check multiple things.
+
+````Java
+   enum Status { OK, WARNING, INVALID };
+   class Message {
+        String message;
+        Status status;
+   }
+   List<Message> getMessages();
+````
 
 ### marlin extension
 
