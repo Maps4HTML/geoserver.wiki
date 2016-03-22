@@ -38,6 +38,36 @@ The problem with the current GSIP voting rules is that, because every PSC member
 
 * Three "+1" votes is similar to the process for granting GeoTools commit access.
 
+### GeoTools / GeoServer Meeting 2016-03-08
+
+GeoServer Discussion:
+
+- PSC responsible for maintaining core and need some way of regulating 
+content.
+- Ignored proposals should not be accepted.
+- Pull requests abandoned by proposers are also a problem.
+- Huge pull requests before discussion are an additional problem.
+- Problem of late discovery of API change needed for huge pull request.
+- How about a percentage of the PSC? 30% of +1 votes: ceil(0.3*size(psc))
+- Jody has horrific alternative from OSGeo board
+- Stagnation problem
+- Support for PSC member requiring additional one week delay
+- With GitHub, commit access is no longer as important.
+
+GeoTools Discussion:
+
+- 3 day for svn access :) --> ask for a feature branch on the central 
+github.
+- 10 days and your are approved --> do we switch to quorum? no quorum, 
+no party.
+
+Jody is hesitant on switching to "30% positives/50% quorum/no -1" as 
+GeoTools PMC is less responsive. Quorum is taken as 100% active as PMC 
+members are automagically retired :D
+
+For a serious formula, see here: http://mathb.in/53467 or 
+http://mathb.in/53468
+
 ## Voting
 
 Project Steering Committee:
