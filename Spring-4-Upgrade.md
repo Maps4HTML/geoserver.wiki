@@ -52,21 +52,22 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
    - :grey_question: define user/groups/roles
    - :grey_question: verify publication via getcapabilities
    - :grey_question: verify access via GetMap
-   - configurations to test: xml backed, jdbc backed, web container
-10. integration test security ldap
+11. integration test security jdbc
+   - :grey_question: define user/groups/roles
+12. integration test security ldap
     - :grey_question: define user/groups/roles
     - :grey_question: verify publication via getcapabilities
     - :grey_question: verify access via GetMap
-11. integration test security cas
+13. integration test security cas
     - if available
-12. integration test rest api
+14. integration test rest api
     - :grey_question: test rest api against docs
     - look at using gsconfig for bulk testing
     - look at gsmanager tests
-13. Two options
+15. Two options
     - a) release 2.9-RC1 (end of feature freeze)
     - b) release 2.9-beta3 (open master up to commits again while we await production feedback)
-14. 2.9.0 release
+16. 2.9.0 release
 
 See headings below for research and planning on specific topics.
 
