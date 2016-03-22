@@ -12,7 +12,7 @@ Plugins should be able to easily report basic status information: the status pag
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.10. (or 2.9 if available)
+This is for GeoServer 2.10. (or 2.9 if available)
 
 ### State
 
@@ -29,12 +29,15 @@ It's tricky/tedious to tell which extensions are installed and what versions are
 
 ### Status Page
 
-Open to suggestions, recommend adding an "extensions" tab to the existing status page.
+Open to suggestions, recommend adding an "extensions" tab to the existing status page, with extensions listed on the right alphabetically and a table on the right showing the details.
 
 ### REST API
 
 Similar to about/manifest we propose an about/extension endpoint.
-
+````XML
+<about>
+`
+````
 ### Backwards Compatibility
 
 ## Feedback
