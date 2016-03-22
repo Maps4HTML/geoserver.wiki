@@ -63,7 +63,7 @@ content.
 - Huge pull requests before discussion are an additional problem.
 - Problem of late discovery of API change needed for huge pull request.
 - How about a percentage of the PSC? 30% of +1 votes: ceil(0.3*size(psc))
-- Jody has horrific alternative from OSGeo board
+- Jody has horrific alternative from OSGeo board of math
 - Stagnation problem
 - Support for PSC member requiring additional one week delay
 - With GitHub, commit access is no longer as important.
