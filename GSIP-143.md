@@ -56,7 +56,7 @@ Idea: Kevin has requested the ability to control extensions in a similar fashion
    void setUserEnabled( boolean enabled );
 ````
 
-Idea: Dave indicates getMessage() may become more concrete - benefiting from some structure for extensions that need to check multiple things.
+Idea: Jody indicates getMessage() may become more concrete - benefiting from some structure for extensions that need to check multiple things.
 
 ````Java
    enum Status { OK, WARNING, INVALID };
@@ -65,6 +65,17 @@ Idea: Dave indicates getMessage() may become more concrete - benefiting from som
         Status status;
    }
    List<Message> getMessages();
+````
+
+Idea: Dave notes listing dependencies would be a useful addition.
+
+````Java
+   class Dependency {
+       String name;
+       List<String> jars;
+       List<Dependency> dependencies;
+   }
+   List<Dependency> getDependencies();
 ````
 
 ### marlin extension
