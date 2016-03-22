@@ -107,7 +107,7 @@ An extension such as libjpegturbo that requires native library can be tricky to 
 
 The status message may wish to list details of the library path in the event the service is unavailable.
 
-### gs-oracle extension
+### gs-oracle status
 
 Many extensions, such as gs-oracle, just provide a maven dependency. To make use of ExtensionStatus an applicationContext.xml would be added configuring a prebuilt DataStoreExtension bean. The DataStoreExtension bean references the GeoTools DataStoreFactorySPI class used (to check the isAvailable) method, and lists several additional classes to check using Class.forName (to verify oracle driver is available).
 
