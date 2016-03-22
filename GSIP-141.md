@@ -26,9 +26,19 @@ The problem with the current GSIP voting rules is that, because every PSC member
 
 ## Proposal
 
-* Change the GSIP voting rules so that a GSIP is accepted if it receives three "+1" votes and no "-1" votes.
+Change the GSIP voting rules so that:
 
-* Minor language clarifications for "+0"/"0"/"-0" votes, which all have no impact on voting but permit PSC members to have their vote and opinion recorded and express their active status.
+* Only active PSC members are counted for voting purposes.
+
+* A GSIP is accepted if it receives:
+
+  # 30% "+1" votes, and
+  # a quorum of 50% "+1"/"+0"/"0"/"-0" votes, and
+  # no "-1" votes.
+
+* Voting remains open for seven days or until all active PSC members have cast their vote.
+
+* Any active PSC member can during these seven days request an extension of voting for an additional seven days. The voting period can only be extended once.
 
 ## Discussion
 
