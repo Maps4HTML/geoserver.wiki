@@ -48,6 +48,7 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
    - :warning: geofence-server
 8. merge feature branch, release 2.9-beta2
 9. integration test geoserver security
+   - :warning: note that digest is not expected to work
    - :grey_question: define user/groups/roles
    - :grey_question: verify publication via getcapabilities
    - :grey_question: verify access via GetMap
