@@ -36,6 +36,8 @@ Change the GSIP voting rules so that:
   * a quorum of 50% "+1"/"+0"/"0"/"-0" votes, and
   * no "-1" votes.
 
+* "+0"/"0"/"-0" votes are all permitted and have the same effect.
+
 * Voting remains open for seven days or until all active PSC members have cast their vote.
 
 * Any active PSC member can during these seven days request an extension of voting for an additional seven days. The voting period can only be extended once.
