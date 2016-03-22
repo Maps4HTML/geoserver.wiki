@@ -55,3 +55,4 @@ Project Steering Committee:
 ## Links
 * [Mailing list discussion "GSIP 141 - Change GSIP voting rules from majority to three positive votes"](http://osgeo-org.1560.x6.nabble.com/GSIP-141-Change-GSIP-voting-rules-from-majority-to-three-positive-votes-td5255144.html)
 * [Mailing list discussion "GSIP-136 Resource Notification Dispatcher"](http://osgeo-org.1560.x6.nabble.com/GSIP-136-Resource-Notification-Dispatcher-td5244035.html)
+* [GeoTools / GeoServer Meeting 2016-03-08](https://sourceforge.net/p/geoserver/mailman/message/34918125/)
