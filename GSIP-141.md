@@ -32,9 +32,9 @@ Change the GSIP voting rules so that:
 
 * A GSIP is accepted if it receives:
 
-  # 30% "+1" votes, and
-  # a quorum of 50% "+1"/"+0"/"0"/"-0" votes, and
-  # no "-1" votes.
+  * 30% "+1" votes, and
+  * a quorum of 50% "+1"/"+0"/"0"/"-0" votes, and
+  * no "-1" votes.
 
 * Voting remains open for seven days or until all active PSC members have cast their vote.
 
