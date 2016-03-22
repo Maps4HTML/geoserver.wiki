@@ -128,10 +128,13 @@ The rest api has undergone significant modification and requires integration tes
 
 ### Security Test
 
-Test security [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html):
+Test security:
+- [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html)
+- [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) - geosolutions training for reference
+
 
 Authentication:
-* [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html)
+* [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) - :warning: this is not expected to work?
 * Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html) - requires tomcat, consider optional qgis testing
 * [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 * [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
