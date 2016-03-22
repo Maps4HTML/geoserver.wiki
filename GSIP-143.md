@@ -67,7 +67,7 @@ Idea: Dave indicates getMessage() may become more concrete - benefiting from som
    List<Message> getMessages();
 ````
 
-### marlin extension
+### marlin status
 
 Environment based extensions can be reported by gs-main, which would register several ExtensionStatus beans in applicationContext.xml:
 ````xml
@@ -101,7 +101,7 @@ class RenderingEngineStatus implements ExtensionStatus {
 
 This can also be used to report webapp.xml settings such as speed strategy.
 
-### libjpegturbo extension
+### libjpegturbo status
 
 An extension such as libjpegturbo that requires native library can be tricky to configure correctly.
 
