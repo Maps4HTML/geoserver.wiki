@@ -1,4 +1,4 @@
-# GSIP 141 - Change GSIP voting rules from majority to three positive votes
+# GSIP 141 - Change GSIP voting rules from majority to minority positive votes with quorum
 
 ## Overview
 
