@@ -32,10 +32,10 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
 3. Migrate tests from mock runner to spring-test
    * :white_check_mark: core building
    * :white_check_mark: extension building
-   * :grey_question: community modules (-PcommunityRelease) could not fix everything
+   * :white_check_mark: community modules (-PcommunityRelease) could not fix everything
 4. GWC - also uses spring and will require update
    - :white_check_mark: Upgrade to Servlet 3.0
-   - :grey_question: Migrate from Acegi 1.0.7 to Spring Security
+   - :white_check_mark: Migrate from Acegi 1.0.7 to Spring Security
 5. GeoFence
    - :grey_question: status unknown 
 6. Extensions
