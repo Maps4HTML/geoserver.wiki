@@ -40,6 +40,8 @@ The problem with the current GSIP voting rules is that, because every PSC member
 
 ### GeoTools / GeoServer Meeting 2016-03-08
 
+From: [GeoTools / GeoServer Meeting 2016-03-08](https://sourceforge.net/p/geoserver/mailman/message/34918125/)
+
 GeoServer Discussion:
 
 - PSC responsible for maintaining core and need some way of regulating 
