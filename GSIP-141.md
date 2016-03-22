@@ -1,4 +1,4 @@
-# GSIP 141 - Change GSIP voting rules from majority to minority positive votes with quorum
+# GSIP 141 - Change GSIP voting rules to 30% positive with 50% quorum
 
 ## Overview
 
