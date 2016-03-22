@@ -125,14 +125,7 @@ Idea: We may wish to churn through DataStoreFactorySPI extension point (and list
 
 ### Status Page
 
-Open to suggestions, recommend adding an "extension" tab to the existing status page, with extensions listed on the right alphabetically and a table on the right showing the details.
-
-````
-+-------------------+-+  
-| Oracle Extension  |^| Name: Oracle Extension
-| Rendering Engine  | | 
-| 
-````
+Open to suggestions, recommend adding an "extension" tab to the existing status page, with a table of the status details.
 
 ### REST API
 
