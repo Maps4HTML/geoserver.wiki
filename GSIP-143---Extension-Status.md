@@ -39,13 +39,23 @@ interface ExtensionStatus {
 
 Environment based extensions can be reported by gs-main, which would register several ExtensionStatus beans in applicationContext.xml:
 ````xml
-<extension>  
-</extension>
+<bean id="extensionStatus" class="org.geoserver.web.ExtensionStatus">
+  <property name="id" value="server.admin.extensionStatus" />
+  <property name="nameKey" value="ExtensionStatus.name" />
+  <property name="componenetClass" value="org.geoserver.web.admin.ExtensionStatusPage" />
+</bean>
 ````
 
 Here is an example of reporting Java Rasterizer:
 ````Java
-
+  private String checkRenderer() {
+        try {
+            String renderer = sun.java2d.pipe.RenderingEngine.getInstance().getClass().getName();
+            return renderer;
+        } catch(Throwable e) {
+            return "Unknown";
+        }
+    }
 ````
 
 This can also be used to report webapp.xml settings such as speed strategy.
