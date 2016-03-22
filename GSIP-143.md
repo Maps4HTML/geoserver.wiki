@@ -56,51 +56,54 @@ Kevin has requested `canUserDisable()`, `getUserEnabled()` and `setUserEnabled(b
 
 Environment based extensions can be reported by gs-main, which would register several ExtensionStatus beans in applicationContext.xml:
 ````xml
-<bean id="extensionStatus" class="org.geoserver.web.ExtensionStatus">
-  <property name="id" value="server.admin.extensionStatus" />
-  <property name="nameKey" value="ExtensionStatus.name" />
-  <property name="componenetClass" value="org.geoserver.web.admin.ExtensionStatusPage" />
-</bean>
+<bean id="renderingEngineStatus" class="org.geoserver.web.ExtensionStatus"/>
 ````
 
 Here is an example of reporting Java Rasterizer:
 ````Java
-  private String checkRenderer() {
-        try {
-            String renderer = sun.java2d.pipe.RenderingEngine.getInstance().getClass().getName();
-            return renderer;
-        } catch(Throwable e) {
-            return "Unknown";
-        }
+class RenderingEngineStatus implements ExtensionStatus {
+    ...
+    boolean isAvailable(){
+        return true;
     }
+    String getMessage(){
+       String renderer;
+       try {
+            renderer = sun.java2d.pipe.RenderingEngine.getInstance().getClass().getName();
+        } catch(Throwable e) {
+            render "Unknown";
+        }
+       StringBuidler message = new StringBuilder();
+       message.append("Java 2D configured with ");       
+       message.append( renderer );
+       message.append(".");
+       ...
+       return message.toString();       
+       
+    }
+}
 ````
 
 This can also be used to report webapp.xml settings such as speed strategy.
 
 ### libjpegturbo extension
 
-An extension such as libjpegturbo that requires native libraries would use:
+An extension such as libjpegturbo that requires native librari
 
-Main would register several ExtensionStatus beans in applicationContext.xml:
-
-````xml
-<extension>
-</extension>
-````
-
-````Java
-
-````
 
 ### gs-oracle extension
 
-Many extensions, such as gs-oracle, just provide a maven dependency. To make use of ExtensionStatus an applicationContext.xml would be added configuring a prebuild DataStoreExtension bean.
+Many extensions, such as gs-oracle, just provide a maven dependency. To make use of ExtensionStatus an applicationContext.xml would be added configuring a prebuilt DataStoreExtension bean. The DataStoreExtension bean references the GeoTools DataStoreFactorySPI class used (to check the isAvailable) method, and lists several additional classes to check using Class.forName (to verify oracle driver is available).
+
 ````xml
-<extension>
-</extension>
+<bean id="oracleExtension" class="org.geoserver.extension.DataStoreExtension">
+   <property name="factory" value="org.geotools.data.oracle.OracleDataStoreFactorySPI"/>
+   <property name="classCheck" value="oracle.jdbc.OracleDriver"/>
+   <property name="classMessage" value="JDBC Driver not installed (add ojdbc7 to WEB-INF/lib directory)."/>
+</bean>
 ````
 
-The DataStoreExtension bean references the GeoTools DataStoreFactorySPI (to check the isAvaialble) method, and lists several additional classes to check using Class.forName (to verify oracle driver is available).
+Idea: We may wish to churn through DataStoreFactorySPI extension point (and list any formats that were added on the classpath) to provide a more complete list.
 
 ### Status Page
 
