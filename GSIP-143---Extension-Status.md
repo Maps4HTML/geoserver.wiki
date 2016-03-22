@@ -27,6 +27,54 @@ It's tricky/tedious to tell which extensions are installed and what versions are
 
 ## Proposal
 
+Proposed ExtensionStatus interface:
+
+```Java
+interface ExtensionStatus {
+   
+}
+```
+
+### marlin extension
+
+Environment based extensions can be reported by gs-main, which would register several ExtensionStatus beans in applicationContext.xml:
+````xml
+<extension>  
+</extension>
+````
+
+Here is an example of reporting Java Rasterizer:
+````Java
+
+````
+
+This can also be used to report webapp.xml settings such as speed strategy.
+
+### libjpegturbo extension
+
+An extension such as libjpegturbo that requires native libraries would use:
+
+Main would register several ExtensionStatus beans in applicationContext.xml:
+
+````xml
+<extension>
+</extension>
+````
+
+````Java
+
+````
+
+### gs-oracle extension
+
+Many extensions, such as gs-oracle, just provide a maven dependency. To make use of ExtensionStatus an applicationContext.xml would be added configuring a prebuild DataStoreExtension bean.
+````xml
+<extension>
+</extension>
+````
+
+The DataStoreExtension bean references the GeoTools DataStoreFactorySPI (to check the isAvaialble) method, and lists several additional classes to check using Class.forName (to verify oracle driver is available).
+
 ### Status Page
 
 Open to suggestions, recommend adding an "extensions" tab to the existing status page, with extensions listed on the right alphabetically and a table on the right showing the details.
