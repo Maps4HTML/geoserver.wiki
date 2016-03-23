@@ -57,25 +57,6 @@ interface ModuleStatus {
 }
 ```
 
-Idea: Kevin has requested the ability to enable/disable extensions in a similar fashion to how WFS, WMS and WCS are managed. This would be optional for those components that support being disabled.
-
-````Java
-   boolean canUserEnable();
-   boolean getUserEnabled();
-   void setUserEnabled( boolean enabled );
-````
-
-Idea: Dave indicates getMessage() may become more concrete - benefiting from some structure for modules that need to check multiple things such as dependencies.
-
-````Java
-   enum Status { OK, WARNING, INVALID };
-   class Message {
-        String message;
-        Status status;
-   }
-   List<Message> getMessages();
-````
-
 ### marlin status
 
 Functionality that is or enabled by the environment can be reported as a component. As an example gs-wms can register several ModuleStatus beans in applicationContext.xml:
@@ -192,7 +173,24 @@ Similar to about/manifest we propose an `about/status.xml` (or json) endpoint:
 
 ## Feedback
 
-Jody wonders if we should consider MBeans (or is that overkill).
+Idea: Kevin has requested the ability to enable/disable extensions in a similar fashion to how WFS, WMS and WCS are managed. This would be optional for those components that support being disabled. Jody wonders if long-term we should consider MBeans for this use-case.
+
+````Java
+   boolean canUserEnable();
+   boolean getUserEnabled();
+   void setUserEnabled( boolean enabled );
+````
+
+Idea: Dave indicates getMessage() may become more concrete - benefiting from some structure for modules that need to check multiple things such as dependencies.
+
+````Java
+   enum Status { OK, WARNING, INVALID };
+   class Message {
+        String message;
+        Status status;
+   }
+   List<Message> getMessages();
+````
 
 ## Voting
 
@@ -204,12 +202,16 @@ Project Steering Committee:
 * Brad Hards: 
 * Christian Mueller: 
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
-* Kevin Smith: 
+* Kevin Smith: +1
 * Simone Giannecchini:  
+
+Community support:
+
+* Chris Snider
 
 ## Links
 
-* [Bug Report] https://osgeo-org.atlassian.net/browse/GEOS-6068
-* [Email Discussion]
+* [GEOS-6068|https://osgeo-org.atlassian.net/browse/GEOS-6068]
+* [Email Discussion|http://osgeo-org.1560.x6.nabble.com/GSIP-143-Extension-Status-tt5257901.html] 
