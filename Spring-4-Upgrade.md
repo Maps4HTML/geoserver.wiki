@@ -46,7 +46,7 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
    - :white_check_mark: Migrate modules to spring4 and spring-test
    - :warning: geofence-server
    - :warning: geofence-server
-8. merge feature branch, release 2.9-beta2
+8. :white_check_mark: merge feature branch
 9. integration test geoserver security
    - :warning: note that digest is not expected to work
    - :grey_question: define user/groups/roles
@@ -64,12 +64,11 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
     - :grey_question: test rest api against docs
     - look at using gsconfig for bulk testing
     - look at gsmanager tests
-15. Two options
-    - a) release 2.9-RC1 (end of feature freeze)
-    - b) release 2.9-beta3 (open master up to commits again while we await production feedback)
+15. release 2.9-beta2
+15. release 2.9-RC1
 16. 2.9.0 release
 
-See headings below for research and planning on specific topics.
+See headings below for research, notes and planning on specific topics.
 
 ## GeoWebCache
 
