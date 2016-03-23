@@ -2,7 +2,7 @@
 
 ## Overview
 
-Plugins should be able to easily report basic status information: the status page would benefit from this information, and the same information could be reported via rest api.
+Modules, plugins and extensions should be able to easily report status information: the status page would benefit from this information, and the same information could be reported via the rest api.
 
 ### Proposed By
 
@@ -28,14 +28,23 @@ It's tricky/tedious to tell which extensions are configured/installed. As per [G
 
 ## Proposal
 
-Proposed ExtensionStatus interface:
+Proposed ModuleStatus interface:
 
 ```Java
-interface ExtensionStatus {
-   /** Identifier based on extension (used for rest-api consistency) */
-   String getID();
+interface ModuleStatus {
+   /**
+    * Module identifier based on artifact bundle (used for rest-api consistency).
+    * Example: <code>gs-main</code>, <code>gs-oracle</code>
+    */
+   String getModule();
+   /**
+    * Component identifier if required.
+    * Example: <code>rendering-engine</code>
+    */
+   String getComponent();
    /** Human readable name (from GeoServer documentation) */
    String getName();
+
    String getVersion();
    boolean isAvailable();
    boolean isEnabled();
@@ -69,14 +78,14 @@ Idea: Dave indicates getMessage() may become more concrete - benefiting from som
 
 ### marlin status
 
-Environment based extensions can be reported by gs-main, which would register several ExtensionStatus beans in applicationContext.xml:
+Environment based extensions can be reported by gs-main, which would register several ModuleStatus beans in applicationContext.xml:
 ````xml
-<bean id="renderingEngineStatus" class="org.geoserver.web.ExtensionStatus"/>
+<bean id="renderingEngineStatus" class="org.geoserver.web.ModuleStatus"/>
 ````
 
 Here is an example of reporting Java Rasterizer:
 ````Java
-class RenderingEngineStatus implements ExtensionStatus {
+class RenderingEngineStatus implements ModuleStatus {
     ...
     boolean isAvailable(){
         return true;
@@ -113,6 +122,7 @@ Many extensions, such as gs-oracle, just provide a maven dependency. To make use
 
 ````xml
 <bean id="oracleExtension" class="org.geoserver.extension.DataStoreExtension">
+   <property name="module" value="gs-oracle"/>
    <property name="name" value="Oracle Extension"/>
    <property name="documentation" value="data/database/oracle.html"/>
    <property name="factory" value="org.geotools.data.oracle.OracleDataStoreFactorySPI"/>
@@ -125,16 +135,19 @@ Idea: We may wish to churn through DataStoreFactorySPI extension point (and list
 
 ### Status Page
 
-Open to suggestions, recommend adding an "extension" tab to the existing status page, with a table of the status details.
+Open to suggestions, recommend adding an "module" tab to the existing status page, with a long table of the status details from installed modules.
+
+
 
 ### REST API
 
-Similar to about/manifest we propose an `about/extension.xml` (or json) endpoint:
+Similar to about/manifest we propose an `about/status.xml` (or json) endpoint:
 
 ````XML
 <about>
-   <extension>
-     <id>gs-main/rendering-engine</id>
+   <status>
+     <module>gs-main</module >
+     <component>rendering-engine</component>
      <name>Rendering Engine</name>
      <version>0.7.3</version>
      <enabled>true</enabled>
@@ -144,9 +157,9 @@ Similar to about/manifest we propose an `about/extension.xml` (or json) endpoint
          System property: -Dsun.java2d.renderer=org.marlin.pisces.PiscesRenderingEngine.
          Boot classpath contains marlin-0.7.3.jar
      </message>
-   </extension>
-   <extension>
-     <id>gs-libjpeg-turbo</id>
+   </status>
+   <status>
+     <module>gs-libjpeg-turbo</module>
      <name>libjpeg-turbo Map Encoder Extension</name>
      <version>2.9.0</version>
      <status>available</status>
@@ -158,9 +171,9 @@ Similar to about/manifest we propose an `about/extension.xml` (or json) endpoint
      <documentation>
          http://docs.geoserver.org/latest/en/user/extensions/libjpeg-turbo/index.html
      </documentation>
-   </extension>
-   <extension>
-     <id>gs-oracle</id>
+   </status>
+   <status>
+     <module>gs-oracle</module>
      <name>Oracle</name>
      <version>2.9.0</version>
      <status>unavailable</status>
@@ -171,7 +184,7 @@ Similar to about/manifest we propose an `about/extension.xml` (or json) endpoint
      <documentation>
         http://docs.geoserver.org/stable/en/user/data/database/oracle.html
      </documentation>
-   </extension>
+   </status>
 </about>
 ````
 
