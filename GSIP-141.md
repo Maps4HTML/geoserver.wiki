@@ -95,7 +95,7 @@ Project Steering Committee:
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith: +1
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
 ## Links
 * [Mailing list discussion "GSIP 141 - Change GSIP voting rules from majority to three positive votes"](http://osgeo-org.1560.x6.nabble.com/GSIP-141-Change-GSIP-voting-rules-from-majority-to-three-positive-votes-td5255144.html)
