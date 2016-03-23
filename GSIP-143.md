@@ -24,7 +24,7 @@ This is for GeoServer 2.10. (or 2.9 if available)
 
 ### Motivation
 
-It's tricky/tedious to tell which extensions are configured/installed. As per [GEOS-6068](https://osgeo-org.atlassian.net/browse/GEOS-6068) we would like an extension point to report configuration and installation details.
+It's tricky/tedious to tell which modules are configured/installed/working. As per [GEOS-6068](https://osgeo-org.atlassian.net/browse/GEOS-6068) we would like an extension point to report configuration and installation details.
 
 ## Proposal
 
@@ -57,7 +57,7 @@ interface ModuleStatus {
 }
 ```
 
-Idea: Kevin has requested the ability to control extensions in a similar fashion to how WFS, WMS and WCS can be enabled/disabled.
+Idea: Kevin has requested the ability to enable/disable extensions in a similar fashion to how WFS, WMS and WCS are managed. This would be optional for those components that support being disabled.
 
 ````Java
    boolean canUserEnable();
@@ -65,7 +65,7 @@ Idea: Kevin has requested the ability to control extensions in a similar fashion
    void setUserEnabled( boolean enabled );
 ````
 
-Idea: Dave indicates getMessage() may become more concrete - benefiting from some structure for extensions that need to check multiple things such as dependencies.
+Idea: Dave indicates getMessage() may become more concrete - benefiting from some structure for modules that need to check multiple things such as dependencies.
 
 ````Java
    enum Status { OK, WARNING, INVALID };
@@ -78,9 +78,9 @@ Idea: Dave indicates getMessage() may become more concrete - benefiting from som
 
 ### marlin status
 
-Environment based extensions can be reported by gs-main, which would register several ModuleStatus beans in applicationContext.xml:
+Functionality that is or enabled by the environment can be reported as a component. As an example gs-wms can register several ModuleStatus beans in applicationContext.xml:
 ````xml
-<bean id="renderingEngineStatus" class="org.geoserver.web.ModuleStatus"/>
+<bean id="renderingEngineStatus" class="org.geoserver.wms.RenderingEngineStatus"/>
 ````
 
 Here is an example of reporting Java Rasterizer:
@@ -146,7 +146,7 @@ Similar to about/manifest we propose an `about/status.xml` (or json) endpoint:
 ````XML
 <about>
    <status>
-     <module>gs-main</module >
+     <module>gs-wms</module >
      <component>rendering-engine</component>
      <name>Rendering Engine</name>
      <version>0.7.3</version>
