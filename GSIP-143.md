@@ -213,5 +213,5 @@ Community support:
 
 ## Links
 
-* [GEOS-6068|https://osgeo-org.atlassian.net/browse/GEOS-6068]
-* [Email Discussion|http://osgeo-org.1560.x6.nabble.com/GSIP-143-Extension-Status-tt5257901.html] 
+* [GEOS-6068](https://osgeo-org.atlassian.net/browse/GEOS-6068)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-143-Extension-Status-tt5257901.html)
