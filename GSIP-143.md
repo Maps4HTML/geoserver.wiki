@@ -1,4 +1,4 @@
-# GSIP 143 - Extension Status
+# GSIP 143 - Module Status
 
 ## Overview
 
