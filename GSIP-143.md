@@ -197,15 +197,15 @@ Idea: Dave indicates getMessage() may become more concrete - benefiting from som
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: 
-* Christian Mueller: 
-* Ian Turton: 
+* Christian Mueller: +1 
+* Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: +1
-* Simone Giannecchini:  
+* Simone Giannecchini: +1 
 
 Community support:
 
