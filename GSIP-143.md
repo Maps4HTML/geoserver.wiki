@@ -17,7 +17,7 @@ This is for GeoServer 2.10. (or 2.9 if available)
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
