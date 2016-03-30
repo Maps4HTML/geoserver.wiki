@@ -68,7 +68,7 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
 15. release 2.9-RC1
 16. 2.9.0 release
 
-See headings below for research, notes and planning on specific topics.
+See headings below for research, notes, buglets and planning on specific topics.
 
 ## GeoWebCache
 
@@ -131,14 +131,24 @@ Test security:
 - [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html)
 - [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) - geosolutions training for reference
 
+#### Security Authentication
 
-Authentication:
 * [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) - :warning: this is not expected to work?
 * Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html) - requires tomcat, consider optional qgis testing
 * [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 * [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
 
-Authorization:
+:warning: Login fails from layer preview page
+
+Login fails from the layer preview page (in Jetty from Eclipse). I am pretty sure that this failed *before* the Spring 4 upgrade but I am sure that we want to fix this while fixing all the /login and /logout endpoints for Spring 4 compatibility:
+````
+HTTP ERROR 404
+Problem accessing /geoserver/web/wicket/j_spring_security_check. Reason:
+    Not Found
+Powered by Jetty://
+````
+
+##### Security Authorization:
 
 * Roles: Reader, Editor (with parent Reader)
 * Groups: Employees, Visitors
@@ -152,7 +162,7 @@ Service security:
 * wfs.* Reader, ADMIN
 * wfs.Transaction Editor, ADMIN
 
-Test:
+Manual Testing:
 * Test GetCapabilities to verify data authorization
 * Test GetMap to verify data authorization
 * Test DescribeFeatureType to verify service authorization
