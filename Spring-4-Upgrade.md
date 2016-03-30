@@ -129,43 +129,55 @@ The rest api has undergone significant modification and requires integration tes
 
 The security system has undergone extensive change, and requires manual testing. We will be pulling manual tests from both our user manual [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html), and GeoSolutions  [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) training if any instructions need clarification.
 
+#### Default Security
+
+#. Test web application login and logout with default admin/geoserver credentials.
+#. Test web application login and logout with root password
+#. Test Demo Requests application with default admin/geoserver credentials
+
+Buglet:
+
+* :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
+
 #### Security Authentication
 
-Test plan:
-* [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) - :warning: this is not expected to work?
-* Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html) - requires tomcat, consider optional qgis testing
-* [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
-* [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
+1. Test [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) tutorial
+   
+   :warning: Apparently this was broken before the spring 5 upgrade and is not expected to work?
+
+2. Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html). This test requires a Tomcat environment, consider testing from an appropriate client such as QGIS.
+
+3. Test [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
+
+4. Test [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
 
 Buglets:
 
-* :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
+* TBD
 
 ##### Security Authorization:
 
 Test Plan:
 
-# Security configuration:
+1. Security configuration:
 
-  * Roles: Reader, Editor (with parent Reader)
-  * Groups: Employees, Visitors
-  * Users: Bob (Employee), Alice (Visitor)
+   * Roles: Reader, Editor (with parent Reader)
+   * Groups: Employees, Visitors
+   * Users: Bob (Employee), Alice (Visitor)
 
-# Data security:
+2. Data security:
 
-  * topp.* read ROLE_AUTHENTICATED 
+   * topp.* read ROLE_AUTHENTICATED 
 
-# Service security:
+3. Service security:
 
-  * wfs.* Reader, ADMIN
-  * wfs.Transaction Editor, ADMIN
+   * wfs.* Reader, ADMIN
+   * wfs.Transaction Editor, ADMIN
 
-# Manual Testing:
-
-  * Test GetCapabilities to verify data authorization
-  * Test GetMap to verify data authorization
-  * Test DescribeFeatureType to verify service authorization
-  * Test GetMap Transaction to verify service authorization
+4. Test GetCapabilities to verify data authorization
+5. Test GetMap to verify data authorization
+6. Test DescribeFeatureType to verify service authorization
+7. Test GetMap Transaction to verify service authorization
 
 Buglets:
 
@@ -173,10 +185,10 @@ Buglets:
 
 ### Security LDAP
 
-# Tutorials provide adequate test, please test either:
+1. Tutorials provide adequate test, please test either:
 
-  * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
-  * [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
+   * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
+   * [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
 
 Buglets:
 
