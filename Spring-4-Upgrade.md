@@ -127,52 +127,57 @@ The rest api has undergone significant modification and requires integration tes
 
 ### Security Test
 
-Test security:
-- [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html)
-- [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) - geosolutions training for reference
+The security system has undergone extensive change, and requires manual testing. We will be pulling manual tests from both our user manual [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html), and GeoSolutions  [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) training if any instructions need clarification.
 
 #### Security Authentication
 
+Test plan:
 * [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) - :warning: this is not expected to work?
 * Public Key Infrastructure [x.509 Certificate Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/cert/index.html) - requires tomcat, consider optional qgis testing
 * [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 * [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
 
-:warning: Login fails from layer preview page
+Buglets:
 
-Login fails from the layer preview page (in Jetty from Eclipse). I am pretty sure that this failed *before* the Spring 4 upgrade but I am sure that we want to fix this while fixing all the /login and /logout endpoints for Spring 4 compatibility:
-````
-HTTP ERROR 404
-Problem accessing /geoserver/web/wicket/j_spring_security_check. Reason:
-    Not Found
-Powered by Jetty://
-````
+* :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
 
 ##### Security Authorization:
 
-* Roles: Reader, Editor (with parent Reader)
-* Groups: Employees, Visitors
-* Users: Bob (Employee), Alice (Visitor)
+Test Plan:
 
-Data security:
-* topp.* read ROLE_AUTHENTICATED 
+# Security configuration:
 
-Service security:
+  * Roles: Reader, Editor (with parent Reader)
+  * Groups: Employees, Visitors
+  * Users: Bob (Employee), Alice (Visitor)
 
-* wfs.* Reader, ADMIN
-* wfs.Transaction Editor, ADMIN
+# Data security:
 
-Manual Testing:
-* Test GetCapabilities to verify data authorization
-* Test GetMap to verify data authorization
-* Test DescribeFeatureType to verify service authorization
-* Test GetMap Transaction to verify service authorization
+  * topp.* read ROLE_AUTHENTICATED 
+
+# Service security:
+
+  * wfs.* Reader, ADMIN
+  * wfs.Transaction Editor, ADMIN
+
+# Manual Testing:
+
+  * Test GetCapabilities to verify data authorization
+  * Test GetMap to verify data authorization
+  * Test DescribeFeatureType to verify service authorization
+  * Test GetMap Transaction to verify service authorization
+
+Buglets:
+
+* TBD
 
 ### Security LDAP
 
-Either:
+# Tutorials provide adequate test, please test either:
 
-* [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
-* [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
+  * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
+  * [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
 
-Tutorials provide adequate test.
+Buglets:
+
+* TBD
