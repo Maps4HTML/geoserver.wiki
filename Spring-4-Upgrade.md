@@ -116,23 +116,23 @@ Planning:
   This was merged to the feature branch.
 * :grey_question: Continue work on community modules in -PcommunityRelease (script, rest-ext)
 
-## Testing 
+# Testing 
 
-### Security Test
+## Security Test
 
 The security system has undergone extensive change, and requires manual testing. We will be pulling manual tests from both our user manual [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html), and GeoSolutions  [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) training if any instructions need clarification.
 
-#### Default Security
+### Default Security
 
-#. Test web application login and logout with default admin/geoserver credentials.
-#. Test web application login and logout with root password
-#. Test Demo Requests application with default admin/geoserver credentials
+1. Test web application login and logout with default admin/geoserver credentials.
+2. Test web application login and logout with root password
+3. Test Demo Requests application with default admin/geoserver credentials
 
 Buglet:
 
 * :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
 
-#### Security Authentication
+### Security Authentication
 
 1. Test [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) tutorial
    
@@ -148,7 +148,7 @@ Buglets:
 
 * TBD
 
-##### Security Authorization:
+#### Security Authorization
 
 Test Plan:
 
@@ -176,7 +176,7 @@ Buglets:
 
 * TBD
 
-### Security LDAP
+## Security LDAP
 
 1. Tutorials provide adequate test, please test either:
 
@@ -187,7 +187,7 @@ Buglets:
 
 * TBD
 
-### REST API Test
+## REST API Test
 
 The rest api has undergone significant modification and requires integration testing:
 
