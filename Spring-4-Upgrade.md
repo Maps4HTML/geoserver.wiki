@@ -118,13 +118,6 @@ Planning:
 
 ## Testing 
 
-### REST API Test
-
-The rest api has undergone significant modification and requires integration testing:
-
-* Run [gsconfig](https://github.com/boundlessgeo/gsconfig) tests - should cover the geonode project
-* Run [qgis-geoserver-plugin](https://github.com/boundlessgeo/qgis-geoserver-plugin/) tests
-
 ### Security Test
 
 The security system has undergone extensive change, and requires manual testing. We will be pulling manual tests from both our user manual [tutorials](http://docs.geoserver.org/latest/en/user/security/tutorials/index.html), and GeoSolutions  [geoserver security](http://geoserver.geo-solutions.it/edu/en/security/index.html) training if any instructions need clarification.
@@ -189,6 +182,18 @@ Buglets:
 
    * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
    * [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
+
+Buglets:
+
+* TBD
+
+### REST API Test
+
+The rest api has undergone significant modification and requires integration testing:
+
+1. Integration test: run [gsconfig](https://github.com/boundlessgeo/gsconfig) tests - should cover the geonode project
+2. Integration test: run [qgis-geoserver-plugin](https://github.com/boundlessgeo/qgis-geoserver-plugin/) tests
+3. Test examples provided in the documentation
 
 Buglets:
 
