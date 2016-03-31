@@ -10,7 +10,6 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 139 - GeoServer Resource Browser GUI](GSIP-139)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
-* [GSIP 141 - Change GSIP voting rules from majority to three positive votes](GSIP-141)
 * [GSIP 143 - Extension Status](GSIP-143)
 * [GSIP 144 - LDAP UserGroupService](GSIP-144--)
 
@@ -36,6 +35,7 @@ GeoServer 2.9
 * [GSIP 135 - Layer Group Extensions](GSIP-135)
 * [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
 * [GSIP 137 - ResourceStore Rest API](GSIP-137)
+* [GSIP 141 - Change GSIP voting rules from majority to three positive votes](GSIP-141)
 
 GeoServer 2.8
 
