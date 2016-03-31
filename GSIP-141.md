@@ -13,8 +13,8 @@ This proposal affects all GeoServer Improvement Proposals.
 ### State
 
 * [ ] Under Discussion
-* [X] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [X] Completed
 * [ ] Rejected
 * [ ] Deferred
 
