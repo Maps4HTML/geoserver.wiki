@@ -49,9 +49,10 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
 8. :white_check_mark: merge feature branch
 9. integration test geoserver security
    - :warning: note that digest is not expected to work
-   - :grey_question: define user/groups/roles
-   - :grey_question: verify publication via getcapabilities
-   - :grey_question: verify access via GetMap
+   - :warning: https://osgeo-org.atlassian.net/browse/GEOS-7482
+   - :white_check_mark: define user/groups/roles 
+   - :white_check_mark: verify publication via getcapabilities
+   - :white_check_mark: verify access via GetMap
 11. integration test security jdbc
    - :grey_question: define user/groups/roles
 12. integration test security ldap
