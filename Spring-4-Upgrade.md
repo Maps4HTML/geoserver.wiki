@@ -1,5 +1,15 @@
 This page gathers together Spring 4 upgrade information and planning activities, see [GSIP-142](GSIP-142) for the discussion/decision around delaying the GeoServer 2.9 release (due to Spring 3 incompatibility with Java 8).
 
+* [Spring 4 Upgrade](#spring-4-upgrade)
+
+  * [Schedule](#schedule)
+  * [GeoWebCache](#geowebcache)
+  * [Spring-Test Migration](#spring-test-migration)
+
+* [Testing](#testing)
+
+  * [Security Test](#security-test)
+
 # Spring 4 Upgrade
 
 Rough idea of scope (based on Justin's research in October):
@@ -82,9 +92,9 @@ See headings below for research, notes, buglets and planning on specific topics.
   - No unit tests
  - Diskquota JDBC
 
-## Mock Runner to Spring-Test Migration
+## Spring-Test Migration
 
-This is likely to be the most lines of code changed, but very low risk.
+Migrating from Mock Runner to Spring-Test is likely to be the most lines of code changed, but very low risk.
 
 * branch: https://github.com/aaime/geoserver/tree/mockrunner-spring
 
