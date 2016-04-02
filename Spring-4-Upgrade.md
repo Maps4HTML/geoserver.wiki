@@ -10,6 +10,13 @@ This page gathers together Spring 4 upgrade information and planning activities,
 
   * [Security Test](#security-test)
 
+    * [Default Security](#default-security)
+    * [Security Authentication](#security-authentication)
+    * [Security Authorization](#security-authorization)
+    * [Security LDAP](#security-ldap)
+
+  * [REST API Test](#rest-api-test)
+
 # Spring 4 Upgrade
 
 Rough idea of scope (based on Justin's research in October):
@@ -159,7 +166,7 @@ Buglets:
 
 * TBD
 
-#### Security Authorization
+### Security Authorization
 
 Test Plan:
 
@@ -187,7 +194,7 @@ Buglets:
 
 * TBD
 
-## Security LDAP
+### Security LDAP
 
 1. Tutorials provide adequate test, please test either:
 
