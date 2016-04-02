@@ -81,6 +81,7 @@ The security system has undergone extensive change, and requires manual testing.
 Buglet:
 
 * :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
+* :facepunch: [demo request page not fully functional](http://osgeo-org.1560.x6.nabble.com/buglet-demo-request-page-not-fully-functional-tt5259262.html)
 
 ### Security Authentication
 
