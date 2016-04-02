@@ -1,10 +1,6 @@
 This page gathers together Spring 4 upgrade information and planning activities, see [GSIP-142](GSIP-142) for the discussion/decision around delaying the GeoServer 2.9 release (due to Spring 3 incompatibility with Java 8).
 
-* [Spring 4 Upgrade](#spring-4-upgrade)
-
-  * [Schedule](#schedule)
-  * [GeoWebCache](#geowebcache)
-  * [Spring-Test Migration](#spring-test-migration)
+* [Schedule](#schedule)
 
 * [Testing](#testing)
 
@@ -17,30 +13,12 @@ This page gathers together Spring 4 upgrade information and planning activities,
 
   * [REST API Test](#rest-api-test)
 
-# Spring 4 Upgrade
+* [Spring 4 Upgrade](#spring-4-upgrade)
 
-Rough idea of scope (based on Justin's research in October):
-- servlet api upgrade (at least 3.0)
-- mock runner library does not go that high (spring has its own mock runner)
-  - mechanical change, but not dropin replacing
-- security
-  - cas, ldap, security modules in general:
-    - Andrea emphasis manual testing
-    - EspeI wocially manual testing for CAS (it is a rewrite, not just an update)
-- rest
-  - restlet depends on servlet 2.5 (was able to get it working with exclusions)
+  * [GeoWebCache](#geowebcache)
+  * [Spring-Test Migration](#spring-test-migration)
 
-What will be affected?
-- Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
-- Q: How much will geofence rest be affected? due to use of spring rest api
-
-Q: Upgrade to Servlet 3.0.
->  Only thing like to be tricky is additional security methods (login and logout).
-
-Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
-> option to split web.xml into web-fragment.xml, use of of Asynchronous (see [reference](http://stackoverflow.com/questions/1638865/what-are-the-differences-between-servlet-2-5-and-3) ).
-
-## Schedule
+# Schedule
 
 1. Start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
    - :white_check_mark: all core modules compile
@@ -87,52 +65,6 @@ Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
 16. 2.9.0 release
 
 See headings below for research, notes, buglets and planning on specific topics.
-
-## GeoWebCache
-
-- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
-- Spring 3.1.1
-- Very old predecessor to Spring Security: Acegi 1.0.7
-- Spring JDBC
- - Metastore Remover
-  - Rarely used (only when upgrading from versions <= 1.3
-  - No unit tests
- - Diskquota JDBC
-
-## Spring-Test Migration
-
-Migrating from Mock Runner to Spring-Test is likely to be the most lines of code changed, but very low risk.
-
-* branch: https://github.com/aaime/geoserver/tree/mockrunner-spring
-
-The plan was simple, use spring-test, which provides similar classes, by:
-
-1) creating a set of mockrunner replacements that were simple subclases of the spring-test ones (put in the platform module, which everything depends on)
-
-2) remove the mockrunner dependencies and replace them with spring-test in pom files
-
-3) perform any adaptation necessary for method and behavior incompatibilities between the two sets of classes
-   
-4) refactor out the subclasses leaving the code using directly sprint-test
-
-Progress:
-
-* :white_check_mark: core building
-* :white_check_mark: extension building
-* community modules (-PcommunityRelease) could not fix everything
-
-Initial work https://github.com/aaime/geoserver/tree/mockrunner-spring has now been merged:
-
-* pom file modifications: https://github.com/aaime/geoserver/commit/144a178bd8618b0c6b96d1ef91ce3f83a8132ed3
-* set up the sprint-test subclasses as mockrunner wannabes and work out the differences in API and behavior: https://github.com/aaime/geoserver/commit/7ad36b3e3d967b28b8c9d177705724be44e2b78a
-* refactor away the mockrunner wannabe sublasses: https://github.com/aaime/geoserver/commit/2d5839e21aea1267533df2467e7b53cbcc630309
-
-Planning:
-
-* :white_check_mark: If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
-  
-  This was merged to the feature branch.
-* :grey_question: Continue work on community modules in -PcommunityRelease (script, rest-ext)
 
 # Testing 
 
@@ -216,3 +148,72 @@ The rest api has undergone significant modification and requires integration tes
 Buglets:
 
 * TBD
+
+# Spring 4 Upgrade
+
+Rough idea of scope (based on Justin's research in October):
+- servlet api upgrade (at least 3.0)
+- mock runner library does not go that high (spring has its own mock runner)
+  - mechanical change, but not dropin replacing
+- security
+  - cas, ldap, security modules in general:
+    - Andrea emphasis manual testing
+    - EspeI wocially manual testing for CAS (it is a rewrite, not just an update)
+- rest
+  - restlet depends on servlet 2.5 (was able to get it working with exclusions)
+
+What will be affected?
+- Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
+- Q: How much will geofence rest be affected? due to use of spring rest api
+
+Q: Upgrade to Servlet 3.0.
+>  Only thing like to be tricky is additional security methods (login and logout).
+
+Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
+> option to split web.xml into web-fragment.xml, use of of Asynchronous (see [reference](http://stackoverflow.com/questions/1638865/what-are-the-differences-between-servlet-2-5-and-3) ).
+
+## GeoWebCache
+
+- Also using Spring and needs to update it both to fix the Java8 ASM problem and to remain compatible with GeoServer
+- Spring 3.1.1
+- Very old predecessor to Spring Security: Acegi 1.0.7
+- Spring JDBC
+ - Metastore Remover
+  - Rarely used (only when upgrading from versions <= 1.3
+  - No unit tests
+ - Diskquota JDBC
+
+## Spring-Test Migration
+
+Migrating from Mock Runner to Spring-Test is likely to be the most lines of code changed, but very low risk.
+
+* branch: https://github.com/aaime/geoserver/tree/mockrunner-spring
+
+The plan was simple, use spring-test, which provides similar classes, by:
+
+1) creating a set of mockrunner replacements that were simple subclases of the spring-test ones (put in the platform module, which everything depends on)
+
+2) remove the mockrunner dependencies and replace them with spring-test in pom files
+
+3) perform any adaptation necessary for method and behavior incompatibilities between the two sets of classes
+   
+4) refactor out the subclasses leaving the code using directly sprint-test
+
+Progress:
+
+* :white_check_mark: core building
+* :white_check_mark: extension building
+* community modules (-PcommunityRelease) could not fix everything
+
+Initial work https://github.com/aaime/geoserver/tree/mockrunner-spring has now been merged:
+
+* pom file modifications: https://github.com/aaime/geoserver/commit/144a178bd8618b0c6b96d1ef91ce3f83a8132ed3
+* set up the sprint-test subclasses as mockrunner wannabes and work out the differences in API and behavior: https://github.com/aaime/geoserver/commit/7ad36b3e3d967b28b8c9d177705724be44e2b78a
+* refactor away the mockrunner wannabe sublasses: https://github.com/aaime/geoserver/commit/2d5839e21aea1267533df2467e7b53cbcc630309
+
+Planning:
+
+* :white_check_mark: If we go for the Spring upgrade, see this as Andrea's contribution to the upgrade, and merge it soon
+  
+  This was merged to the feature branch.
+* :grey_question: Continue work on community modules in -PcommunityRelease (script, rest-ext)
