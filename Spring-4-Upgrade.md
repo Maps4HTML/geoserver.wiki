@@ -39,7 +39,7 @@ This page gathers together Spring 4 upgrade information and planning activities,
    - :white_check_mark: security cas - some feedback from christian (may not be ready in time for release)
 7. community modules (-PcommunityRelease)
    - :white_check_mark: Migrate modules to spring4 and spring-test
-   - :warning: geofence-server
+   - :grey_question: geofence
    - :warning: geofence-server
 8. :white_check_mark: merge feature branch
 9. integration test geoserver security
