@@ -51,14 +51,14 @@ This page gathers together Spring 4 upgrade information and planning activities,
 11. integration test security jdbc
    - :grey_question: define user/groups/roles
 12. integration test security ldap
+    * [NC] verify publication via getcapabilities
     * [NC] OpenLDAP
        - [NC] RoleService 
        - [NC] AuthenticationProvider
-       - [NC] verify publication via getcapabilities
        - [NC] verify access via GetMap
     * :grey_question: ActiveDirectory
-       - :grey_question: define user/groups/roles
-       - :grey_question: verify publication via getcapabilities
+       - RoleService 
+       - AuthenticationProvider
        - :grey_question: verify access via GetMap
 13. integration test security cas
     - if available
