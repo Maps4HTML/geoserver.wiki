@@ -52,7 +52,8 @@ This page gathers together Spring 4 upgrade information and planning activities,
    - :grey_question: define user/groups/roles
 12. integration test security ldap
     * [NC] OpenLDAP
-       - [NC] RoleService and AuthenticationProvider
+       - [NC] RoleService 
+       - [NC] AuthenticationProvider
        - [NC] verify publication via getcapabilities
        - [NC] verify access via GetMap
     * :grey_question: ActiveDirectory
