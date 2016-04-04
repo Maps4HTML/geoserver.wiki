@@ -45,11 +45,11 @@ This page gathers together Spring 4 upgrade information and planning activities,
 9. integration test geoserver security
    - :warning: note that digest is not expected to work
    - :warning: https://osgeo-org.atlassian.net/browse/GEOS-7482
-   - :white_check_mark: define user/groups/roles 
-   - :white_check_mark: verify publication via getcapabilities
-   - :white_check_mark: verify access via GetMap
+   - :white_check_mark: [??] define user/groups/roles 
+   - :white_check_mark: [??] verify publication via getcapabilities
+   - :white_check_mark: [??] verify access via GetMap
 11. integration test security jdbc
-   - :grey_question: define user/groups/roles
+   - :grey_question: [KS] define user/groups/roles
 12. integration test security ldap
     * :white_check_mark: [NC] OpenLDAP
        - :white_check_mark: [NC] RoleService 
