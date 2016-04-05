@@ -20,9 +20,9 @@ This page gathers together Spring 4 upgrade information and planning activities,
 
 # Schedule
 
-1. Start feature branch https://github.com/geoserver/geoserver/tree/spring4-upgrade
+1. Start feature branch [spring4-upgrade](https://github.com/geoserver/geoserver/tree/spring4-upgrade)
    - :white_check_mark: all core modules compile
-   - :white_check_mark: merge spring-test work from aaime (https://github.com/aaime/geoserver/tree/mockrunner-spring)
+   - :white_check_mark: merge spring-test work from aaime [mockrunner-spring](https://github.com/aaime/geoserver/tree/mockrunner-spring) branch.
 2. :white_check_mark: Upgrade to Servlet 3.0
 3. Migrate tests from mock runner to spring-test
    * :white_check_mark: core building
@@ -31,20 +31,19 @@ This page gathers together Spring 4 upgrade information and planning activities,
 4. GWC - also uses spring and will require update
    - :white_check_mark: Upgrade to Servlet 3.0
    - :white_check_mark: Migrate from Acegi 1.0.7 to Spring Security
-5. GeoFence
-   - :grey_question: status unknown 
-6. Extensions
+5. Extensions
    - :white_check_mark: security
    - :white_check_mark: security ldap
    - :white_check_mark: security cas - some feedback from christian (may not be ready in time for release)
-7. community modules (-PcommunityRelease)
-   - :white_check_mark: Migrate modules to spring4 and spring-test
-   - :grey_question: geofence
-   - :warning: geofence-server
-8. :white_check_mark: merge feature branch
+6. community modules (-PcommunityRelease)
+   - :white_check_mark: migrate modules to spring4 and spring-test
+5. GeoFence Upgrade and community modules
+   - :white_check_mark: [ET] upgraded on master, spring-4-upgrade available as 3.2-SNAPSHOT
+   - :grey_question: [??] geofence
+   - :warning: [??] geofence-server - fails tests
+8. :white_check_mark: merge feature branch to master
 9. integration test geoserver security
-   - :warning: note that digest is not expected to work
-   - :warning: https://osgeo-org.atlassian.net/browse/GEOS-7482
+   - :warning: note that digest is not expected to work :point_left: why?
    - :white_check_mark: [??] define user/groups/roles 
    - :white_check_mark: [??] verify publication via getcapabilities
    - :white_check_mark: [??] verify access via GetMap
@@ -68,6 +67,12 @@ This page gathers together Spring 4 upgrade information and planning activities,
 
 See headings below for research, notes, buglets and planning on specific topics.
 
+Issues:
+- :warning: [GEOS-7482 404 when logging in from /web/wicket pages](https://osgeo-org.atlassian.net/browse/GEOS-7482)
+* :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
+* :facepunch: [demo request page not fully functional](http://osgeo-org.1560.x6.nabble.com/buglet-demo-request-page-not-fully-functional-tt5259262.html)
+
+
 # Testing 
 
 ## Security Test
@@ -80,11 +85,6 @@ The security system has undergone extensive change, and requires manual testing.
 2. Test web application login and logout with root password
 3. Test Demo Requests application with default admin/geoserver credentials
 
-Buglet:
-
-* :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
-* :facepunch: [demo request page not fully functional](http://osgeo-org.1560.x6.nabble.com/buglet-demo-request-page-not-fully-functional-tt5259262.html)
-
 ### Security Authentication
 
 1. Test [Digest](http://docs.geoserver.org/latest/en/user/security/tutorials/digest/index.html) tutorial
@@ -96,10 +96,6 @@ Buglet:
 3. Test [HTTP Header Proxy Authentication](http://docs.geoserver.org/latest/en/user/security/tutorials/httpheaderproxy/index.html)
 
 4. Test [Authentication with CAS](http://docs.geoserver.org/latest/en/user/security/tutorials/cas/index.html)
-
-Buglets:
-
-* TBD
 
 ### Security Authorization
 
@@ -125,20 +121,12 @@ Test Plan:
 6. Test DescribeFeatureType to verify service authorization
 7. Test GetMap Transaction to verify service authorization
 
-Buglets:
-
-* TBD
-
 ### Security LDAP
 
 1. Tutorials provide adequate test, please test either:
 
    * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
    * [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
-
-Buglets:
-
-* TBD
 
 ## REST API Test
 
@@ -147,10 +135,6 @@ The rest api has undergone significant modification and requires integration tes
 1. Integration test: run [gsconfig](https://github.com/boundlessgeo/gsconfig) tests - should cover the geonode project
 2. Integration test: run [qgis-geoserver-plugin](https://github.com/boundlessgeo/qgis-geoserver-plugin/) tests
 3. Test examples provided in the documentation
-
-Buglets:
-
-* TBD
 
 # Spring 4 Upgrade
 
