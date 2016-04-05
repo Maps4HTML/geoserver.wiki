@@ -50,17 +50,12 @@ This page gathers together Spring 4 upgrade information and planning activities,
    - :white_check_mark: [??] verify access via GetMap
 11. integration test security jdbc
    - :white_check_mark: [KS] define user/groups/roles
-12. integration test security ldap
+12. integration test security ldap (OpenLDAP or ActiveDirectory)
     * :white_check_mark: [NC] OpenLDAP
        - :white_check_mark: [NC] RoleService 
        - [NC] AuthenticationProvider
        - :white_check_mark: [NC] verify publication via getcapabilities
        - :white_check_mark: [NC] verify access via GetMap
-    * :grey_question: ActiveDirectory
-       - :grey_question: RoleService 
-       - :grey_question: AuthenticationProvider
-       - :grey_question: verify publication via getcapabilities
-       - :grey_question: verify access via GetMap
 13. integration test security cas
     - if available
 14. integration test rest api
