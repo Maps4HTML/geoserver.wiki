@@ -39,8 +39,8 @@ This page gathers together Spring 4 upgrade information and planning activities,
    - :white_check_mark: migrate modules to spring4 and spring-test
 5. GeoFence Upgrade and community modules
    - :white_check_mark: [ET] upgraded on master, spring-4-upgrade available as 3.2-SNAPSHOT
-   - :grey_question: [??] geofence
-   - :warning: [??] geofence-server - fails tests
+   - :white_check_mark: [ET] geofence - gui missing DnD (known issue after wicket upgrade)
+   - :white_check_mark: [ET] geofence-server
 8. :white_check_mark: merge feature branch to master
 9. integration test geoserver security
    - :warning: note that digest is not expected to work :point_left: why?
