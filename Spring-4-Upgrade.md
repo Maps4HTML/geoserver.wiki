@@ -151,6 +151,7 @@ Rough idea of scope (based on Justin's research in October):
 
 What will be affected?
 - Note jdbconfig / jdbcconfig disk quota are hit by this upgrade
+  - Tested, no didn't encounter any problems.
 - Q: How much will geofence rest be affected? due to use of spring rest api
 
 Q: Upgrade to Servlet 3.0.
@@ -158,6 +159,12 @@ Q: Upgrade to Servlet 3.0.
 
 Q: Anything else fun in Servlet 3.0? Use annotations rather than web.xml?
 > option to split web.xml into web-fragment.xml, use of of Asynchronous (see [reference](http://stackoverflow.com/questions/1638865/what-are-the-differences-between-servlet-2-5-and-3) ).
+
+### Extensions that build and have been tested.
+- :white_check_mark: JDBCConfig (High risk due to use of Spring JDBC)
+- :white_check_mark: hz-cluster
+- :white_check_mark: CSW
+- :white_check_mark: Importer
 
 ## GeoWebCache
 
