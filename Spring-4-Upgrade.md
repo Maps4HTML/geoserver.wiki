@@ -61,6 +61,7 @@ This page gathers together Spring 4 upgrade information and planning activities,
     - :grey_question: test rest api against docs
     - look at using gsconfig for bulk testing
     - look at gsmanager tests
+    - :white_check_mark: [AP] manual and automated tests with QGIS GeoServer Explorer Plugin (latest master)
 15. release 2.9-beta2
 15. release 2.9-RC1
 16. 2.9.0 release
