@@ -58,7 +58,7 @@ This page gathers together Spring 4 upgrade information and planning activities,
 13. integration test security cas
     - if available
 14. integration test rest api
-    - [NC] test rest api against docs
+    - :white_check_mark: [NC] test rest api against docs
     - look at using gsconfig for bulk testing
     - look at gsmanager tests
     - :white_check_mark: [AP] manual and automated tests with QGIS GeoServer Explorer Plugin (latest master)
