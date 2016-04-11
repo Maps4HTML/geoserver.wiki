@@ -134,9 +134,19 @@ Test Plan:
 The rest api has undergone significant modification and requires integration testing:
 
 1. Integration test: run [gsconfig](https://github.com/boundlessgeo/gsconfig) tests - should cover the geonode project
+   
+   Luigi Pireli reports success testing gsconfig (needed to fix one of the tests - [#143](https://github.com/boundlessgeo/gsconfig/pull/143) )
+   
 2. Integration test: run [qgis-geoserver-plugin](https://github.com/boundlessgeo/qgis-geoserver-plugin/) tests
-3. Test examples provided in the documentation
+   
+   Alessandro Pasotti manual and automated tests pass.
 
+3. Test examples provided in the documentation
+ 
+   Niels reports back success.  
+
+4. Look at gsmanager tests
+  
 # Spring 4 Upgrade
 
 Rough idea of scope (based on Justin's research in October):
