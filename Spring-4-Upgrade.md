@@ -73,7 +73,9 @@ This page gathers together Spring 4 upgrade information and planning activities,
 
 See headings below for research, notes, buglets and planning on specific topics.
 
-Issues:
+Issues
+
+* :warning: [GEOS 7404 Digest authentication is broken ](https://osgeo-org.atlassian.net/browse/GEOS-7404)
 - :warning: [GEOS-7482 404 when logging in from /web/wicket pages](https://osgeo-org.atlassian.net/browse/GEOS-7482)
 * :facepunch: [Login fails from layer preview page](http://osgeo-org.1560.x6.nabble.com/buglet-Login-fails-from-layer-preview-page-tt5258760.html)
 * :facepunch: [demo request page not fully functional](http://osgeo-org.1560.x6.nabble.com/buglet-demo-request-page-not-fully-functional-tt5259262.html)
