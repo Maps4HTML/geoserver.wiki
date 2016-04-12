@@ -53,8 +53,13 @@ This page gathers together Spring 4 upgrade information and planning activities,
     * :white_check_mark: [NC] OpenLDAP
        - :white_check_mark: [NC] RoleService 
        - :warning: [NC] AuthenticationProvider (PR for fix pending)
-       - :white_check_mark: [NC] verify publication via getcapabilities
+       - :white_check_mark: [NC] verify publication via GetCapabilities
        - :white_check_mark: [NC] verify access via GetMap
+    * :grey_question: [DG] ActiveDirectory
+       - :white_check_mark: [DG] RoleService 
+       - :white_check_mark: [DG] AuthenticationProvider
+       - verify publication via GetCapabilities
+       - verify access via GetMap
 13. integration test security cas
     - if available
 14. integration test rest api
