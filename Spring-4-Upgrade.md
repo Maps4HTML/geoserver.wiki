@@ -64,10 +64,10 @@ This page gathers together Spring 4 upgrade information and planning activities,
     - if available
 14. integration test rest api
     - :white_check_mark: [NC] test rest api against docs
-    - look at using gsconfig for bulk testing
-    - look at gsmanager tests
+    - :white_check_mark: [LP] look at using gsconfig for bulk testing
     - :white_check_mark: [AP] manual and automated tests with QGIS GeoServer Explorer Plugin (latest master)
-15. release 2.9-beta2
+    - look at gsmanager tests
+15. [JG] release 2.9-beta2
 15. release 2.9-RC1
 16. 2.9.0 release
 
@@ -129,7 +129,7 @@ Test Plan:
 
 ### Security LDAP
 
-1. Tutorials provide adequate test, please test either:
+1. Tutorials provide adequate test:
 
    * [LDAP](http://docs.geoserver.org/latest/en/user/security/tutorials/ldap/index.html); or
    * [ActiveDirectory](http://docs.geoserver.org/latest/en/user/security/tutorials/activedirectory/index.html) )
