@@ -3,14 +3,20 @@ each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
-2016-05-18  | 14.4	      | 2.8.4	         |                     | maintenance release
-?  | 15.0            | 2.9.0            | &nbsp;              | initial stable release
-?  | 15-RC1          | 2.9-RC1          | &nbsp;              | release candidate
-2016-04-18  | 15-beta2        | 2.9-beta2        | Jody                | 
+2016-05-18  | 14.4	      | 2.8.4	         | &nbsp;              | maintenance release
+2015-05018  | 15.0            | 2.9.0            | &nbsp;              | initial stable release
+2016-04-29  | 15-RC1          | 2.9-RC1          | &nbsp;              | release candidate
+2016-04-18  | 15-beta2        | 2.9-beta2        | Jody                | spring 4 beta
 2016-03-18  | 14.3            | 2.8.3            | Andrea              | stable release
-2016-02-18  | 15-beta         | 2.9-beta         | Jody                | 
+2016-02-18  | 15-beta         | 2.9-beta         | Jody                | wicket beta
 2016-02-18  | 13.6            | 2.7.6            | Andrea              | maintenance release
 2016-01-18  | 14.2            | 2.8.2            | J&J (Jody and Jim)  | stable release
+------------|-----------------|------------------|---------------------|---------------------------
+
+## 2015
+
+Date        | GeoTools        | GeoServer        | Responsible         | Note
+------------|-----------------|------------------|---------------------|---------------------------
 2015-12-18  | 13.5            | 2.7.5            | Ian Turton          | maintenance release
 2015-12-15  | 15-M0           | 2.9-M0           | Jody                | milestone
 2015-11-18  | 13.4            | 2.7.4            | Alessio             | maintenance release (for GeoNode project)
