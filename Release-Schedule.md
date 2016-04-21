@@ -11,7 +11,6 @@ Date        | GeoTools        | GeoServer        | Responsible         | Note
 2016-02-18  | 15-beta         | 2.9-beta         | Jody                | wicket beta
 2016-02-18  | 13.6            | 2.7.6            | Andrea              | maintenance release
 2016-01-18  | 14.2            | 2.8.2            | J&J (Jody and Jim)  | stable release
-------------|-----------------|------------------|---------------------|---------------------------
 
 ## 2015
 
