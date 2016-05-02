@@ -22,6 +22,8 @@ This proposal is for GeoServer 2.11 and later.
 
 There is no LDAP UserGroupService yet. Some people might want one. For example, to use the integrated geofence with ldap, because the integrated geofence relies on a UserGroupService.
 
+It would be implemented in an analogue way to the RoleService: executing LDAP queries from the different method implementation to retrieve the requested user information. Configuration would also be similar to the RoleService and AuthenticationService.
+
 ## Proposal
 
 Introduce an LDAP implementation of the UserGroupService interface.
@@ -47,7 +49,7 @@ Project Steering Committee:
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini:  +1
 
 ## Links
 
