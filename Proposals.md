@@ -11,7 +11,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 139 - GeoServer Resource Browser GUI](GSIP-139)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 143 - Extension Status](GSIP-143)
-* [GSIP 144 - LDAP UserGroupService](GSIP-144--)
+* [GSIP 144 - LDAP UserGroupService](GSIP-144)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 
 Active Proposals
