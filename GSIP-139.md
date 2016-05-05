@@ -12,11 +12,13 @@ This proposal is for GeoServer 2.10.0 and later
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-* [ ] Deferred
+* [X] Deferred
+
+(It was decided to make this into a community module, which doesn't require approval.)
 
 ### Motivation
 
