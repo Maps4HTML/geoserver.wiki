@@ -34,14 +34,14 @@ No issues.
 
 ## Discussion
 
-
+Documentation must be included as prerequisite for acceptance.
 
 ## Voting
 
 Project Steering Committee:
 
 * Alessio Fabiani: +1
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: +1
 * Christian Mueller: +1
