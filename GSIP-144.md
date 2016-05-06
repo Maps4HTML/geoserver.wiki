@@ -53,6 +53,5 @@ Project Steering Committee:
 
 ## Links
 
-* [Email discussion](URL_OF_EMAIL_DISCUSSION_THREAD_EG_NABBLE)
-* [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/PULL_REQUEST_NUMBER)
-* [GeoTools / GeoServer Meeting MEETING_DATE ](URL_OF_MEETING_NOTES_EMAIL_EG_NABBLE)
+* [Email discussion](http://osgeo-org.1560.x6.nabble.com/proposal-LDAP-UserGroupService-td5263852.html)
+* [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/1540)
