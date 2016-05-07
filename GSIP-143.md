@@ -146,7 +146,7 @@ Similar to about/manifest we propose an `about/status.xml` (or json) endpoint:
      <status>available</status>
      <enabled>true</enabled>
      <message>
-         Using lib-jepg-turbo 1.4.2.
+         Using lib-jpepg-turbo 1.4.2.
          System property -Ddisable.turbojpeg=(unset)
      <message>
      <documentation>
@@ -199,7 +199,7 @@ Project Steering Committee:
 * Alessio Fabiani: 
 * Andrea Aime: +1
 * Ben Caradoc-Davies: +1
-* Brad Hards: 
+* Brad Hards: +1
 * Christian Mueller: +1 
 * Ian Turton: +1
 * Jody Garnett: +1
