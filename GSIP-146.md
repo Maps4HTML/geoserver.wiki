@@ -1,0 +1,60 @@
+# GSIP 146 - WMS GetLegendGraphic layout improvements
+
+## Overview
+Introduce new options (LEGEND_OPTIONS) to allow alternative icons layout in bitmap GetLegendGraphic outputs, such as horizontal layout, multi column and multi row layouts.
+
+### Proposed By
+
+Mauro Bartolomeoli
+
+### Assigned to Release
+
+This proposal is for GeoServer 2.10 and later.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+The current standard single column vertical layout of icons can be sub-optimal when you have many rules. In many cases having more than one column allows to get more visible icons in a more compact space. Moreover, depending on the client application preference, often having icons layed out horizontally can be preferrable.
+With a couple of additional options we could allow for both this kind of layouts.
+
+## Proposal
+
+I would like to add support for some new keys in WMS GetLegendGraphic LEGEND_OPTIONS property:
+ * **layout**: with vertical (default) and horizontal as possible values
+ * **columnHeight/rowWidth**: to allow multicolumn/row layouts based on a max size (in pixels) for the column / row
+ * **columns/rows**: to allow multicolumn/row layouts based on a fixed (max) # of columns / rows
+
+When specifying both columnHeight - columns (or rowWidth - rows) the columns / rows will be filled with icons up to the column (row) max size, but no more than the specified # of columns (rows) will be rendered (this could lead to some missing icons in the rendering).
+
+### Backwards Compatibility
+
+No backwards compatibility issue should arise, since when the new parameters are not specified the old standard layout will apply.
+
+## Discussion
+
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: 
+* Brad Hards: 
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Kevin Smith: 
+* Simone Giannecchini: 
+
+## Links
+
+* [Email discussion](http://osgeo-org.1560.x6.nabble.com/GetLegendGraphics-layout-improvements-proposal-td5265701.html)
