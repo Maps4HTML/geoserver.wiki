@@ -19,7 +19,7 @@ This feature was intended for GeoServer 2.8, but was delayed to GeoServer 2.9.
 Choose one of:
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
