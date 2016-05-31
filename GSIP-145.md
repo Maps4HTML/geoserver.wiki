@@ -449,6 +449,6 @@ Project Steering Committee:
 * Kevin Smith: 
 * Simone Giannecchini: 
 
-## Link
+## Links
 
 * [Email discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-145-Back-up-and-Restore-Extension-for-GeoServer-Configuration-td5262972.html)
