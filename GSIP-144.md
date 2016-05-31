@@ -54,4 +54,4 @@ Project Steering Committee:
 ## Links
 
 * [Email discussion](http://osgeo-org.1560.x6.nabble.com/proposal-LDAP-UserGroupService-td5263852.html)
-* [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/1540)
+* [Pull 1540](https://github.com/geoserver/geoserver/pull/1540)
