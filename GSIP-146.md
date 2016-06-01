@@ -47,7 +47,7 @@ Project Steering Committee:
 * Alessio Fabiani: 
 * Andrea Aime: 
 * Ben Caradoc-Davies: 
-* Brad Hards: 
+* Brad Hards: +1
 * Christian Mueller: 
 * Ian Turton: 
 * Jody Garnett: 
