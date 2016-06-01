@@ -45,7 +45,7 @@ No backwards compatibility issue should arise, since when the new parameters are
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: +1
 * Christian Mueller: 
