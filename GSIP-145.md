@@ -1,7 +1,11 @@
 # GSIP 145 - Back-up and Restore Extension for GeoServer Configuration
 
 ## Overview
-The goal of this proposal is to implement in GeoServer the ability to move configuration changes between GeoServer instances as well as to backup and restore the configuration itself. Also we propose here to refactor a bit the GeoServer configuration workflow in order to enable the possibility of storing some environment variables (like hosts names and addresses, request time-outs and/or network configurations, connections parameters to storages like DB not configured as JNDI resources, SOLR or whatever, and so on…) on a file external to the data directory, that GeoServer can use to parametrize data stores and/or plugins configurations at runtime. This would allow users to easily configure GeoServer on a certain environment (lets say a TEST environment), backup the configuration and restore it later on another environment with different settings (lets say a PROD environment). Moreover users can save the configurations, test new changes and revert back the ones potentially harmful to GeoServer.
+The goal of this proposal is to implement in GeoServer the ability to move configuration changes between GeoServer instances as well as to backup and restore the configuration itself.
+
+Also we propose here to refactor a bit the GeoServer configuration workflow in order to enable the possibility of storing some environment variables (like hosts names and addresses, request time-outs and/or network configurations, connections parameters to storages like DB not configured as JNDI resources, SOLR or whatever, and so on…) on a file external to the data directory, that GeoServer can use to parametrize data stores and/or plugins configurations at runtime.
+
+This would allow users to easily configure GeoServer on a certain environment (lets say a TEST environment), backup the configuration and restore it later on another environment with different settings (lets say a PROD environment). Moreover users can save the configurations, test new changes and revert back the ones potentially harmful to GeoServer.
 
 ### Proposed By
 
