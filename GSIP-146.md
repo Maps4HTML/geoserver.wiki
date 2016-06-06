@@ -35,9 +35,31 @@ When specifying both columnHeight - columns (or rowWidth - rows) the columns / r
 
 Here are some samples:
 
-### Horizontal layout:
+**Horizontal layout:**
 
 http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=layout:horizontal
+
+![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal.png)
+
+**Horizontal layout with rows:**
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=layout:horizontal;rows:2
+
+![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_with_rows.png)
+
+**Horizontal layout with rowwidth:**
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=layout:horizontal;rowwidth:135
+
+![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_with_rowwidth.png)
+
+**Vertical layout with columns:**
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=columns:2
+
+![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/vertical_with_columns.png)
+
+
 
 ### Backwards Compatibility
 
