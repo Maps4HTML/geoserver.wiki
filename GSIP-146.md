@@ -45,21 +45,43 @@ http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMA
 
 http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=layout:horizontal;rows:2
 
-![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_with_rows.png)
+![horizontal layout with rows](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_with_rows.png)
 
 **Horizontal layout with rowwidth:**
 
 http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=layout:horizontal;rowwidth:135
 
-![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_with_rowwidth.png)
+![horizontal layout with rowwidth](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_with_rowwidth.png)
 
 **Vertical layout with columns:**
 
 http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=columns:2
 
-![horizontal layout](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/vertical_with_columns.png)
+![vertical layout with columns](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/vertical_with_columns.png)
 
+**Vertical layout with columnheight:**
 
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=columnheight:50
+
+![vertical layout with columnheight](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/vertical_with_columnheight.png)
+
+**Raster ramp style with horizontal layout:**
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=100&HEIGHT=20&LAYER=nurc:Arc_Sample&LEGEND_OPTIONS=forceRule:True;dx:5.2;dy:1.2;mx:0.2;my:0.2;fontStyle:bold;borderColor:0000ff;border:true;fontColor:ff0000;fontSize:18;layout:horizontal
+
+![horizontal layout ramp](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_ramp.png)
+
+**Raster intervals style with horizontal layout:**
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&&STYLE=test&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=nurc:Arc_Sample&LEGEND_OPTIONS=layout:horizontal
+
+![horizontal layout intervals](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/horizontal_intervals.png)
+
+**Raster intervals style with vertical layout and columnheight:**
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&&STYLE=test&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=nurc:Arc_Sample&LEGEND_OPTIONS=layout:vertical;columnheight:50
+
+![vertical layout intervals with columnheight](http://demo.geo-solutions.it/geoserver_gsips/GSIP-146/vertical_intervals_columnheight.png)
 
 ### Backwards Compatibility
 
