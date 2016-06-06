@@ -33,6 +33,12 @@ I would like to add support for some new keys in WMS GetLegendGraphic LEGEND_OPT
 
 When specifying both columnHeight - columns (or rowWidth - rows) the columns / rows will be filled with icons up to the column (row) max size, but no more than the specified # of columns (rows) will be rendered (this could lead to some missing icons in the rendering).
 
+Here are some samples:
+
+### Horizontal layout:
+
+http://localhost:8080/geoserver/wms?REQUEST=GetLegendGraphic&VERSION=1.0.0&FORMAT=image/png&WIDTH=20&HEIGHT=20&LAYER=topp:states&LEGEND_OPTIONS=layout:horizontal
+
 ### Backwards Compatibility
 
 No backwards compatibility issue should arise, since when the new parameters are not specified the old standard layout will apply.
@@ -49,11 +55,11 @@ Project Steering Committee:
 * Ben Caradoc-Davies: +1
 * Brad Hards: +1
 * Christian Mueller: +1
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
 ## Links
 
