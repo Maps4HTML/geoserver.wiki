@@ -9,7 +9,6 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
-* [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
 
 Active Proposals
 ================
@@ -28,6 +27,7 @@ public release.
 GeoServer 2.10
 
 * [GSIP 144 - LDAP UserGroupService](GSIP-144)
+* [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
 
 GeoServer 2.9
 
