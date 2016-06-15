@@ -166,5 +166,6 @@ See wiki [Spring 4 Upgrade](Spring 4 Upgrade).
 * [Spring 4 Upgrade](Spring 4 Upgrade)
 * [Release Schedule](Release Schedule)
 * [asm java 8 incompatibility breakout meeting](http://osgeo-org.1560.x6.nabble.com/asm-java-8-incompatibility-breakout-meeting-tt5253114.html#none)
+* [spring 4 upgrade](http://osgeo-org.1560.x6.nabble.com/spring-4-upgrade-td5253536.html)
 * [GeoTools / GeoServer Meeting 2016-03-08](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2016-03-08-td5255222.html)
 * [PSC meeting minutes, April 5th 2016](http://osgeo-org.1560.x6.nabble.com/PSC-meeting-minutes-April-5th-2016-td5259834.html)
