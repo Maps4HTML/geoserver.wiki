@@ -1,4 +1,4 @@
-# GSIP 142 - Delay 2.8 Release for Spring 4 upgrade
+# GSIP 142 - Delay 2.9 Release for Spring 4 upgrade
 
 ## Overview
 
@@ -8,13 +8,13 @@ Jody Garnett
 
 ### Assigned to Release
 
-This proposal is an adjustment to the GeoServer 2.8 release schedule.
+This proposal is an adjustment to the GeoServer 2.9 release schedule.
 
 ### State
 
 * [x] Under Discussion
 * [x] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
