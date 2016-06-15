@@ -38,7 +38,7 @@ GeoServer 2.9
 * [GSIP 136 - Resource Notification Dispatcher](GSIP-136)
 * [GSIP 137 - ResourceStore Rest API](GSIP-137)
 * [GSIP 141 - Change GSIP voting rules from majority to three positive votes](GSIP-141)
-* [GSIP 142 - Delay 2.8 Release for Spring 4 upgrade](GSIP-142)
+* [GSIP 142 - Delay 2.9 Release for Spring 4 upgrade](GSIP-142)
 * [GSIP 143 - Module Status](GSIP-143)
 
 GeoServer 2.8
