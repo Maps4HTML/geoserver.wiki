@@ -150,8 +150,8 @@ See wiki [Spring 4 Upgrade](Spring 4 Upgrade).
 
 | member              | Build & Run with Java 8 | Delay Release for Spring 4 Update  |
 | ------------------- | ---------------------- | -------------------------- |
-| Alessio Fabiani     | +1                       | +0         |
-| Andrea Aime         |                        | :white_check_mark:         |
+| Alessio Fabiani     |                        | :white_check_mark:         |
+| Andrea Aime         | +1                     | +0                         |
 | Ben Caradoc-Davies  |                        | :white_check_mark:         |
 | Brad Hards          | :8ball: | :8ball: |
 | Christian Mueller   |                        | :white_check_mark:         |
