@@ -34,7 +34,8 @@ Proposal
 
 The new copyright header management policy is as simple as:
 * Add a copyright header, with the current year, to each new file
-* Add a copyright header to each modified file that happens to miss it (using the current year)
+* Add a copyright header to each modified file without one (using the current year)
+* Otherwise do not change the copyright header when an existing file is modified
 
 For example, if a new file is created in 2017 the copyright header would look as follows:
 
