@@ -9,6 +9,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
+* [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147 - Align with Geotools copyright header management practices)
 
 Active Proposals
 ================
