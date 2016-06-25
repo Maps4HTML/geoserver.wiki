@@ -71,7 +71,7 @@ Voting
 
 * Alessio Fabiani: 
 * Andrea Aime: +1
-* Ben Caradoc Davies: 
+* Ben Caradoc Davies: +1
 * Brad Hards:
 * Christian Mueller:
 * Ian Turton:
