@@ -10,6 +10,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 * [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147)
+* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP 148)
 
 Active Proposals
 ================
