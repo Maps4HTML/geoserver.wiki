@@ -74,7 +74,7 @@ Voting
 ------
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc Davies: +1
 * Brad Hards: +1
 * Christian Mueller:
@@ -82,5 +82,5 @@ Voting
 * Jody Garnett: 
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
