@@ -79,5 +79,5 @@ Voting
 * Jody Garnett: 
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
