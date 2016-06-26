@@ -27,7 +27,7 @@ Choose one of:
 Motivation
 ----------
 
-The two current months delay accumulated in 2.9 moved the releases to November and May. This has awkward consequences for the autumn release since:
+The two current months delay accumulated in 2.9 moved the releases to November and May. This has awkward consequences for the autumn (northern hemisphere) release since:
 * It mis-aligns us from FOSS4G enough that we won't be able to make a beta/final release during it
 * Makes it harder to find volunteers as it places the release too close to the end of year crunch
 
@@ -76,11 +76,11 @@ Voting
 * Alessio Fabiani: 
 * Andrea Aime: 
 * Ben Caradoc Davies: +1
-* Brad Hards:
+* Brad Hards: +1
 * Christian Mueller:
 * Ian Turton:
 * Jody Garnett: 
 * Jukka Rahkonen:
-* Keving Smith:
+* Kevin Smith:
 * Simone Giannecchini: 
 
