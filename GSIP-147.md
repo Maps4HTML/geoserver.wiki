@@ -76,8 +76,8 @@ Voting
 * Brad Hards: +1
 * Christian Mueller:
 * Ian Turton: +1
-* Jody Garnett: 
-* Jukka Rahkonen:
-* Kevin Smith: +1
+* Jody Garnett: +0
+* Jukka Rahkonen: +1
+* Kevin Smith: +0
 * Simone Giannecchini: +1
 
