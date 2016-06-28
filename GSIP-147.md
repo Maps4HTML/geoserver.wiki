@@ -75,7 +75,7 @@ Voting
 * Ben Caradoc Davies: +1
 * Brad Hards: +1
 * Christian Mueller:
-* Ian Turton:
+* Ian Turton: +1
 * Jody Garnett: 
 * Jukka Rahkonen:
 * Kevin Smith: +1
