@@ -70,7 +70,7 @@ No known backwards compatibility issues.
 Voting
 ------
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ben Caradoc Davies: +1
 * Brad Hards: +1
