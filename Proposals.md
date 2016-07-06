@@ -8,15 +8,15 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
+* [GSIP 143 - Module Status](GSIP-143)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
-* [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147)
-* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP 148)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 143 - Module Status](GSIP-143)
+
+* [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -28,6 +28,7 @@ public release.
 
 GeoServer 2.10
 
+* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP 148)
 * [GSIP 144 - LDAP UserGroupService](GSIP-144)
 * [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
 
