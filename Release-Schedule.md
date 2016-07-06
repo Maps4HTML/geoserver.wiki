@@ -3,11 +3,19 @@ each release.
 
 Date        | GeoTools        | GeoServer        | Responsible         | Note
 ------------|-----------------|------------------|---------------------|---------------------------
-2016-09-18  | 16.0	      | 2.10.0	         | &nbsp;              | stable release
-2016-09-01  | 16-RC1	      | 2.10-RC1         | &nbsp;              | release candidate
-2016-08-18  | 16-beta	      | 2.10-beta        | &nbsp;              | beta release
-2016-08-18  | 14.5	      | 2.8.5	         | Ben                 | maintenance release
-2016-07-18  | 15.1	      | 2.9.1	         | &nbsp;              | stable release
+2017-03-18  | 17.0            | 2.11.0           |                     | stable release	   
+2017-03-03  | 17-RC           | 2.11-RC          |                     | release candidate
+2017-02-18  | 17-beta         | 2.11-beta        |                     | beta 
+2017-02-18  | 16.2	      | 2.10.2           |                     | stable release	   
+2017-01-18  | 15.4	      | 2.9.4	         |                     | maintenance release	   
+2016-12-18  | 16.1	      | 2.10.1           |                     | stable release	   
+2016-11-18  | 15.3	      | 2.9.3	         |                     | maintenance release	   
+2016-10-18  | 16.0	      | 2.10.0           |                     | stable release	   
+2016-10-01  | 16-RC1	      | 2.10-RC1         |                     | release candidate
+2016-09-18  | 16-beta	      | 2.10-beta        |                     | beta 
+2016-09-18  | 15.2	      | 2.9.2            |                     | stable release
+2016-08-18  | 14.5	      | 2.8.5	         |                     | maintenance release
+2016-07-18  | 15.1	      | 2.9.1            | Devon and Jody      | stable release
 2016-06-18  | 14.4	      | 2.8.4	         | Alessandro and Andrea | maintenance release
 2016-05-18  | 15.0            | 2.9.0            | Jody and Devon      | initial stable release
 2016-04-29  | 15-RC1          | 2.9-RC1          | Torben              | release candidate
