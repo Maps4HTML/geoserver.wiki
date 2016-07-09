@@ -16,8 +16,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 
-* [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147)
-
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
 Completed Proposals
@@ -28,9 +26,10 @@ public release.
 
 GeoServer 2.10
 
-* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP 148)
 * [GSIP 144 - LDAP UserGroupService](GSIP-144)
 * [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
+* [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147)
+* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP 148)
 
 GeoServer 2.9
 
