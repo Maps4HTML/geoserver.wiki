@@ -18,8 +18,8 @@ This is not release/branch specific, applies to all code being modified in the v
 
 Choose one of:
 
-* [x] Under Discussion
-* [ ] In Progress
+* [] Under Discussion
+* [X] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
