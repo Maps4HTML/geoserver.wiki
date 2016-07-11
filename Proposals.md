@@ -8,15 +8,15 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
-* [GSIP 143 - Module Status](GSIP-143)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
+
+* [GSIP 143 - Module Status](GSIP-143)
 
 Completed Proposals
 ===================
