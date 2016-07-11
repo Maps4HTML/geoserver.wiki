@@ -36,10 +36,6 @@ All proposed changes are limited to the GeoServer Wicket UI, so there are no bac
 
 However, given the recent Wicket Migration, it does not seem feasible to backport these changes to earlier versions of GeoServer, even if this was desired (except perhaps GeoServer 2.9.x).
 
-## Discussion
-
-RECORD_RELEVANT_DISCUSSION_HERE
-
 ## Voting
 
 Project Steering Committee:
@@ -57,6 +53,4 @@ Project Steering Committee:
 
 ## Links
 
-* [Email discussion](URL_OF_EMAIL_DISCUSSION_THREAD_EG_NABBLE)
-* [Pull request PULL_REQUEST_NUMBER](https://github.com/geoserver/geoserver/pull/PULL_REQUEST_NUMBER)
-* [GeoTools / GeoServer Meeting MEETING_DATE ](URL_OF_MEETING_NOTES_EMAIL_EG_NABBLE)
+* [Email discussion](http://osgeo-org.1560.x6.nabble.com/GeoServer-Style-page-improvements-tt5275789.html)
