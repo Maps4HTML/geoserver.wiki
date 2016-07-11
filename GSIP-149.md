@@ -41,6 +41,13 @@ The new page (with tabs) will look aproximately like:
 
 <img src="https://docs.google.com/uc?export=download&id=0BxPvlilIaCXZUGV6R3lOWWhqS2c"></img>
 
+The CSS Style page also provides some administrative functionality for assigning styles to layers. This seems like it could be usefull, and will likely be incorporated somewhere on the new style page (pending discussion)
+* `Editing style: <name>` will be removed, as the ability to change the current style does not follow our UI conventions from other pages.
+* `Previewing on layer: topp:state` (Which allows you to change the preview layer) will be retained, and likely moved to the map tab. However, this is open for discussion, as it also affects what is displayed on the Data (layer attributes) tab.
+* `Set style as default for current layer` will be retained
+* `Change layer associations` may be retained
+* `Create a new CSS style` will be removed, as it does not follow our current UI conventions for creating styles.
+
 ### Backwards Compatibility
 
 All proposed changes are limited to the GeoServer Wicket UI, so there are no backwards compatibility concerns from an API standpoint.
