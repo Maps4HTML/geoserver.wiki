@@ -1,4 +1,4 @@
-# GSIP XXXX - TITLE_OF_PROPOSAL
+# GSIP 149 - GeoServer Styling Page Improvements
 
 ## Overview
 
