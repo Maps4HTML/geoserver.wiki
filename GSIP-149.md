@@ -37,13 +37,9 @@ The tabbed interface from the CSS Styles page will be added at the top of the St
 * The Data (layer attributes) tab will be retained, although it may be renamed for clarity.
 * The CSS Reference tab will be removed
 
-The new page (with tabs) will look aproximately like:
+The new page (with tabs) will look aproximately like: 
 
-![New GeoServer Styling Page](https://drive.google.com/file/d/0BxPvlilIaCXZUGV6R3lOWWhqS2c/view?usp=sharing) 
-
-
-
-
+<img src="https://docs.google.com/uc?export=download&id=0BxPvlilIaCXZUGV6R3lOWWhqS2c"></img>
 
 ### Backwards Compatibility
 
