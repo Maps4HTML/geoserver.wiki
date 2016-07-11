@@ -28,7 +28,22 @@ The CSS Styling page has includes a number of features that would be very useful
 
 ## Proposal
 
-WHAT_YOU_WANT_TO_CHANGE
+The style editor is effectively identical between the Style and CSS Styles page, so this will be retained as-is.
+
+The tabbed interface from the CSS Styles page will be added at the top of the Styles page. 
+* A new tab will be added for the Style configuration (Name, workspace, format, legend etc.). 
+* The generated SLD tab from the CSS page will be removed. A link to the Styles endpoint may be added to replace this functionality.
+* The Map preview tab will be retained, but will be upgraded to use OL3 instead of OL2
+* The Data (layer attributes) tab will be retained, although it may be renamed for clarity.
+* The CSS Reference tab will be removed
+
+The new page (with tabs) will look aproximately like:
+
+![New GeoServer Styling Page](https://drive.google.com/file/d/0BxPvlilIaCXZUGV6R3lOWWhqS2c/view?usp=sharing) 
+
+
+
+
 
 ### Backwards Compatibility
 
