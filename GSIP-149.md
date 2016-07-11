@@ -39,7 +39,7 @@ The tabbed interface from the CSS Styles page will be added at the top of the St
 
 The new page (with tabs) will look aproximately like: 
 
-<img src="https://docs.google.com/uc?export=download&id=0BxPvlilIaCXZUGV6R3lOWWhqS2c"></img>
+<img src="https://docs.google.com/uc?export=download&id=0BxPvlilIaCXZUGV6R3lOWWhqS2c" width="949" heigh="360"></img>
 
 The CSS Style page also provides some administrative functionality for assigning styles to layers. This seems like it could be usefull, and will likely be incorporated somewhere on the new style page (pending discussion)
 * `Editing style: <name>` will be removed, as the ability to change the current style does not follow our UI conventions from other pages.
