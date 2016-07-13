@@ -32,20 +32,21 @@ The style editor is effectively identical between the Style and CSS Styles page,
 
 The tabbed interface from the CSS Styles page will be added at the top of the Styles page. 
 * A new tab will be added for the Style configuration (Name, workspace, format, legend etc.). 
-* The generated SLD tab from the CSS page will be removed. A link to the Styles endpoint may be added to replace this functionality.
-* The Map preview tab will be retained, but will be upgraded to use OL3 instead of OL2
+* The generated SLD tab from the CSS page will be removed. A link to the Styles endpoint will be added to replace this functionality.
+* A new tab will be added for layer associations. This will replace the link / modal window used by the CSS Styles page (Not shown on the below image).
+* The Map preview tab will be retained, but will be upgraded to use OL3 instead of OL2. The ability to set a (optional) basemap will be added. Basemaps may be limited to existing geoserver layergroups in order to fully support reprojection.
 * The Data (layer attributes) tab will be retained, although it may be renamed for clarity.
-* The CSS Reference tab will be removed
+* The CSS Reference tab will be removed. A link to the docs (generated based on the current style format) will be added to the Style configuration tab in place of this functionality.
 
-The new page (with tabs) will look aproximately like: 
+The new page (with tabs) will look approximately like: 
 
 <img src="https://docs.google.com/uc?export=download&id=0BxPvlilIaCXZUGV6R3lOWWhqS2c" width="949" heigh="360"></img>
 
-The CSS Style page also provides some administrative functionality for assigning styles to layers. This seems like it could be usefull, and will likely be incorporated somewhere on the new style page (pending discussion)
+The CSS Style page also provides some administrative functionality for assigning styles to layers. This is still usefull, and will be incorporated somewhere on the new style page.
 * `Editing style: <name>` will be removed, as the ability to change the current style does not follow our UI conventions from other pages.
-* `Previewing on layer: topp:state` (Which allows you to change the preview layer) will be retained, and likely moved to the map tab. However, this is open for discussion, as it also affects what is displayed on the Data (layer attributes) tab.
-* `Set style as default for current layer` will be retained
-* `Change layer associations` may be retained
+* `Previewing on layer: topp:state` (Which allows you to change the preview layer) will be retained, and moved to both the Map abd Data (layer attributes) tabs.
+* `Set style as default for current layer` will be removed, and this functionality will be added as a new collum on the change layer associations table. 
+* `Change layer associations` will be retained, but rather than a link to a popup window containing a list, the list will just be its own tab on the styles page.
 * `Create a new CSS style` will be removed, as it does not follow our current UI conventions for creating styles.
 
 ### Backwards Compatibility
