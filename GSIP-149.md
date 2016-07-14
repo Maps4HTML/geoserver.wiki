@@ -60,15 +60,15 @@ However, given the recent Wicket Migration, it does not seem feasible to backpor
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: +1
 * Christian Mueller: +1
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
 ## Links
 
