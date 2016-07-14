@@ -63,7 +63,7 @@ Project Steering Committee:
 * Andrea Aime: 
 * Ben Caradoc-Davies: +1
 * Brad Hards: 
-* Christian Mueller: 
+* Christian Mueller: +1
 * Ian Turton: 
 * Jody Garnett: +1
 * Jukka Rahkonen: 
