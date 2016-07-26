@@ -442,8 +442,8 @@ The status field can be queued/processing/success/failure. In case of failure th
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Christian Mueller: 
