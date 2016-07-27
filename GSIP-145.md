@@ -216,7 +216,7 @@ The parameters will be translated using an approach similar to the ResourcePool.
 This will allow us to store placeholders on the XML file and get values from the GeoServerEnvironment as needed.
 
 #### GWC DiskQuota
-We will need to modify the GWC XStream configuration persisters. The idea is similar to the Security Subsystem one. The GWC diskquota configuration will become parametrized like the GeoServer DataStores and methods like the GeoServerExtensions.getProperty will take care of injecting the external environment variable from GeoServer to the GeoWebCache configuration. We envisage the use of a singleton GeoWebCacheEnvironment delegated to do that, similar to the GeoServerEnvironment one described above.
+We will need to modify the GWC XStream configuration persisters. The idea is similar to the Security Subsystem one. The GWC diskquota configuration will become parameterized like the GeoServer DataStores and methods like the GeoServerExtensions.getProperty will take care of injecting the external environment variable from GeoServer to the GeoWebCache configuration. We envisage the use of a singleton GeoWebCacheEnvironment delegated to do that, similar to the GeoServerEnvironment one described above.
 
 #### Configuration/Services Locking Strategy
 Regardless of the operation performed, locks should never be retained for unlimited time, and also a failing backup or restore task must not block GeoServer forever.
@@ -445,7 +445,7 @@ Project Steering Committee:
 * Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ben Caradoc-Davies: +1
-* Brad Hards: 
+* Brad Hards: +1
 * Christian Mueller: +1
 * Ian Turton: +1
 * Jody Garnett: +1
