@@ -16,7 +16,6 @@ These proposals have been accepted, and now include a JIRA number to track their
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
 * [GSIP 143 - Module Status](GSIP-143)
-* [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 * [GSIP 149 - GeoServer Styling Page Improvements](GSIP-149)
 
 Completed Proposals
@@ -28,6 +27,7 @@ public release.
 GeoServer 2.10
 
 * [GSIP 144 - LDAP UserGroupService](GSIP-144)
+* [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 * [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
 * [GSIP 147 - Align with Geotools copyright header management practices](GSIP 147)
 * [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP 148)
