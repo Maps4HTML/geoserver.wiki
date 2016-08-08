@@ -73,3 +73,4 @@ Project Steering Committee:
 ## Links
 
 * [Email discussion](http://osgeo-org.1560.x6.nabble.com/GeoServer-Style-page-improvements-tt5275789.html)
+* [Pull Request](https://github.com/geoserver/geoserver/pull/1748)
