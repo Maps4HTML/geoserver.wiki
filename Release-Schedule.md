@@ -1,56 +1,56 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
-Date        | GeoTools        | GeoServer        | Responsible         | Note
-------------|-----------------|------------------|---------------------|---------------------------
-2017-03-18  | 17.0            | 2.11.0           |                     | stable release	   
-2017-03-03  | 17-RC           | 2.11-RC          |                     | release candidate
-2017-02-18  | 17-beta         | 2.11-beta        |                     | beta 
-2017-02-18  | 16.2	      | 2.10.2           |                     | stable release	   
-2017-01-18  | 15.4	      | 2.9.4	         |                     | maintenance release	   
-2016-12-18  | 16.1	      | 2.10.1           |                     | stable release	   
-2016-11-18  | 15.3	      | 2.9.3	         |                     | maintenance release	   
-2016-10-18  | 16.0	      | 2.10.0           |                     | stable release	   
-2016-10-01  | 16-RC1	      | 2.10-RC1         |                     | release candidate
-2016-09-18  | 16-beta	      | 2.10-beta        |                     | beta 
-2016-09-18  | 15.2	      | 2.9.2            |                     | stable release
-2016-08-08  | 14.5	      | 2.8.5	         | Ben                 | maintenance release
-2016-07-18  | 15.1	      | 2.9.1            | Devon and Jody      | stable release
-2016-06-18  | 14.4	      | 2.8.4	         | Alessandro and Andrea | maintenance release
-2016-05-18  | 15.0            | 2.9.0            | Jody and Devon      | initial stable release
-2016-04-29  | 15-RC1          | 2.9-RC1          | Torben              | release candidate
-2016-04-18  | 15-beta2        | 2.9-beta2        | Jody                | spring 4 beta
-2016-03-18  | 14.3            | 2.8.3            | Andrea              | stable release
-2016-02-18  | 15-beta         | 2.9-beta         | Jody                | wicket beta
-2016-02-18  | 13.6            | 2.7.6            | Andrea              | maintenance release
-2016-01-18  | 14.2            | 2.8.2            | J&J (Jody and Jim)  | stable release
+Date        | GeoTools        | GeoServer        | Responsible            | Note
+------------|-----------------|------------------|------------------------|---------------------------
+2017-03-18  | 17.0            | 2.11.0           |                        | stable release	   
+2017-03-03  | 17-RC           | 2.11-RC          |                        | release candidate
+2017-02-18  | 17-beta         | 2.11-beta        |                        | beta 
+2017-02-18  | 16.2	      | 2.10.2           |                        | stable release	   
+2017-01-18  | 15.4	      | 2.9.4	         |                        | maintenance release	   
+2016-12-18  | 16.1	      | 2.10.1           |                        | stable release	   
+2016-11-18  | 15.3	      | 2.9.3	         |                        | maintenance release	   
+2016-10-18  | 16.0	      | 2.10.0           |                        | stable release	   
+2016-10-01  | 16-RC1	      | 2.10-RC1         |                        | release candidate
+2016-09-18  | 16-beta	      | 2.10-beta        | Torben and Devon       | beta 
+2016-09-18  | 15.2	      | 2.9.2            | Alessandro and Andrea  | stable release
+2016-08-08  | 14.5	      | 2.8.5	         | Ben                    | maintenance release
+2016-07-18  | 15.1	      | 2.9.1            | Devon and Jody         | stable release
+2016-06-18  | 14.4	      | 2.8.4	         | Alessandro and Andrea  | maintenance release
+2016-05-18  | 15.0            | 2.9.0            | Jody and Devon         | initial stable release
+2016-04-29  | 15-RC1          | 2.9-RC1          | Torben                 | release candidate
+2016-04-18  | 15-beta2        | 2.9-beta2        | Jody                   | spring 4 beta
+2016-03-18  | 14.3            | 2.8.3            | Andrea                 | stable release
+2016-02-18  | 15-beta         | 2.9-beta         | Jody                   | wicket beta
+2016-02-18  | 13.6            | 2.7.6            | Andrea                 | maintenance release
+2016-01-18  | 14.2            | 2.8.2            | J&J (Jody and Jim)     | stable release
 
 ## 2015
 
-Date        | GeoTools        | GeoServer        | Responsible         | Note
-------------|-----------------|------------------|---------------------|---------------------------
-2015-12-18  | 13.5            | 2.7.5            | Ian Turton          | maintenance release
-2015-12-15  | 15-M0           | 2.9-M0           | Jody                | milestone
-2015-11-18  | 13.4            | 2.7.4            | Alessio             | maintenance release (for GeoNode project)
-2015-11-18  | 14.1            | 2.8.1            | Ben                 | stable release
-2015-10-18  | 13.3            | 2.7.3            | Andrea Aime         | maintenance release
-2015-09-23  | 14.0            | 2.8.0            | Jody Garnett         | stable (initial release)
-2015-09-09  | 14-RC1          | 2.8-RC1          | Jody / Victoria Office  | release candidate, new branch/jobs
+Date        | GeoTools        | GeoServer        | Responsible            | Note
+------------|-----------------|------------------|------------------------|---------------------------
+2015-12-18  | 13.5            | 2.7.5            | Ian Turton             | maintenance release
+2015-12-15  | 15-M0           | 2.9-M0           | Jody                   | milestone
+2015-11-18  | 13.4            | 2.7.4            | Alessio                | maintenance release (for GeoNode project)
+2015-11-18  | 14.1            | 2.8.1            | Ben                    | stable release
+2015-10-18  | 13.3            | 2.7.3            | Andrea Aime            | maintenance release
+2015-09-23  | 14.0            | 2.8.0            | Jody Garnett           | stable (initial release)
+2015-09-09  | 14-RC1          | 2.8-RC1          | Jody / Victoria Office | release candidate, new branch/jobs
 2015-08-28  | 14-beta         | 2.8-beta         | Jody / Victoria Office | beta release, feature freeze
-2015-08-28  | 12.5            | 2.6.5            | Jody                | maintenance - last 12.x
-2015-07-24  | 14-M1           | &nbsp;           | Jody                | bonus: milestone release
-2015-07-18  | 13.2            | 2.7.2            | Andrea              | stable
-2015-06-27  | &nbsp;          | 2.7.1.1          | Jody                | bonus: security release 
-2015-06-27  | &nbsp;          | 2.5.5.1          | Andrea              | bonus: security release
-2015-06-18  | 12.4            | 2.6.4            | Ben / Jody          | maintenance
-2015-05-21  | 14-M0           | 2.8-M0           | Jody                | bonus: milestone release
-2015-05-18  | 13.1            | 2.7.1            | Kevin/Torben        | stable
-2015-04-18  | 12.3            | 2.6.3            | Andrea / Jody       | maintenance
-2015-03-18  | 13.0            | 2.7.0            | Travis/ Jody        | stable (initial release)
-2015-02-18  | 13-RC1          | 2.7-RC1          | Ben / Jody          | rc1, new branch/jobs
-2015-02-18  | 11.5            | 2.5.5            | Kevin/Torben        | maintenance - last 11.x
-2015-01-18  | 13-beta         | 2.7-beta         | Jody                | beta - feature freeze
-2015-01-18  | 12.2            | 2.6.2            | Andrea              | Stable
+2015-08-28  | 12.5            | 2.6.5            | Jody                   | maintenance - last 12.x
+2015-07-24  | 14-M1           | &nbsp;           | Jody                   | bonus: milestone release
+2015-07-18  | 13.2            | 2.7.2            | Andrea                 | stable
+2015-06-27  | &nbsp;          | 2.7.1.1          | Jody                   | bonus: security release 
+2015-06-27  | &nbsp;          | 2.5.5.1          | Andrea                 | bonus: security release
+2015-06-18  | 12.4            | 2.6.4            | Ben / Jody             | maintenance
+2015-05-21  | 14-M0           | 2.8-M0           | Jody                   | bonus: milestone release
+2015-05-18  | 13.1            | 2.7.1            | Kevin/Torben           | stable
+2015-04-18  | 12.3            | 2.6.3            | Andrea / Jody          | maintenance
+2015-03-18  | 13.0            | 2.7.0            | Travis/ Jody           | stable (initial release)
+2015-02-18  | 13-RC1          | 2.7-RC1          | Ben / Jody             | rc1, new branch/jobs
+2015-02-18  | 11.5            | 2.5.5            | Kevin/Torben           | maintenance - last 11.x
+2015-01-18  | 13-beta         | 2.7-beta         | Jody                   | beta - feature freeze
+2015-01-18  | 12.2            | 2.6.2            | Andrea                 | Stable
 
 ## 2014
 
