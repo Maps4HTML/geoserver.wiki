@@ -8,6 +8,11 @@ Date        | GeoTools        | GeoServer        | Responsible            | Note
 2017-02-18  | 17-beta         | 2.11-beta        |                        | beta 
 2017-02-18  | 16.2	      | 2.10.2           |                        | stable release	   
 2017-01-18  | 15.4	      | 2.9.4	         |                        | maintenance release	   
+
+## 2016
+
+Date        | GeoTools        | GeoServer        | Responsible            | Note
+------------|-----------------|------------------|------------------------|---------------------------
 2016-12-18  | 16.1	      | 2.10.1           |                        | stable release	   
 2016-11-18  | 15.3	      | 2.9.3	         |                        | maintenance release	   
 2016-10-18  | 16.0	      | 2.10.0           |                        | stable release	   
