@@ -23,9 +23,9 @@ With the introduction of new GeoServer Security Plugins, especially the ones req
 
 The idea would be to allow security plugin to easily configure a login end-point which is rendered as an extension by the GeoServer Base Page, similar to the figure shown below
 
-![horizontal layout with rowwidth](http://demo.geo-solutions.it/geoserver/gsips/GEOS-150/gsip150_0001.png)
+![GeoServer Base Page Login Form](http://demo.geo-solutions.it/share/geoserver/gsips/GEOS-150/gsip150_0001.png)
 
-![horizontal layout with rowwidth](http://demo.geo-solutions.it/geoserver/gsips/GEOS-150/gsip150_0002.png)
+![GeoServer Login Page](http://demo.geo-solutions.it/share/geoserver/gsips/GEOS-150/gsip150_0002.png)
 
 ### Proposal
 Allow the GeoServer Base Page to:
