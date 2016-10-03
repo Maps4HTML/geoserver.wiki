@@ -255,4 +255,4 @@ Committers:
 
 ## Links
 
-* [Initial Email Discussion](https://www.mail-archive.com/geoserver-devel%40lists.sourceforge.net/msg32322.html)
+* [Initial Email Discussion](https://www.mail-archive.com/geoserver-devel@lists.sourceforge.net/msg35134.html)
