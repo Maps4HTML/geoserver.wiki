@@ -243,7 +243,7 @@ Project Steering Committee:
 * Ben Caradoc-Davies
 * Brad Hards
 * Christian Mueller: +1
-* Ian Turton
+* Ian Turton +1
 * Jody Garnett
 * Jukka Rahkonen
 * Kevin Smith
