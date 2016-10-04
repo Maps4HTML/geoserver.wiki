@@ -9,7 +9,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 151 - Pluggable Login Web Component](GSIP-151)
-* [GSIP 150](GSIP-150)
+* [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 
 Active Proposals
 ================
