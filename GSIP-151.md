@@ -1,4 +1,4 @@
-# GSIP 150 - Pluggable Login Web Component
+# GSIP 151 - Pluggable Login Web Component
 
 ## Overview
 
