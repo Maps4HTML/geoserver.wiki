@@ -8,7 +8,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
-* [GSIP 150 - Pluggable Login Web Component](GSIP-150)
+* [GSIP 151 - Pluggable Login Web Component](GSIP-151)
 
 Active Proposals
 ================
