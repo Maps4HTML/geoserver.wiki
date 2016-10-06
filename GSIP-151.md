@@ -376,7 +376,7 @@ Similarly to the `LoginFormInfo`, the proposal is to render pluggable logout but
 It is worth notice that the proposed changes are not invasive and easily portable back to previous GeoServer versions.
 
 ### Feedbacks
-Please see [Email Discussion] below.
+Please see "Email Discussion" below.
 
 ### Backwards Compatibility
 No issues.
@@ -386,15 +386,15 @@ No issues.
 Project Steering Committee:
 
 * Alessio Fabiani: +1
-* Andrea Aime
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards
 * Christian Mueller: +1
-* Ian Turton +1
-* Jody Garnett +1
+* Ian Turton: +1
+* Jody Garnett: +1
 * Jukka Rahkonen
 * Kevin Smith
-* Simone Giannecchini 
+* Simone Giannecchini: +1
 
 Committers:
 
