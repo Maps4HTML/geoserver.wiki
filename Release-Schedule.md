@@ -16,9 +16,9 @@ Date        | GeoTools        | GeoServer        | Responsible            | Note
 2016-12-18  | 16.1	      | 2.10.1           |                        | stable release	   
 2016-11-18  | 15.3	      | 2.9.3	         |                        | maintenance release	   
 2016-10-18  | 16.0	      | 2.10.0           |                        | stable release	   
-2016-10-01  | 16-RC1	      | 2.10-RC1         | Devon & Jody           | release candidate
+2016-10-07  | 16-RC1	      | 2.10-RC1         | Devon & Jody           | release candidate
 2016-09-18  | 16-beta	      | 2.10-beta        | Torben and Devon       | beta 
-2016-09-18  | 15.2	      | 2.9.2            | Alessandro and Andrea  | stable release
+2016-10-07  | 15.2	      | 2.9.2            | Alessandro and Andrea  | stable release
 2016-08-08  | 14.5	      | 2.8.5	         | Ben                    | maintenance release
 2016-07-18  | 15.1	      | 2.9.1            | Devon and Jody         | stable release
 2016-06-18  | 14.4	      | 2.8.4	         | Alessandro and Andrea  | maintenance release
