@@ -88,4 +88,6 @@ Committers:
 
 ## Links
 
+* Jira: https://osgeo-org.atlassian.net/browse/GEOS-7557
 * https://github.com/geoserver/geoserver/tree/master/src/community/vectortiles
+* Pull request: https://github.com/geoserver/geoserver/pull/1624
