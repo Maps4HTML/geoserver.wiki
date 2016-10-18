@@ -10,14 +10,14 @@ David Blasby
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.10
+This proposal is for GeoServer 2.11
 
 ### State
 
 (writing GSIP and reviewing code)
 
-* [x] Under Discussion
-* [ ] In Progress
+* [] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -50,9 +50,9 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
   Boundless has signed a contributor license agreement covering all participants, and is aware of GPL terms.
 
-* [ ] The module has a page in the user manual
+* [x] The module has a page in the user manual
 
-  Pending.
+  Added
 
 * [x] The maintainer has signed the GeoServer Contributor Agreement
 
@@ -60,9 +60,9 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
 ### Other Tasks
 
-* [ ] Ensure Copyright headers are present in all files
+* [x] Ensure Copyright headers are present in all files
 
-* [ ] Run code formatter to ensure coding style consistency
+* [x] Run code formatter to ensure coding style consistency
 
 ### Feedback
 
