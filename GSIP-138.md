@@ -44,7 +44,7 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
 * [x] The module maintains 40% test coverage
 
-  Cobertura reports 59% total code coverage.
+  Cobertura reports 59% total code coverage. EclEmma reports 71.3% code coverage (2016-10-19).
 
 * [x] The module has no IP violations
 
@@ -74,15 +74,15 @@ N/A
 
 Project Steering Committee:
 
-* Alessio Fabiani
-* Andrea Aime
-* Ben Caradoc-Davies
-* Christian Mueller
-* Ian Turton
-* Jody Garnett
-* Jukka Rahkonen
-* Kevin Smith
-* Simone Giannecchini
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: +1
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Kevin Smith: 
+* Simone Giannecchini: 
 
 Committers:
 
