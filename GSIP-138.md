@@ -16,7 +16,7 @@ This proposal is for GeoServer 2.11
 
 (writing GSIP and reviewing code)
 
-* [] Under Discussion
+* [ ] Under Discussion
 * [x] In Progress
 * [ ] Completed
 * [ ] Rejected
