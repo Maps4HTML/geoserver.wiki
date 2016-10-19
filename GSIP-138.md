@@ -75,12 +75,12 @@ N/A
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1 (email)
 * Ben Caradoc-Davies: +1
-* Christian Mueller: 
-* Ian Turton: 
+* Christian Mueller: +1 (email)
+* Ian Turton: +1 (email)
 * Jody Garnett: +1
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1 (email)
 * Kevin Smith: 
 * Simone Giannecchini: 
 
