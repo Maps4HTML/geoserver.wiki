@@ -82,7 +82,7 @@ Project Steering Committee:
 * Jody Garnett: +1
 * Jukka Rahkonen: +1 (email)
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1 (email)
 
 Committers:
 
