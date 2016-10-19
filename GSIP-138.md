@@ -79,7 +79,7 @@ Project Steering Committee:
 * Ben Caradoc-Davies: +1
 * Christian Mueller: 
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini: 
@@ -89,3 +89,4 @@ Committers:
 ## Links
 
 * https://github.com/geoserver/geoserver/tree/master/src/community/vectortiles
+* http://docs.geoserver.org/latest/en/user/community/vectortiles/index.html
