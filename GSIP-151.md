@@ -8,13 +8,13 @@ Alessio Fabiani ([GeoSolutions](http://www.geo-solutions.it))
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.9 and 2.10.
+This proposal is for GeoServer 2.9, 2.10 and 2.11.
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
