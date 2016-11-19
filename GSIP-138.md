@@ -17,8 +17,8 @@ This proposal is for GeoServer 2.11
 (writing GSIP and reviewing code)
 
 * [ ] Under Discussion
-* [x] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
@@ -38,7 +38,7 @@ The [following checklist](http://docs.geoserver.org/latest/en/developer/policies
 
   The original author Gabriel has asked David Blasby to look after pull requests.
 
-* [ ] The module is considered “stable” by the majority of the PSC.
+* [x] The module is considered “stable” by the majority of the PSC.
 
   TBD
 
