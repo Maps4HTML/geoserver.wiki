@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
-* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 
@@ -30,6 +29,7 @@ GeoServer 2.11
 
 GeoServer 2.10
 
+* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 * [GSIP 144 - LDAP UserGroupService](GSIP-144)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 * [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
