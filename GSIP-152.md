@@ -46,11 +46,64 @@ The same approach will be used in security rules, in case of conflict the refere
 Layer groups come in two main types, **single**, which is a shortcut to a layer list with no visible structure to the users, and the various **tree* modes, that visibly contain the layers in the capabilities document.
 
 Security wise, the following rules will apply (if and only if the current service is WMS):
-* Denying access to a **single** group will have no consequences on the contained layers, which will continue to be available
+* Denying access to a **single** group will have no consequences on the contained layers, which will continue to be available, it will only make the group unavailable.
 * Denying access to a **tree** group will cause all nested layers and groups to be denied as well
-* The above rule does not apply to layers that are still available from a separate layer group whose access is not denied (as multiple layer groups can contain the same layer or nested group)
+* The above rule does not apply to layers that are still available from a separate layer group in tree mode whose access is not denied (as multiple layer groups can contain the same layer or nested group)
 
 The above rules will be implemented in [DefaultResourceAccessManager](https://github.com/geoserver/geoserver/blob/master/src/main/src/main/java/org/geoserver/security/impl/DefaultResourceAccessManager.java).
+
+### Examples
+
+To clarify, lets assume the following starting situation, in which all layers and groups are visible:
+
+```
+root
++- namedTreeGroupA
+|   |   layerA
+|   └   layerB
++- namedTreeGroupB
+|   |   layerB
+|   └   layerC
++- layerD
++- singleGroupC (contains layerA and layerD when requested)
+```
+
+Here are a few examples of how the structure changes based on different security rules.
+
+* Denying access to ``namedTreeGroupA``
+
+```
+root
++- namedTreeGroupB
+|   |   layerB
+|   └   layerC
++- layerD
++- singleGroupC (contains only layerD when requested)
+```
+
+* Denying access to ``namedTreeGroupB``
+
+```
+root
++- namedTreeGroupA
+|   |   layerA
+|   └   layerB
++- layerD
++- singleGroupC (contains layerA and layerD when requested)
+```
+
+* Denying access to ``singleGroupC``
+
+```
+root
++- namedTreeGroupA
+|   |   layerA
+|   └   layerB
++- namedTreeGroupB
+|   |   layerB
+|   └   layerC
++- layerD
+```
 
 ### Layer group security in other services
 
