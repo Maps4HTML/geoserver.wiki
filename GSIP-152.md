@@ -20,7 +20,7 @@ This proposal is for GeoServer 2.11-beta, with intention to backport to 2.10.x a
 
 ### Motivation
 
-GeoServer own ResourceAccessManager interface already supports security layer groups, however no officially supported security implementation deals with them and the semantics of groups configured in tree mode is not well defined.
+GeoServer own [ResourceAccessManager](https://github.com/geoserver/geoserver/blob/master/src/main/src/main/java/org/geoserver/security/ResourceAccessManager.java) interface already supports security layer groups, however no officially supported security implementation deals with them and the semantics of groups configured in tree mode is not well defined.
 
 ## Proposal
 
@@ -47,8 +47,10 @@ Layer groups come in two main types, **single**, which is a shortcut to a layer 
 
 Security wise, the following rules will apply (if and only if the current service is WMS):
 * Denying access to a **single** group will have no consequences on the contained layers, which will continue to be available
-* Denying access to a **tree* group will cause all nested layers and groups to be denied as well
+* Denying access to a **tree** group will cause all nested layers and groups to be denied as well
 * The above rule does not apply to layers that are still available from a separate layer group whose access is not denied (as multiple layer groups can contain the same layer or nested group)
+
+The above rules will be implemented in [DefaultResourceAccessManager](https://github.com/geoserver/geoserver/blob/master/src/main/src/main/java/org/geoserver/security/impl/DefaultResourceAccessManager.java).
 
 ### Layer group security in other services
 
