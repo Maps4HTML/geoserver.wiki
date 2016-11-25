@@ -15,7 +15,6 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* [GSIP 143 - Module Status](GSIP-143)
 * [GSIP 152 - Layer Group Security](GSIP-152)
 
 Completed Proposals
@@ -31,6 +30,7 @@ GeoServer 2.11
 GeoServer 2.10
 
 * [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
+* [GSIP 143 - Module Status](GSIP-143)
 * [GSIP 144 - LDAP UserGroupService](GSIP-144)
 * [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
 * [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
