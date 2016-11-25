@@ -115,6 +115,8 @@ The proposal is fully backwards compatible.
 
 ## Feedback
 
+Kevin: the difference in behavior between WMS and other services should be clearly documented and pointed out in the user interface
+
 ## Voting
 
 Project Steering Committee:
@@ -127,13 +129,13 @@ Project Steering Committee:
 * Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: 
-* Kevin Smith: 
+* Kevin Smith: +1
 * Simone Giannecchini: +1
 
 ## Links
 
 <!--
-* [Email Discussion]()
 * [Pull Request 123]()
 -->
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-152-layer-group-security-td5296936.html)
 * [GeoTools / GeoServer Meeting 2016-11-15](http://osgeo-org.1560.x6.nabble.com/PSC-meeting-minutes-Nov-15th-td5295898.html)
