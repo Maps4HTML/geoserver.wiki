@@ -1,4 +1,4 @@
-# GSIP 153 - New basemap layer group type
+# GSIP 153 - "Opaque container" layer group type
 
 ## Overview
 
