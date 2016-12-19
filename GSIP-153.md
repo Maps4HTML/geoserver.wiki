@@ -64,7 +64,7 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-153-opaque-con)
 
 <!--- 
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
