@@ -139,3 +139,4 @@ Project Steering Committee:
 -->
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-152-layer-group-security-td5296936.html)
 * [GeoTools / GeoServer Meeting 2016-11-15](http://osgeo-org.1560.x6.nabble.com/PSC-meeting-minutes-Nov-15th-td5295898.html)
+* [Jira ticket](https://osgeo-org.atlassian.net/browse/GEOS-7912)
