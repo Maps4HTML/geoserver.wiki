@@ -51,8 +51,8 @@ This is a new layer group type, so there is no backwards compatibility issue.
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Christian Mueller: 
@@ -60,7 +60,7 @@ Project Steering Committee:
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini: +1
 
 ## Links
 
