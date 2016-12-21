@@ -31,7 +31,7 @@ Here are the current layer group modes, with their behavior in public and secure
 |*Single*|Looks like a stand-alone layer, can be requested directly and acts as an alias for a layer list. Layers are also visible at root level|Does not control layer access at all|
 |*Named tree*|Contained layers are visible as children in the capabilities document, the name can be used as a shortcut to request all layers.|Restricting access to the group restricts also the contained layers, unless another "tree" group allows access to the same layer|
 |*Container tree*|Same as "named tree", but does not have a name published in the capabilities document and thus cannot be requested directly|Same as "named tree"   |
-|*Earth Observation Tree*|Same as "Named Tree", but has a special layer configured that will be returned if the group is called by name, instead of the layers contained in it.|Same as "Named tree"|
+|*Earth observation tree*|Same as "named tree", but has a special layer configured that will be returned if the group is called by name, instead of the layers contained in it.|Same as "named tree"|
 
 ## Proposal
 
