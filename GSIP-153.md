@@ -24,7 +24,7 @@ This proposal is for GeoServer 2.11-beta (with an intention to backport to 2.10.
 
 The current layer groups mode do not allow to setup a un-divisible basemap layer, that is, one that groups multiple layers in a way that cannot be taken apart by the client.
 
-Here are the current layer group modes, with their behavior in public and secured mode (accounting for the work done in [GSIP-145]):
+Here are the current layer group modes, with their behavior in public and secured mode (accounting for the work done in [[GSIP-145]]):
 
 |Mode|Public behavior|Restricted behavior|
 |---|---|---|
