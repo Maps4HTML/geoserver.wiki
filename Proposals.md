@@ -15,7 +15,6 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* [GSIP 152 - Layer Group Security](GSIP-152)
 * [GSIP 153 - "Opaque container" layer group type](GSIP-153)
 
 Completed Proposals
@@ -27,6 +26,7 @@ public release.
 GeoServer 2.11
 
 * [GSIP 151 - Pluggable Login Web Component](GSIP-151)
+* [GSIP 152 - Layer Group Security](GSIP-152)
 
 GeoServer 2.10
 
