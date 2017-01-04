@@ -39,15 +39,13 @@ Add a new layer group mode, called "Opaque container", that is designed to hide 
 
 |Mode|Public behavior|Restricted behavior|
 |---|---|---|
-|*Opaque container*|The group is published as a stand alone layer in the capabilities tree, the layers in it are not showing up in the capabilities document unless also contained in a "tree" group type. This makes the layers effectively "non advertised".|If the group access is restricted, the layers contained in it are also restricted, unless also contained in another group allowing access to them.|
-
-Email / Meeting discussion has resulted in the following breakdown of LayerGroup functionality:
+|*Opaque container*|The group is published as a stand alone layer in the capabilities tree, the layers in it are not showing up in the capabilities document unless also contained in a "tree" group type. This makes the layers effectively "non advertised".| As the layers in the layergroup are not listed as named layers in the layer group they are unavailable for for access (unless also contained in another group allowing access to them).|
 
 ### Backwards Compatibility
 
 This is a new layer group type, so there is no backwards compatibility issue.
 
-The name "opaque container" has some overlap of meaning with map transparency, resulting in a discussion of layer group mode naming consistency.
+The name "opaque container" has some overlap of meaning with map transparency, resulting in a discussion of layer group mode responsibility and naming consistency.
 
 | Layer Group            | Named | Contains Children | Lists Children | Access           |
 |------------------------|-------|-------------------|----------------|------------------|
