@@ -39,7 +39,7 @@ Add a new layer group mode, called "Opaque container", that is designed to hide 
 
 |Mode|Public behavior|Restricted behavior|
 |---|---|---|
-|*Opaque container*|The group is published as a stand alone layer in the capabilities tree, the layers in it are not showing up in the capabilities document unless also contained in a "tree" group type. This makes the layers effectively "non advertised".| As the layers in the layergroup are not listed as named layers in the layer group they are unavailable for for access (unless also contained in another group allowing access to them).|
+|*Opaque container*|The group is published as a stand alone layer in the capabilities tree, the layers in it are not showing up in the capabilities document unless also contained in a "tree" group type. The layers are also not accessible via GetMap/GetFeatureInfo calls.| Same as public, the layers in the layergroup are not available for access by themselves, but only as part of the group (unless also contained in another tree mode group allowing access to them).|
 
 ### Backwards Compatibility
 
