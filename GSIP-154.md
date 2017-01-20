@@ -7,6 +7,7 @@ Proposal to promote the community YSLD styling module to an extension.
 ### Proposed By
 
 Torben Barsballe
+
 Matt Kruszewski
 
 ### Assigned to Release
