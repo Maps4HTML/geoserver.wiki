@@ -9,6 +9,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 * [GSIP 154 - Promote YSLD Styling module from Community to Extension](GSIP-154)
+* [GSIP 155 - Core improvements for large catalogs](GSIP 155)
 
 Active Proposals
 ================
