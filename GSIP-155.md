@@ -45,7 +45,7 @@ File system wise, Resource has been given a ``getContents()`` method returning t
 
 ## Performance comparisons
 
-A **data directory** previously developed to debug a startup time issue (several hours to startup with a few thousands layers) has been used to evaluate the performance improvements in the current catalog facade.
+A **data directory** previously developed to debug a startup time issue (already fixed) has been used to evaluate the performance improvements in the current catalog facade.
 The data directory uses:
 * A single local PostGIS data store
 * 10000 tables in it, all clones of "topp:states", configured as layers
