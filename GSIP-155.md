@@ -34,7 +34,7 @@ The current ``DefaultCatalogFacade`` uses different types of data structures to 
 * Concurrent maps keyed by name for workspaces and namespaces, requiring linear scans to lookup by name
 * Concurrent copy on write arrays for layers and layer groups, requiring linear scans for all types of access.
 
-Scalable methods to access the catalog (listing by class and filter) are also particularly bad, as they first lookup the entire collection, wrap it in modification proxies, and then filter it, causing much garbage generation in the process.
+Scalable methods to access the catalog (listing by class and filter) are also not as efficient as they could be,  they first lookup the entire collection, wrap it in modification proxies, and then filter it, causing much garbage generation in the process.
 
 Looking up a layer by name (typically in WMS) also incurs in two linear scans, first looking up the ``ResourceInfo`` by name, and then looking up the layer associated to it.
 
