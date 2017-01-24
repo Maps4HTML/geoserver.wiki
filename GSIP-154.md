@@ -51,16 +51,16 @@ The YSLD module has been a community module since at least 27/Apr/16 ([GEOS-7520
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Christian Mueller: 
 * Ian Turton: 
-* Jody Garnett: 
-* Jukka Rahkonen: 
+* Jody Garnett: +1
+* Jukka Rahkonen: +1
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini: +1  
 
 ## Links
 
