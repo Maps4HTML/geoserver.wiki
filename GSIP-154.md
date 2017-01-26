@@ -68,6 +68,8 @@ Project Steering Committee:
   * [Discussion of YSLD Promotion (2017-01-20)](https://sourceforge.net/p/geotools/mailman/message/35616453/). (The thread is fragmented on sourceforge; search for the subject line.)
   * [Original Discussion of YSLD community module](https://sourceforge.net/p/geoserver/mailman/message/35034752/)
 * Pull Request - Coming
+* Jira issue
+  * [[GEOS-7939] Promote YSLD community module to extension (GSIP-154)](https://osgeo-org.atlassian.net/browse/GEOS-7939)
 * Related issues:
   * [GEOS-7520: Import YSLD as community module](https://osgeo-org.atlassian.net/browse/GEOS-7520)
   * [GEOT-5402: Include YSLD in the default GeoTools build](https://osgeo-org.atlassian.net/browse/GEOT-5402)
