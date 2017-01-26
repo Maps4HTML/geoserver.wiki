@@ -118,15 +118,15 @@ This works poses the bases for future improvements, including:
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Christian Mueller: 
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: 
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini:  +1
 
 ## Links
 
