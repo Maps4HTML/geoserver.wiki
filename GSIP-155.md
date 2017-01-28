@@ -130,6 +130,7 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion]()
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-155-core-improvements-for-catalogs-with-many-layers-with-benchmarks-td5304329.html)
 * [Pull Request 2060](https://github.com/geoserver/geoserver/pull/2060)
 * [GeoTools / GeoServer Meeting 2017-01-10 ](http://osgeo-org.1560.x6.nabble.com/GT-GS-meeting-minutes-2017-01-10-td5302844.html)
+* [Jira ticket](https://osgeo-org.atlassian.net/browse/GEOS-7953)
