@@ -19,8 +19,10 @@ Internally the REST API is written using an early java library called "restlet" 
 Rough plan:
 
 * Create a rest-ng module (alongside existing rest, restconfig, importer-rest, ....)
-** Module based on Spring MVC - see simple  [PrjController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/ProjController.java) example and complex [LayerController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/LayerController.java) example.
-** Set up converters/encoders for resources
+
+  * Module based on Spring MVC - see simple  [PrjController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/ProjController.java) example and complex [LayerController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/LayerController.java) example.
+  * Set up converters/encoders for resources
+
 * Migrate restconfig functionality
 * Migrate importer-rest functionality
 * resource-rest-api
