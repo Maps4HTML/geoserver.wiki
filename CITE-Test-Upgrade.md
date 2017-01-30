@@ -15,13 +15,18 @@ Rough planning:
 * Upgrade the test harness
 * Make sure the tests are still passing (probably they won’t),
 * Add new test that we are missing
-** WFS 2.0,
-** WCS 2.0
-** CSW
-** WMTS 1.0
-** WPS 1.0,
-** maybe GML and KML and GeoPackage
+
+  * WFS 2.0,
+  * WCS 2.0
+  * CSW
+  * WMTS 1.0
+  * WPS 1.0,
+  * maybe GML and KML and GeoPackage
+
 * OGC Certification
-** Submit required paperwork, and test results, update website
+
+  * Submit required paperwork, and test results, update website
+
 * Reference Implementation 
-** Maybe stand up a reference server for OGC to use (if OSGeo or OGC provide hardware) with one test per workspace/virtual service?
+
+  * Maybe stand up a reference server for OGC to use (if OSGeo or OGC provide hardware) with one test per workspace/virtual service?
