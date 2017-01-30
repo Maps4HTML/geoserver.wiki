@@ -3,17 +3,21 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 Upgrades:
 
 * Java 9 - will require replacement of service provider registry (as used in GeoTools)
-* [[Spring 4 Upgrade]] - required for Java 8 compatibility
 
 Inspiration:
-
 * [[UI improvements]] - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
 
 Technical Debt:
+* [[CITE Test Upgrade]]
 * [[Consistent Event Notification]]
+
+## GeoServer 2.12
+
+* [[REST API Refresh]] - migrate to spring mvc, focus of [2017 code sprint](https://wiki.osgeo.org/wiki/Java_2017_Code_Sprint)
 
 ## GeoServer 2.9
 
+* [[Spring 4 Upgrade]] - required for Java 8 compatibility
 * Upgrade to Java 8 - thanks Justin
 * [[Wicket migration code sprint]] - see [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) for details and sponsors
 * [Cleaning up File References](Cleaning up File References) - follow up to resource store api work
