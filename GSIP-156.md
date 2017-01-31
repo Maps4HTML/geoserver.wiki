@@ -22,7 +22,7 @@ This proposal is for GeoServer 2.11-beta.
 
 ### Motivation
 
-To fix JSON encoding bugs caused by errors in the Jettison 1.0.1 library
+To fix JSON encoding bugs resulting in invalid JSON, caused by errors in the Jettison 1.0.1 library
 
 ## Proposal
 
