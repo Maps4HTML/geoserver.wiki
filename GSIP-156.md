@@ -277,6 +277,8 @@ Note that the Jettison 1.2 encoding is probably more correct than the current Je
 
 ## Feedback
 
+Jody: This will have to co-ordinate with the gsconfig and geoserver-manager projects, in order to protect downstream users. I do not know how sophisticated those two libraries are (do they use xml or json).
+
 ## Voting
 
 Project Steering Committee:
