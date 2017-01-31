@@ -28,6 +28,10 @@ To fix JSON encoding bugs resulting in invalid JSON, caused by errors in the Jet
 
 The GeoServer REST configuration module delegates from XStream to the Jettison library to encode JSON responses. Jettison 1.0.1 has known issues, some of which are fixed in Jettison 1.2. This has resulted in some errors in the REST config JSON responses, such as [GEOS-7771](https://osgeo-org.atlassian.net/browse/GEOS-7771) and [GEOS-7873](https://osgeo-org.atlassian.net/browse/GEOS-7873).
 
+I propose to upgrade the JSON library used by the REST configuration module from jettison 1.0.1 to jettison 1.2.
+
+This will has some additional affects on the JSON output, detailed in the Backwards Compatibility section.
+
 ## Backwards Compatibility
 
 Due to differences between Jettison 1.0.1 and 1.2, this upgrade will result in an API change to the GeoServer REST configuration JSON output format.
@@ -208,54 +212,6 @@ Jettison 1.0.1. multi-element array:
                         "type": "application/xml"
                     },
                     "name": "default.xml"
-                },
-                {
-                    "link": {
-                        "href": "http://localhost:8080/geoserver/rest/resource/workspaces/it.geosolutions",
-                        "rel": "alternate",
-                        "type": "application/json"
-                    },
-                    "name": "it.geosolutions"
-                },
-                {
-                    "link": {
-                        "href": "http://localhost:8080/geoserver/rest/resource/workspaces/nurc",
-                        "rel": "alternate",
-                        "type": "application/json"
-                    },
-                    "name": "nurc"
-                },
-                {
-                    "link": {
-                        "href": "http://localhost:8080/geoserver/rest/resource/workspaces/sde",
-                        "rel": "alternate",
-                        "type": "application/json"
-                    },
-                    "name": "sde"
-                },
-                {
-                    "link": {
-                        "href": "http://localhost:8080/geoserver/rest/resource/workspaces/sf",
-                        "rel": "alternate",
-                        "type": "application/json"
-                    },
-                    "name": "sf"
-                },
-                {
-                    "link": {
-                        "href": "http://localhost:8080/geoserver/rest/resource/workspaces/tiger",
-                        "rel": "alternate",
-                        "type": "application/json"
-                    },
-                    "name": "tiger"
-                },
-                {
-                    "link": {
-                        "href": "http://localhost:8080/geoserver/rest/resource/workspaces/topp",
-                        "rel": "alternate",
-                        "type": "application/json"
-                    },
-                    "name": "topp"
                 }
             ]
         },
@@ -296,54 +252,6 @@ Jettison 1.2:
                             "type": "application/xml"
                         },
                         "name": "default.xml"
-                    },
-                    {
-                        "link": {
-                            "href": "http://localhost:8080/geoserver/rest/resource/workspaces/it.geosolutions",
-                            "rel": "alternate",
-                            "type": "application/json"
-                        },
-                        "name": "it.geosolutions"
-                    },
-                    {
-                        "link": {
-                            "href": "http://localhost:8080/geoserver/rest/resource/workspaces/nurc",
-                            "rel": "alternate",
-                            "type": "application/json"
-                        },
-                        "name": "nurc"
-                    },
-                    {
-                        "link": {
-                            "href": "http://localhost:8080/geoserver/rest/resource/workspaces/sde",
-                            "rel": "alternate",
-                            "type": "application/json"
-                        },
-                        "name": "sde"
-                    },
-                    {
-                        "link": {
-                            "href": "http://localhost:8080/geoserver/rest/resource/workspaces/sf",
-                            "rel": "alternate",
-                            "type": "application/json"
-                        },
-                        "name": "sf"
-                    },
-                    {
-                        "link": {
-                            "href": "http://localhost:8080/geoserver/rest/resource/workspaces/tiger",
-                            "rel": "alternate",
-                            "type": "application/json"
-                        },
-                        "name": "tiger"
-                    },
-                    {
-                        "link": {
-                            "href": "http://localhost:8080/geoserver/rest/resource/workspaces/topp",
-                            "rel": "alternate",
-                            "type": "application/json"
-                        },
-                        "name": "topp"
                     }
                 ]
             }
