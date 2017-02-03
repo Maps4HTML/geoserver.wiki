@@ -119,6 +119,16 @@ The "document" can be play tested, there are open source tools you can use to tr
 
 For our purposes a swagger "document" can be generated from annotations (the spring-fox extension is widely used can read spring mvc annotations, and has extra annotations for descriptions):
 
+**Spring-fox Annotations**
+
+Pros:
+- we have been able to work with annotations for process definition
+
+Cons:
+- is swagger stable enough for geoserver (will it be around in five years)
+- is spring-fox stable enough for geoserver (will it be around in five years)
+- the code gets cluttered and ugly
+
 ````
     /**
      * API endpoint to get details on a specific layer
@@ -131,14 +141,17 @@ For our purposes a swagger "document" can be generated from annotations (the spr
     public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
 ````
 
-Pros:
-- we have been able to work with annotations for process definition
-
-Cons:
-- is swagger / spring-fox extension stable enough for geoserver (will it be around in five years)
-- the code gets cluttered and ugly
+**Swagger Document**
 
 The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
+
+Pros:
+- easy to edit and update the docs
+- go go gadget code generation
+
+Cons:
+
+- is swagger stable enough for geoserver (will it be around in five years)
 
 ````
 swagger: '2.0'
