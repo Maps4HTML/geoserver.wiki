@@ -29,7 +29,7 @@ Reference:
 * [Searching for REST](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST)
 * [Searching for Module](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST) (not always properly assigned)
 
-# Spring Model View Controller (MVC)
+# Migrate from Restlet to Spring Model View Controller (MVC)
 
 Here is a code example, showing annotations to define REST API, these annotations will work with our existing applicationContext.xml approach:
 
@@ -56,15 +56,46 @@ Cons:
 
 # REST Documentation
 
-The existing documentation is written in RST:
-
-- http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
-
-This documentation 
+And there is an outstanding bug to "improve" the documentation [GEOS-7931](https://osgeo-org.atlassian.net/browse/GEOS-7931).
 
 ## Sphinx Documentation
 
-(See discussion on GEOS-XXX)
+The existing documentation is written in RST, reviewing the 70+ REST API tickets documentation fixes may close a large portion of them (as many of are due to documentation confusion).
+
+- api reference: http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
+
+The MapBox REST API provides a good template with info / curl example / request / response.
+Compare:
+
+* https://www.mapbox.com/api-documentation/#datasets
+* http://docs.geoserver.org/latest/en/user/rest/api/datastores.html
+
+Approach:
+
+# Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets and prioritize what to focus on for rest api docs.
+
+# Decide if we should document the protocol in RST by hand, or if we can use a documentation generator.
+  
+  * RST: Refactor current REST API content into a more approachable presentation for each REST Endpoint (syntax, resource structure (xml,json), supported request types, response types/codes)
+ * Documentation Generation: link from user manual
+ 
+* In both cases we will need to maintain specific REST API examples in the user manual, goal is to have cut and paste examples.
+
+  * We will have to decide what to do with the more complex examples that use several different endpoints. They can probably remain in a dedicated examples section, or broken out into a tutorial.
+
+## REST API Examples
+
+The user manual includes some examples directly:
+
+- api example curl: http://docs.geoserver.org/latest/en/user/rest/examples/curl.html#adding-a-new-workspace
+- api example php: http://docs.geoserver.org/latest/en/user/rest/examples/php.html
+- api example ruby: http://docs.geoserver.org/latest/en/user/rest/examples/ruby.html
+
+And library examples are available online:
+
+- python gsconfig examples: http://boundlessgeo.github.io/gsconfig/model.html#working-with-workspaces (we could link better)
+- java geoserver manager: https://github.com/geosolutions-it/geoserver-manager/wiki/Various-Examples (we could link better)
+- java gsrcj: https://code.google.com/archive/p/gsrcj/wikis/Quickstart.wiki
 
 ## Automated Documentation Generation
 
@@ -72,6 +103,9 @@ There are a number of tools available for Spring MVC:
 
 * https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X
 * http://raml.org
+
+### RAML
+
 
 ### Swagger 
 
