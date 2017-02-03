@@ -181,7 +181,7 @@ paths:
             title: Workspaces
             type: array
             items:
-              $ref: '#/definitions/Workspace'
+              $ref: '#/definitions/WorkspaceList'
     post:
       parameters:
         - name: workspace
@@ -217,24 +217,35 @@ paths:
           description: Sends the workspace with workspace Id
 
 definitions:
-  Workspace:
-    type: object
-    properties:
-      name:
-        type: string
-      uriy:
-        type: string
   WorkspaceList:
     type: array
     items: 
-      $ref: WorkspaceListItem
-  WorkspacListItem:
+      $ref:  '#/definitions/WorkspaceListItem'
+  WorkspaceListItem:
     type: object
+    required: [name,href]
     properties:
       name:
         type: string
+      href:
+        type: string
       default:
         type: boolean
+  Workspace:
+    type: object
+    required: [name,dataStores,coverageStores,wmsStores]
+    properties:
+      name:
+        type: string
+        description: name of workspace
+      default:
+        type: boolean
+      dataStores:
+        type: string
+      coverageStores:
+        type: string
+      wmsStores:
+        type: string
 ````
 
 Here is what that looks like:
