@@ -139,6 +139,7 @@ Cons:
 - the code gets cluttered and ugly
 
 The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
+
 ````
 swagger: '2.0'
 info:
@@ -235,3 +236,7 @@ definitions:
       default:
         type: boolean
 ````
+
+Here is what that looks like:
+
+![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
