@@ -56,6 +56,12 @@ Cons:
 
 # REST Documentation
 
+The existing documentation is written in RST:
+
+- http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
+
+This documentation 
+
 ## Sphinx Documentation
 
 (See discussion on GEOS-XXX)
@@ -71,6 +77,7 @@ A swagger "document" describes a REST interface:
 
 * Can be used to generate Spring MVC (if you are making a new API from scratch)
 * Can be used to generate human readable documentation 
+* There are editors http://editor.swagger.io/
 
 The "document" can be play tested, there are open source tools you can use to try out sample requests prior to code generation/documentation.
 
@@ -94,4 +101,3 @@ Pros:
 Cons:
 - is swagger / spring-fox extension stable enough for geoserver (will it be around in five years)
 - the code gets cluttered and ugly
-
