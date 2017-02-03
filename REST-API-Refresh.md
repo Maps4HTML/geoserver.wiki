@@ -72,14 +72,14 @@ Compare:
 
 Approach:
 
-#. Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets and prioritize what to focus on for rest api docs.
+1. Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets and prioritize what to focus on for rest api docs.
 
-#. Decide if we should document the protocol in RST by hand, or if we can use a documentation generator.
+2. Decide if we should document the protocol in RST by hand, or if we can use a documentation generator.
   
    * RST: Refactor current REST API content into a more approachable presentation for each REST Endpoint (syntax, resource structure (xml,json), supported request types, response types/codes)
   * Documentation Generation: link from user manual
  
-#. In both cases we will need to maintain specific REST API examples in the user manual, goal is to have cut and paste examples.
+3. In both cases we will need to maintain specific REST API examples in the user manual, goal is to have cut and paste examples.
 
    * We will have to decide what to do with the more complex examples that use several different endpoints. They can probably remain in a dedicated examples section, or broken out into a tutorial.
 
