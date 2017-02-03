@@ -73,6 +73,8 @@ There are a number of tools available for Spring MVC:
 * https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X
 * http://raml.org
 
+### Swagger 
+
 A swagger "document" describes a REST interface:
 
 * Can be used to generate Spring MVC (if you are making a new API from scratch)
@@ -101,3 +103,101 @@ Pros:
 Cons:
 - is swagger / spring-fox extension stable enough for geoserver (will it be around in five years)
 - the code gets cluttered and ugly
+
+The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
+````
+swagger: '2.0'
+info:
+  version: 1.0.0
+  title: GeoServer REST API
+  description: |
+    **This example is for the workspace rest api endpoint**
+
+    You can try all HTTP operation described in this Swagger spec.
+    
+    Find source code of this API [here](https://github.com/mohsen1/petstore-api)
+host: petstore-api.herokuapp.com
+basePath: /
+schemes:
+  - http
+  - https
+consumes:
+  - application/json
+  - text/xml
+produces:
+  - application/json
+  - text/xml
+  - text/html
+paths:
+  /geoserver/rest/workspaces:
+    get:
+      parameters:
+        - name: limit
+          in: query
+          description: number of workspaces to list
+          type: integer
+          default: 10000
+          minimum: 1
+          maximum: 10000
+      responses:
+        200:
+          description:  List all workspaces
+          schema:
+            title: Workspaces
+            type: array
+            items:
+              $ref: '#/definitions/Workspace'
+    post:
+      parameters:
+        - name: workspace
+          in: body
+          description: The workspace XML or JSON you want to post
+          schema:
+            $ref: '#/definitions/Workspace'
+          required: true
+      responses:
+        200:
+          description: Make a new pet
+    put:
+      parameters:
+        - name: workspace
+          in: body
+          description: The workspace XML or JSON you want to post
+          schema:
+            $ref: '#/definitions/Workspace'
+          required: true
+      responses:
+        200:
+          description: Updates the workspace
+  /geoserver/rest/workspaces/{workspaceId}:
+    get:
+      parameters:
+        - name: workspaceId
+          in: path
+          type: string
+          description: ID of the workspace
+          required: true
+      responses:
+        200:
+          description: Sends the workspace with workspace Id
+
+definitions:
+  Workspace:
+    type: object
+    properties:
+      name:
+        type: string
+      uriy:
+        type: string
+  WorkspaceList:
+    type: array
+    items: 
+      $ref: WorkspaceListItem
+  WorkspacListItem:
+    type: object
+    properties:
+      name:
+        type: string
+      default:
+        type: boolean
+````
