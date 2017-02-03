@@ -3,19 +3,6 @@
 The REST API for GeoServer is popular, but not well maintained, collecting a large number of outstanding bugs. Many of these complain about functionality and lack of documentation. The large number of bugs (API called correctly but produced an error) may be producing more requests for documentation (developer assumed they called it incorrectly, and asks for improved documentation with an example that works).
 
 Internally the REST API is written using an early java library called "restlet" (http://restlet.com/). There is a desire to migrate to spring rest api which is annotation driven and better supported. The risk in performing a migration to Spring MVC is introducing more bugs than are fixed. This is somewhat offset by having a larger pool of developers familiar with the codebase and the technologies used.
-
-````
-    /**
-     * API endpoint to get details on a specific layer
-     * @param wsName The workspace name
-     * @param name The layer name
-     * @param req The HTTP request
-     * @return The layer, encoded as a JSON object
-     */
-    @RequestMapping(value="/{wsName}/{name:.+}", method = RequestMethod.GET)
-    public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
-````
-
 Rough plan:
 
 * Create a rest-ng module (alongside existing rest, restconfig, importer-rest, ....)
@@ -41,3 +28,70 @@ Reference:
 
 * [Searching for REST](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST)
 * [Searching for Module](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST) (not always properly assigned)
+
+# Spring Model View Controller (MVC)
+
+Here is a code example, showing annotations to define REST API, these annotations will work with our existing applicationContext.xml approach:
+
+````
+    /**
+     * API endpoint to get details on a specific layer
+     * @param wsName The workspace name
+     * @param name The layer name
+     * @param req The HTTP request
+     * @return The layer, encoded as a JSON object
+     */
+    @RequestMapping(value="/{wsName}/{name:.+}", method = RequestMethod.GET)
+    public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
+````
+
+Pros:
+
+- Annotations are easier to maintain
+- Spring MVC converter can use still use our XStream (XML) and XStream+Jettison (JSON) output directly
+
+Cons:
+
+- Spring MVC converter can use still use our XStream (XML) and XStream+Jettison (JSON) output directly
+
+# REST Documentation
+
+## Sphinx Documentation
+
+(See discussion on GEOS-XXX)
+
+## Automated Documentation Generation
+
+There are a number of tools available for Spring MVC:
+
+* https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X
+* http://raml.org
+
+A swagger "document" describes a REST interface:
+
+* Can be used to generate Spring MVC (if you are making a new API from scratch)
+* Can be used to generate human readable documentation 
+
+The "document" can be play tested, there are open source tools you can use to try out sample requests prior to code generation/documentation.
+
+For our purposes a swagger "document" can be generated from annotations (the spring-fox extension is widely used can read spring mvc annotations, and has extra annotations for descriptions):
+
+````
+    /**
+     * API endpoint to get details on a specific layer
+     * @param wsName The workspace name
+     * @param name The layer name
+     * @param req The HTTP request
+     * @return The layer, encoded as a JSON object
+     */
+    @RequestMapping(value="/{wsName}/{name:.+}", method = RequestMethod.GET)
+    public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
+````
+
+Pros:
+- we have been able to work with annotations for process definition
+
+Cons:
+- is swagger / spring-fox extension stable enough for geoserver (will it be around in five years)
+- the code gets cluttered and ugly
+
