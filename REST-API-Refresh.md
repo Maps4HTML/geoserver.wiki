@@ -119,7 +119,7 @@ The "document" can be play tested, there are open source tools you can use to tr
 
 For our purposes a swagger "document" can be generated from annotations (the spring-fox extension is widely used can read spring mvc annotations, and has extra annotations for descriptions):
 
-**Spring-fox Annotations**
+**Choose Spring-fox Annotations?**
 
 Pros:
 - we have been able to work with annotations for process definition
@@ -141,7 +141,7 @@ Cons:
     public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
 ````
 
-**Swagger Document**
+**Choose Swagger Document?**
 
 The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
 
