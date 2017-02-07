@@ -104,9 +104,6 @@ There are a number of tools available for Spring MVC:
 * https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X
 * http://raml.org
 
-### RAML
-
-
 ### Swagger 
 
 A swagger "document" describes a REST interface:
@@ -264,3 +261,7 @@ definitions:
 Here is what that looks like:
 
 ![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
+
+### RAML
+
+More information needed.
