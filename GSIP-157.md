@@ -1,4 +1,4 @@
-# GSIP 156 - Track modified properties in CatalogPostModifyEvent
+# GSIP 157 - Track modified properties in CatalogPostModifyEvent
 
 ## Overview
 
