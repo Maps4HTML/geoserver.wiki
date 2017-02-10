@@ -14,11 +14,13 @@ This proposal is for GeoServer 2.11-beta.
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-* [ ] Deferred
+* [x] Deferred
+
+Upgrade deferred to the March 2017 Code-sprint.
 
 ### Motivation
 
