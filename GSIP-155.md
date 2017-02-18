@@ -72,7 +72,7 @@ The first benchmark is a **startup time with a cold file system cache**, obtaine
 | 2.10.1 + JDCBConfig | 62                |
 | GSIP 155            | 68                |
 
-The second one is a **cold startup time with hot file system cache** (run right after the previous one), with all the directory and file contents in memory:
+The second one is a **startup time with hot file system cache** (run right after the previous one), with all the directory and file contents in memory:
 
 | Version             | Startup time secs |
 | ------------------- |:-----------------:|
