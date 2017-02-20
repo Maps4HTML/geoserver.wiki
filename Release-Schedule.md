@@ -1,7 +1,7 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
-Date        | GeoTools        | GeoServer        | GeoWebCache   | Responsible            | Note
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
 ------------|-----------------|------------------|---------------|------------------------|---------------------------
 2017-03-18  | 17.0            | 2.11.0           | 1.11.0        |                        | stable release	   
 2017-03-03  | 17-RC           | 2.11-RC          | 1.11-RC       |                        | release candidate
