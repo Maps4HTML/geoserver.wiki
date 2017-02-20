@@ -1,13 +1,13 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
-Date        | GeoTools        | GeoServer        | Responsible            | Note
-------------|-----------------|------------------|------------------------|---------------------------
-2017-03-18  | 17.0            | 2.11.0           |                        | stable release	   
-2017-03-03  | 17-RC           | 2.11-RC          |                        | release candidate
-2017-02-18  | 17-beta         | 2.11-beta        |  Jody Garnett          | beta 
-2017-02-18  | 16.2	      | 2.10.2           |  Torben and Kevin      | stable release	   
-2017-01-18  | 15.4	      | 2.9.4	         |  Ian Turton            | maintenance release	   
+Date        | GeoTools        | GeoServer        | GeoWebCache   | Responsible            | Note
+------------|-----------------|------------------|---------------|------------------------|---------------------------
+2017-03-18  | 17.0            | 2.11.0           | 1.11.0        |                        | stable release	   
+2017-03-03  | 17-RC           | 2.11-RC          | 1.11-RC       |                        | release candidate
+2017-02-18  | 17-beta         | 2.11-beta        | 1.11-beta     |  Jody Garnett          | beta 
+2017-02-18  | 16.2	      | 2.10.2           | 1.10.2        |  Torben and Kevin      | stable release	   
+2017-01-18  | 15.4	      | 2.9.4	         | 1.9.3         |  Ian Turton            | maintenance release	   
 
 ## 2016
 
