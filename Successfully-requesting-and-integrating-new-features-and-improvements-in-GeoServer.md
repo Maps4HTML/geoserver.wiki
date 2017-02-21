@@ -8,7 +8,11 @@ When considering a new feature or an improvement to an existing functionality th
 
 ### Discussion
 
-The first item is normally achieved by open discussion: get on the users list and discuss the new functionality, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+The first item is normally achieved by open discussion: get on the GeoServer mailing lists and discuss the new functionality, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+
+Which mailing list works best depends on your background:
+* If you are a developer and will implement the functionality, probably go directly to the geoserver-devel list
+* If you are not going to develop the functionality yourself, best to stick on the geoserver-users mailing list instead
 
 ### Resourcing
 
