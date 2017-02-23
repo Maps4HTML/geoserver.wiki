@@ -16,8 +16,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-
-* [GSIP 154 - Promote YSLD Styling module from Community to Extension](GSIP-154)
+* no proposals are currently active
 
 Completed Proposals
 ===================
@@ -30,6 +29,7 @@ GeoServer 2.11
 * [GSIP 151 - Pluggable Login Web Component](GSIP-151)
 * [GSIP 152 - Layer Group Security](GSIP-152)
 * [GSIP 153 - "Opaque container" layer group type](GSIP-153)
+* [GSIP 154 - Promote YSLD Styling module from Community to Extension](GSIP-154)
 * [GSIP 155 - Core improvements for large catalogs](GSIP 155)
 
 GeoServer 2.10
