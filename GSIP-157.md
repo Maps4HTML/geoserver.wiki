@@ -12,13 +12,15 @@ Torben Barsballe
 
 This proposal is for GeoServer 2.11-beta.
 
+Update: This proposal missed the window for 2.11-beta. Marking as deferred, to be addressed after the code-freeze.
+
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
-* [ ] Deferred
+* [x] Deferred
 
 ### Motivation
 
