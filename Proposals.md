@@ -29,7 +29,7 @@ GeoServer 2.11
 * [GSIP 152 - Layer Group Security](GSIP-152)
 * [GSIP 153 - "Opaque container" layer group type](GSIP-153)
 * [GSIP 154 - Promote YSLD Styling module from Community to Extension](GSIP-154)
-* [GSIP 155 - Core improvements for large catalogs](GSIP 155)
+* [GSIP 155 - Core improvements for large catalogs](GSIP-155)
 
 GeoServer 2.10
 
