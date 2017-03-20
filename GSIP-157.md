@@ -37,11 +37,14 @@ There are cases where it would be very useful to have access to the list of chan
 
 ## Backwards Compatibility
 
-This change is not Backwards Compatible, as it involves the following API Changes:
-
+This change is not Backwards Compatible, as it involves a number of compatibility-breaking API changes:
 * Public methods `getPropertyNames`,`getOldValues`,`getNewValues` added to **CatalogPostModifyEvent** interface.
+* The arguments `List<String> propertyNames`, `List oldValues`, `List newValues` have been added to the protected methods `beforeSaved` and `afterSaved` of **AbstractCatalogFacade**.
+
+As a consequence of these API changes, the following updated have been made to associate classes and implementations:
+* The arguments `List<String> propertyNames`, `List oldValues`, `List newValues` have been added to the package private method `firePostModified` of **AbstractCatalogDecorator**, **AbstractFilteredCatalog**, **CatalogImpl**, and **SecureCatalogImpl**
 * Public methods `getPropertyNames`, `setPropertyNames`, `getNewValues`, `setNewValues`, `getOldValues`, `setOldValues` added to **CatalogPostModifyEventImpl**.
-* The arguments `List<String> propertyNames`, `List oldValues`, `List newValues` have been added to the package private method `firePostModified` of **AbstractCatalogDecorator**, **AbstractFilteredCatalog**, **CatalogImpl**, and **SecureCatalogImpl**, and to the protected methods `beforeSaved` and `afterSaved` of **AbstractCatalogFacade**.
+
 
 ## Feedback
 
