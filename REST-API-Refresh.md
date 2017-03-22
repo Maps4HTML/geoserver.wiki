@@ -3,16 +3,23 @@
 The REST API for GeoServer is popular, but not well maintained, collecting a large number of outstanding bugs. Many of these complain about functionality and lack of documentation. The large number of bugs (API called correctly but produced an error) may be producing more requests for documentation (developer assumed they called it incorrectly, and asks for improved documentation with an example that works).
 
 Internally the REST API is written using an early java library called "restlet" (http://restlet.com/). There is a desire to migrate to spring rest api which is annotation driven and better supported. The risk in performing a migration to Spring MVC is introducing more bugs than are fixed. This is somewhat offset by having a larger pool of developers familiar with the codebase and the technologies used.
-Rough plan:
+
+## Rough plan:
+
+### Create gs-rest-ng
 
 * Create a rest-ng module (alongside existing rest, restconfig, importer-rest, ....)
 
   * Module based on Spring MVC - see simple  [PrjController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/ProjController.java) example and complex [LayerController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/LayerController.java) example.
   * Set up converters/encoders for resources
 
+### Migrate existing rest functionality
+
 * Migrate core functionality
   * rest
   * restconfig
+  * gwc compatibility
+    * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
 * Migrate extensions
   * appschema
   * monitor-core
@@ -33,13 +40,19 @@ Rough plan:
     * backuprestore-rest
     * backuprestore-ext
   * notification
-* Audit functionality against GUI
-  * shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
 * Test cases should remain unchanged 
-* Documentation
-  * Set up documentation team operating concurrently, capturing each resource as it is completed
-  * Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
-  * Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
+
+### Audit functionality against GUI
+* shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
+
+### Documentation
+* Set up documentation team operating concurrently, capturing each resource as it is completed
+* Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
+* Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
+
+
+***
+
 
 This activity will require quite a bit of people (all hands on deck).
 
