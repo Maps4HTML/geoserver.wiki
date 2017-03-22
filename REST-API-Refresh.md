@@ -10,17 +10,36 @@ Rough plan:
   * Module based on Spring MVC - see simple  [PrjController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/ProjController.java) example and complex [LayerController.java](https://github.com/boundlessgeo/suite/blob/master/geoserver/webapp/src/main/java/com/boundlessgeo/geoserver/api/controllers/LayerController.java) example.
   * Set up converters/encoders for resources
 
-* Migrate restconfig functionality
-* Migrate importer-rest functionality
-* resource-rest-api
-* rest-upload
+* Migrate core functionality
+  * rest
+  * restconfig
+* Migrate extensions
+  * appschema
+  * monitor-core
+    * monitor-hibernate
+  * xslt
+  * importer
+* Migrate community modules (where viable)
+  * authkey
+  * script
+  * colormap
+  * rest-ext
+  * jms-geoserver
+  * rest-upload
+  * geofence
+  * sldservice
+  * geogig
+  * backuprestore
+    * backuprestore-rest
+    * backuprestore-ext
+  * notification
 * Audit functionality against GUI
-** shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
+  * shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
 * Test cases should remain unchanged 
 * Documentation
-** Set up documentation team operating concurrently, capturing each resource as it is completed
-** Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
-** Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
+  * Set up documentation team operating concurrently, capturing each resource as it is completed
+  * Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
+  * Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
 
 This activity will require quite a bit of people (all hands on deck).
 
