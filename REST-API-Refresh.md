@@ -6,11 +6,6 @@ Internally the REST API is written using an early java library called "restlet" 
 
 ## Rough plan:
 
-### Styles Conversion Notes
-As part of preparation for this a dry run was done converting the Styles endpoints to Spring MVC. Notes and results from that dry run can be found here:
-
-https://github.com/geoserver/geoserver/wiki/REST-Refresh-Notes-and-Tips
-
 ### Create gs-rest-ng
 
 * Create a rest-ng module (alongside existing rest, restconfig, importer-rest, ....)
