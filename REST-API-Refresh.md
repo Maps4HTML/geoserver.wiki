@@ -67,6 +67,15 @@ These are loose notes on converting the GeoServer REST API to Spring MVC. They a
 experience of converting the existing Styles end point. This document is meant to be a companion to the actual
 code.
 
+## Approach
+The general approach that I found most useful was:
+
+- Copy over the Unit Tests for the end point you're working on.
+- Update the URLs
+- Run, watch all the failures. 
+- Create your new end point and fill it in, running the test cases as needed.
+- In general, start with the POST/PUT end points. Those tend to be the trickiest. GET and DELETE are simpler.
+
 ## Sample Branch
 The sample Spring MVC conversion branch is here:
 
