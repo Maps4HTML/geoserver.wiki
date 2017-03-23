@@ -170,6 +170,28 @@ public void handleRestException(RestException e, HttpServletResponse response, W
 }
 ```
 
+### HTML Output
+
+The REST HTML format works slightly differently from the XML and JSON formats. 
+
+First of all, the HTML format only supports GET requests.
+
+HTML output is generated using a Freemarker template (`*.ftl`) file. These files will generally exist alongside the controller code. Because of this, HTML gets require a bit of additional context. This is achieved by wrapping the response object in a `FreemarkerConfigurationWrapper` when returning from the controller. The `RestController`  base class provides some utility methods for constructing this wrapper. This does mean that a separate get method is required for all controller endpoints that support HTML output. 
+
+For example: 
+
+```java
+@RequestMapping(
+    path = "/styles/{styleName}", 
+    method = RequestMethod.GET, 
+    produces = {MediaType.TEXT_HTML_VALUE})
+protected FreemarkerConfigurationWrapper getStyleFreemarker(
+    @PathVariable String styleName) 
+{
+    return toFreemarkerMap(getStyleInternal(styleName, null)); //return FreemarkerConfigurationWrapper containing style object
+}
+```
+
 ## Debugging Tips
 
 ### Controller not hit/Response Code 415
