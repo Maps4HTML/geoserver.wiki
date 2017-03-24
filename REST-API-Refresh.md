@@ -15,30 +15,27 @@ Internally the REST API is written using an early java library called "restlet" 
 
 ### Migrate existing rest functionality
 
+See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
+
 * Migrate core functionality
   * rest
   * restconfig
   * gwc compatibility
     * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
 * Migrate extensions
-  * appschema
   * monitor-core
-    * monitor-hibernate
   * xslt
   * importer
 * Migrate community modules (where viable)
   * authkey
   * script
-  * colormap
   * rest-ext
   * jms-geoserver
   * rest-upload
   * geofence
   * sldservice
   * geogig
-  * backuprestore
-    * backuprestore-rest
-    * backuprestore-ext
+  * backuprestore-rest
   * notification
 * Test cases should remain unchanged 
 
