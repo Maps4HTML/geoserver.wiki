@@ -53,7 +53,7 @@ Draft of proposed interface:
 
 ### Backwards Compatibility
 
-The proposed implementation is designed to preserve existing functionality and behaviour. Configuration files that lack the new setting will continue to work as before.
+The proposed implementation is designed to preserve existing functionality and behaviour. Configuration files that lack the new settings will continue to work as before.
 
 ## Feedback
 
