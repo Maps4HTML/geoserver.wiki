@@ -45,7 +45,9 @@ Draft of proposed interface:
 
 ### Implementation
 
-The proposed approach is to pass a NetCDF/GRIB source URL from GeoTools to GeoServer gs-netcdf-out and have `NetCDFOutputManager` do all the work. Proposed changes:
+The proposed approach is to pass a NetCDF/GRIB source URL from GeoTools to GeoServer gs-netcdf-out and have `NetCDFOutputManager` do all the work.
+
+Proposed changes:
 
 * Addition of a coverage property `SourceUrl` for GeoTools NetCDF and ImageMosaic readers; this property can be discovered by `NetCDFOutputManager` in GeoServer gs-netcdf-out
     * [Draft implementation](https://github.com/bencaradocdavies/geotools/compare/master...coverage-source-url)
