@@ -46,7 +46,9 @@ Draft of proposed interface:
 ### Implementation
 
 * Addition of a coverage property `SourceUrl` for GeoTools NetCDF and ImageMosaic readers; this property can be discovered by `NetCDFOutputManager` in GeoServer gs-netcdf-out
+    * [Draft implementation](https://github.com/bencaradocdavies/geotools/compare/master...coverage-source-url)
 * Implementation of the Wicket UI and settings serialisation in GeoServer gs-netcdf-out
+    * [Draft implementation](https://github.com/bencaradocdavies/geoserver/compare/master...netcdf-output)
 * Implementation of the new variable attribute and extra variable functionality in `NetCDFOutputManager` in GeoServer gs-netcdf-out
 
 ### Backwards Compatibility
