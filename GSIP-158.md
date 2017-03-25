@@ -24,17 +24,30 @@ NetCDF/GRIB sources contain rich metadata in the form of variable attributes and
 
 ## Proposal
 
+### Functionality
+
+For NetCDF output add:
+
+1. Option to allow all attributes to be copied from the source NetCDF/GRIB variable to the target variable
+1. Manual configuration of variable attributes, much like the current support for setting global attributes
+1. Configuration of extra variables which are copied from the NetCDF/GRIB source to the output
+1. Option for each extra variable to be expanded over dimensions, that is, values copied from 
+
 ### User interface changes
 
+Current interface:
+
 [[gsip-158-netcdf-output-settings-current.png]]
+
+Draft of proposed interface:
 
 [[gsip-158-netcdf-output-settings-proposed.png]]
 
 ### Implementation
 
-* Addition of coverage property `SourceUrl`
-* Implementation of the new behaviour in `NetCDFOutputManager`
-
+* Addition of a coverage property `SourceUrl` for GeoTools NetCDF and ImageMosaic readers; this property can be discovered by `NetCDFOutputManager` in GeoServer gs-netcdf-out
+* Implementation of the Wicket UI and settings serialisation in GeoServer gs-netcdf-out
+* Implementation of the new variable attribute and extra variable functionality in `NetCDFOutputManager` in GeoServer gs-netcdf-out
 
 ### Backwards Compatibility
 
