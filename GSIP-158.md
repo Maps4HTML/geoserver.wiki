@@ -47,7 +47,7 @@ Draft of proposed interface:
 
 * Addition of a coverage property `SourceUrl` for GeoTools NetCDF and ImageMosaic readers; this property can be discovered by `NetCDFOutputManager` in GeoServer gs-netcdf-out
     * [Draft implementation](https://github.com/bencaradocdavies/geotools/compare/master...coverage-source-url)
-* Implementation of the Wicket UI and settings serialisation in GeoServer gs-netcdf-out
+* Implementation of the user interface and settings serialisation in GeoServer gs-netcdf-out
     * [Draft implementation](https://github.com/bencaradocdavies/geoserver/compare/master...netcdf-output)
 * Implementation of the new variable attribute and extra variable functionality in `NetCDFOutputManager` in GeoServer gs-netcdf-out
 
@@ -73,3 +73,7 @@ Project Steering Committee:
 * Simone Giannecchini: 
 
 ## Links
+
+* [Discussion on geoserver-devel mailing list](http://osgeo-org.1560.x6.nabble.com/GSIP-158-NetCDF-Output-Support-for-Variable-Attributes-and-Extra-Variables-td5314170.html)
+* [Draft implementation of GeoTools support for `SourceUrl`](https://github.com/bencaradocdavies/geotools/compare/master...coverage-source-url)
+* [Draft implementation of GeoServer user interface and settings serialisation](https://github.com/bencaradocdavies/geoserver/compare/master...netcdf-output)
