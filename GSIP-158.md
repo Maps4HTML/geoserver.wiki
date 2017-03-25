@@ -26,7 +26,9 @@ NetCDF/GRIB sources contain rich metadata in the form of variable attributes and
 
 ### User interface changes
 
+[[gsip-158-netcdf-output-settings-current.png]]
 
+[[gsip-158-netcdf-output-settings-proposed.png]]
 
 ### Implementation
 
