@@ -26,6 +26,8 @@ NetCDF/GRIB sources contain rich metadata in the form of variable attributes and
 
 ### Functionality
 
+The new NetCDF output functionality is intended to work with both single-file NetCDF/GRIB sources and also ImageMosaics of NetCDF/GRIB files.
+
 For NetCDF output add:
 
 1. An option to allow all attributes to be copied from the source NetCDF/GRIB variable to the target variable
