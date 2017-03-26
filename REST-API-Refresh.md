@@ -23,16 +23,16 @@ Internally the REST API is written using an early java library called "restlet" 
 
 See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
 
-#. Migrate core functionality
-#. GWC compatibility (this is likely to need a dedicated resource with commit access)
+# Migrate core functionality
+# GWC compatibility (this is likely to need a dedicated resource with commit access)
 
-   * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
+  * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
 
-* Migrate extensions
+# Migrate extensions
 
   * importer - may need its own team, initial evaluation is "not too bad"
 
-* Migrate community modules (the ones that compile, priority to communityRelease modules)
+# Migrate community modules (the ones that compile, priority to communityRelease modules)
 
   * authkey
   * script
@@ -45,15 +45,10 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
   * backuprestore-rest
   * notification
 
-* Test cases should remain unchanged to verify no regressions
+# Test cases should remain unchanged to verify no regressions
   
   * Initial review shows test-coverage for XML is pretty good, json and html are poor
   * IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
-
-### Audit functionality against GUI
-
-* shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
-* Add JIRA links to spreadsheet above
 
 ### Documentation
 
@@ -65,9 +60,13 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
 * Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 * Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
 
+### Audit functionality against GUI
+
+* shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
+* Add JIRA links to spreadsheet above
+
 
 ***
-
 
 This activity will require quite a bit of people (all hands on deck).
 
