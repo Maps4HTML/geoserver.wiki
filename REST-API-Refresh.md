@@ -23,32 +23,32 @@ Internally the REST API is written using an early java library called "restlet" 
 
 See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
 
-# Migrate core functionality
-# GWC compatibility (this is likely to need a dedicated resource with commit access)
+1. Migrate core functionality
+2. GWC compatibility (this is likely to need a dedicated resource with commit access)
 
-  * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
+   * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
 
-# Migrate extensions
+3. Migrate extensions
 
-  * importer - may need its own team, initial evaluation is "not too bad"
+   * importer - may need its own team, initial evaluation is "not too bad"
 
-# Migrate community modules (the ones that compile, priority to communityRelease modules)
+4. Migrate community modules (the ones that compile, priority to communityRelease modules)
 
-  * authkey
-  * script
-  * rest-ext
-  * jms-geoserver
-  * rest-upload
-  * geofence - has an existing spring mvc to look out for
-  * sldservice
-  * geogig - this has its own rest api which we depend on, this will require a team with geogig commit
-  * backuprestore-rest
-  * notification
+   * authkey
+   * script
+   * rest-ext
+   * jms-geoserver
+   * rest-upload
+   * geofence - has an existing spring mvc to look out for
+   * sldservice
+   * geogig - this has its own rest api which we depend on, this will require a team with geogig commit
+   * backuprestore-rest
+   * notification
 
-# Test cases should remain unchanged to verify no regressions
+4. Test cases should remain unchanged to verify no regressions
   
-  * Initial review shows test-coverage for XML is pretty good, json and html are poor
-  * IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
+   * Initial review shows test-coverage for XML is pretty good, json and html are poor
+   * IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
 
 ### Documentation
 
