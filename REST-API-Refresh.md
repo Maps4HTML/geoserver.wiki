@@ -23,33 +23,45 @@ Internally the REST API is written using an early java library called "restlet" 
 
 See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
 
-* Migrate core functionality
-  * rest
-  * restconfig
-  * gwc compatibility
-    * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
+#. Migrate core functionality
+#. GWC compatibility (this is likely to need a dedicated resource with commit access)
+
+   * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
+
 * Migrate extensions
-  * monitor-core
-  * xslt
-  * importer
-* Migrate community modules (where viable)
+
+  * importer - may need its own team, initial evaluation is "not too bad"
+
+* Migrate community modules (the ones that compile, priority to communityRelease modules)
+
   * authkey
   * script
   * rest-ext
   * jms-geoserver
   * rest-upload
-  * geofence
+  * geofence - has an existing spring mvc to look out for
   * sldservice
-  * geogig
+  * geogig - this has its own rest api which we depend on, this will require a team with geogig commit
   * backuprestore-rest
   * notification
-* Test cases should remain unchanged 
+
+* Test cases should remain unchanged to verify no regressions
+  
+  * Initial review shows test-coverage for XML is pretty good, json and html are poor
+  * IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
 
 ### Audit functionality against GUI
+
 * shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
+* Add JIRA links to spreadsheet above
 
 ### Documentation
+
 * Set up documentation team operating concurrently, capturing each resource as it is completed
+
+  * Email any working cURL example to the documentation team to use as inspiration 
+  * Ensure test cases provide some complete request and response documents to be "inlined" as examples for sphinx docs
+
 * Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 * Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
 
