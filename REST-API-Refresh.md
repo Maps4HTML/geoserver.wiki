@@ -4,6 +4,14 @@ The REST API for GeoServer is popular, but not well maintained, collecting a lar
 
 Internally the REST API is written using an early java library called "restlet" (http://restlet.com/). There is a desire to migrate to spring rest api which is annotation driven and better supported. The risk in performing a migration to Spring MVC is introducing more bugs than are fixed. This is somewhat offset by having a larger pool of developers familiar with the codebase and the technologies used.
 
+This activity will require quite a bit of people (all hands on deck).
+
+Reference:
+
+* [Searching for REST](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST)
+* [Searching for Module](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST) (not always properly assigned)
+
+
 ## Rough plan:
 
 ### Create gs-rest-ng
@@ -52,28 +60,23 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
 
 ### Documentation
 
-* Set up documentation team operating concurrently, capturing each resource as it is completed
+1. Set up documentation team operating concurrently, capturing each resource as it is completed
 
-  * Email any working cURL example to the documentation team to use as inspiration 
-  * Ensure test cases provide some complete request and response documents to be "inlined" as examples for sphinx docs
+   * Add any working cURL examples to google doc for documentation team to use as inspiration 
 
-* Go for a resource description, JSON and XML example (potentially HTML), example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
-* Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
+3. For REST API examples - go for a resource description, JSON and XML example (potentially HTML)
+    
+   * Ensure regression test cases (from step 1) used provide a complete request and response documents (to be "inlined" as examples for sphinx docs)
+   * Example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 
 ### Audit functionality against GUI
 
-* shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
-* Add JIRA links to spreadsheet above
+As time permits make a note of any functionality missing from the REST API:
 
+* Shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
+* If there is already a JIRA issue, add the link to spreadsheet above
 
 ***
-
-This activity will require quite a bit of people (all hands on deck).
-
-Reference:
-
-* [Searching for REST](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST)
-* [Searching for Module](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST) (not always properly assigned)
 
 # Migration Approach and Notes
 
