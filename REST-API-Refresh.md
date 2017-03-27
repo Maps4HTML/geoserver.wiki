@@ -491,6 +491,6 @@ paths:
 
 **Note** that the way you choose to structure the referenced yaml file is up to you. (The 'paths' lookup could be something else, or it could be left out, in which case the $ref would be `"./workspaces/workspaces.yaml#Workspaces`.)
 
-
+These yaml files can also reference further yaml files if it's necessary to break things up further.
 
 
