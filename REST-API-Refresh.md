@@ -316,9 +316,7 @@ Cons:
     public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
 ````
 
-**Choose Swagger 
-
-
+**Choose Swagger**
 
 The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
 
