@@ -455,3 +455,12 @@ definitions:
 Here is what that looks like:
 
 ![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
+
+**Swagger Implementation**
+
+**Location**: Swagger API documentation lives in `/doc/en/src/main/resources/api`.
+
+**Build**: Use the documentation `pom.xml` in `/doc/en`: `mvn clean process-resources` will build the swagger docs without also building the sphinx docs. This goal runs swagger-codegen-maven-plugin to generate an html output from the default template.
+
+**Output**: The generated API docs are built to `/doc/en/target/api`
+
