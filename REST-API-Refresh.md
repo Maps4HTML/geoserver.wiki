@@ -127,18 +127,15 @@ These are the main REST request handlers. They map roughly to the existing `*Res
 existing rest module. For example
 
 ```java
-@RequestMapping(
-    path = "/styles/{styleName}", //the path this handler is mapped to, along with the parameterized {styleName}
-    method = RequestMethod.GET, //methods accepted 
-    produces = { //the possible media types handled
+@GetMapping(
+    path = "/styles/{styleName}",
+    produces = {
         MediaType.APPLICATION_JSON_VALUE, 
-        MediaType.APPLICATION_XML_VALUE,
-        SLDHandler.MIMETYPE_10, 
-        SLDHandler.MIMETYPE_11})
-protected StyleInfo getStyle(
-    @PathVariable String styleName) //@PathVariable indicates the arg comes from the path. Name has to match
-{
-    return getStyleInternal(styleName, null); //just return objects, message converter decides how to serialize
+        MediaType.APPLICATION_XML_VALUE, 
+        MediaType.TEXT_HTML_VALUE})
+protected RestWrapper<StyleInfo> getStyle(
+        @PathVariable String styleName) {
+    return wrapObject(getStyleInternal(styleName, null), StyleInfo.class);
 }
 ```
 
@@ -190,6 +187,11 @@ public class JSONMessageConverter extends BaseMessageConverter {
 
 }
 ```
+
+### RestWrapper
+
+RestWrappers are used to provide additional configuration used by the converters alongside the objects returned by the controllers. The base controller class RestController provides utility methods `wrapObject` and `wrapList` for constructing these wrappers.
+All objects that get _serialized_ by the `XStreamXmlConverter`, `XStreamJSONConverter`, or `FreemarkerHtmlConverter` should be wrapped (this generally only applies to GETs).
 
 ### MVC configuration
 `MVCConfiguration` is the class responsible for doing Spring MVC configuration. In particular adding 
