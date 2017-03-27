@@ -82,14 +82,14 @@ As time permits make a note of any functionality missing from the REST API:
 
 We are looking for two tests:
 
-#. Regression Tests with xml files committed to the codebase (for use as inline documentation example)
+1. Regression Tests with xml files committed to the codebase (for use as inline documentation example)
    
    * Reference XML Request for CREATE
    * Reference XML Response for GET
    * Reference JSON Request for CREATE 
    * Refernece JSON Response for GET
 
-#. Serialization / Deserialization test
+2. Serialization / Deserialization test
    
    * This captures 90% of any XStream issues
 
