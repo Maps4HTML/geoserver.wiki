@@ -69,6 +69,8 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
    * Ensure regression test cases used provide a complete request and response documents (to be "inlined" as examples for sphinx docs)
    * Example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 
+   * See example showing the styles endpoint: https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst
+
 ### Audit functionality against GUI
 
 As time permits make a note of any functionality missing from the REST API:
