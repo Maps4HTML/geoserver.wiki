@@ -460,9 +460,9 @@ Here is what that looks like:
 
 **Location**: Swagger API documentation lives in `/doc/en/src/main/resources/api`.
 
-**Build**: Use the new `pom.xml` in `/doc/en to execute `mvn clean process-resources, which will build only the swagger docs without also building the sphinx docs. 
+**Build**: Use the new `pom.xml` in `/doc/en` to execute `mvn clean process-resources`, which will build only the swagger docs without also building the sphinx docs. 
 
-This goal runs swagger-codegen-maven-plugin to generate an html output using a default template. See (swagger-codegen)[https://github.com/swagger-api/swagger-codegen] and [swagger-codegen-maven-plugin](https://github.com/swagger-api/swagger-codegen/tree/master/modules/swagger-codegen-maven-plugin). The default templates can be customized or replaced completely, and custom swagger-codegen generators can be written to change how we render the parsed swagger document.
+This goal runs swagger-codegen-maven-plugin to generate an html output using a default template. See [swagger-codegen](https://github.com/swagger-api/swagger-codegen) and [swagger-codegen-maven-plugin](https://github.com/swagger-api/swagger-codegen/tree/master/modules/swagger-codegen-maven-plugin). The default templates can be customized or replaced completely, and custom swagger-codegen generators can be written to change how we render the parsed swagger document.
 
 **Output**: The generated API docs are built to `/doc/en/target/api`
 
