@@ -111,7 +111,7 @@ The general approach that I found most useful was:
 ## Sample Branch
 The sample Spring MVC conversion branch is here:
 
-https://github.com/boundlessgeo/geoserver/tree/spring_mvc_example
+https://github.com/geoserver/geoserver/tree/rest-api-refresh
 
 ## Spring MVC Documentation
 The Spring MVC reference docs are decent and worth at least a skimming.
