@@ -440,6 +440,8 @@ Here is what that looks like:
 
 ![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
 
+Here is a more fleshed out example of the /styles endpoint in Swagger, committed to the rest-api-refresh branch [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml)
+
 ### RAML
 
 More information needed.
