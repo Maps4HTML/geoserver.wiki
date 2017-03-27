@@ -57,12 +57,12 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
   * Email any working cURL example to the documentation team to use as inspiration 
   * Ensure test cases provide some complete request and response documents to be "inlined" as examples for sphinx docs
 
-* Go for a resource description, json and xml example, example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
+* Go for a resource description, JSON and XML example (potentially HTML), example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 * Consider auto generating example output from test case (see [spring-restdocs](https://projects.spring.io/spring-restdocs/) )
 
 ### Audit functionality against GUI
 
-* shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS boudns, ...)
+* shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
 * Add JIRA links to spreadsheet above
 
 
@@ -240,7 +240,7 @@ And there is an outstanding bug to "improve" the documentation [GEOS-7931](https
 
 The existing documentation is written in RST, reviewing the 70+ REST API tickets documentation fixes may close a large portion of them (as many of are due to documentation confusion).
 
-- api reference: http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
+- API reference: http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
 
 The MapBox REST API provides a good template with info / curl example / request / response.
 Compare:
@@ -255,7 +255,9 @@ Approach:
 2. Decide if we should document the protocol in RST by hand, or if we can use a documentation generator.
   
    * RST: Refactor current REST API content into a more approachable presentation for each REST Endpoint (syntax, resource structure (xml,json), supported request types, response types/codes)
-  * Documentation Generation: link from user manual
+   * Documentation Generation: link from user manual
+
+   **Decision: Hand update the RST, but using inline examples from test cases in the code.**
  
 3. In both cases we will need to maintain specific REST API examples in the user manual, goal is to have cut and paste examples.
 
@@ -294,41 +296,33 @@ The "document" can be play tested, there are open source tools you can use to tr
 
 For our purposes a swagger "document" can be generated from annotations (the spring-fox extension is widely used can read spring mvc annotations, and has extra annotations for descriptions):
 
-**Choose Spring-fox Annotations?**
+**<s>Choose Spring-fox Annotations?</s>**
 
-Pros:
-- we have been able to work with annotations for process definition
+**Decision: We are not using Spring-fox, because it relies on static content, but Xstream is doing its serialization programmatically.**
 
-Cons:
-- is swagger stable enough for geoserver (will it be around in five years)
-- is spring-fox stable enough for geoserver (will it be around in five years)
-- the code gets cluttered and ugly
+<s>Pros:</s>
+<s>- we have been able to work with annotations for process definition</s>
 
-````
-    /**
-     * API endpoint to get details on a specific layer
-     * @param wsName The workspace name
-     * @param name The layer name
-     * @param req The HTTP request
-     * @return The layer, encoded as a JSON object
-     */
-    @RequestMapping(value="/{wsName}/{name:.+}", method = RequestMethod.GET)
-    public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
-````
+<s>Cons:</s>
+<s>- is spring-fox stable enough for geoserver (will it be around in five years)</s>
 
-**Choose Swagger**
+**Swagger**
 
-The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
-
-(Here is a more fleshed out example of the /styles endpoint in Swagger, committed to the rest-api-refresh branch: [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml))
+**Decision: We are going with Swagger.**
 
 Pros:
 - easy to edit and update the docs
-- go go gadget code generation
+- Uses Maven to generate output, so integrates well with workflow
 
 Cons:
+- Is swagger stable enough for GeoServer (will it be around in five years)
 
-- is swagger stable enough for geoserver (will it be around in five years)
+***Examples of Swagger***
+
+* **See the /styles endpoint, written in Swagger, committed to the rest-api-refresh branch:** [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml)
+
+* The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
+
 
 ````
 swagger: '2.0'
@@ -441,6 +435,3 @@ definitions:
 Here is what that looks like:
 
 ![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
-
-### RAML
-
