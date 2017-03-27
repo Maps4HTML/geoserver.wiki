@@ -78,6 +78,21 @@ As time permits make a note of any functionality missing from the REST API:
 
 ***
 
+# Set up Tests prior to Migration
+
+We are looking for two tests:
+
+#. Regression Tests with xml files committed to the codebase (for use as inline documentation example)
+   
+   * Reference XML Request for CREATE
+   * Reference XML Response for GET
+   * Reference JSON Request for CREATE 
+   * Refernece JSON Response for GET
+
+#. Serialization / Deserialization test
+   
+   * This captures 90% of any XStream issues
+
 # Migration Approach and Notes
 
 These are loose notes on converting the GeoServer REST API to Spring MVC. They are derived from the
