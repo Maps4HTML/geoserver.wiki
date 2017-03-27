@@ -509,7 +509,7 @@ See the existing /styles endpoints for reference.
 
 ```
         - name: styleName
-          **in: path # DEFINITELY NOT: Path**
+          in: path # DEFINITELY NOT: Path
           required: true
           description: The name of the style to retrieve.
           type: string
