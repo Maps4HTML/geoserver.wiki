@@ -316,9 +316,13 @@ Cons:
     public @ResponseBody JSONObj get(@PathVariable String wsName, @PathVariable String name, HttpServletRequest req) {
 ````
 
-**Choose Swagger Document?**
+**Choose Swagger 
+
+
 
 The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
+
+(Here is a more fleshed out example of the /styles endpoint in Swagger, committed to the rest-api-refresh branch: [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml))
 
 Pros:
 - easy to edit and update the docs
@@ -439,8 +443,6 @@ definitions:
 Here is what that looks like:
 
 ![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
-
-Here is a more fleshed out example of the /styles endpoint in Swagger, committed to the rest-api-refresh branch: [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml)
 
 ### RAML
 
