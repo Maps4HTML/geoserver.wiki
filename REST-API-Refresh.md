@@ -60,13 +60,13 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
 
 ### Documentation
 
-1. Set up documentation team operating concurrently, capturing each resource as it is completed
+1. Create API documentation using Swagger.
 
-   * Add any working cURL examples to google doc for documentation team to use as inspiration 
+2. Create new examples in the User Manual.
 
-3. For REST API examples - go for a resource description, JSON and XML example (potentially HTML)
-    
-   * Ensure regression test cases (from step 1) used provide a complete request and response documents (to be "inlined" as examples for sphinx docs)
+   * Move from content organized by tool, to content organized by endpoint
+
+   * Ensure regression test cases used provide a complete request and response documents (to be "inlined" as examples for sphinx docs)
    * Example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 
 ### Audit functionality against GUI
@@ -272,16 +272,7 @@ Approach:
 
 1. Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets and prioritize what to focus on for rest api docs.
 
-2. Decide if we should document the protocol in RST by hand, or if we can use a documentation generator.
-  
-   * RST: Refactor current REST API content into a more approachable presentation for each REST Endpoint (syntax, resource structure (xml,json), supported request types, response types/codes)
-   * Documentation Generation: link from user manual
-
-   **Decision: Hand update the RST, but using inline examples from test cases in the code.**
- 
-3. In both cases we will need to maintain specific REST API examples in the user manual, goal is to have cut and paste examples.
-
-   * We will have to decide what to do with the more complex examples that use several different endpoints. They can probably remain in a dedicated examples section, or broken out into a tutorial.
+2. Hand update the RST, but using inline examples from test cases in the code.
 
 ## REST API Examples
 
@@ -297,14 +288,7 @@ And library examples are available online:
 - java geoserver manager: https://github.com/geosolutions-it/geoserver-manager/wiki/Various-Examples (we could link better)
 - java gsrcj: https://code.google.com/archive/p/gsrcj/wikis/Quickstart.wiki
 
-## Automated Documentation Generation
-
-There are a number of tools available for Spring MVC:
-
-* https://github.com/swagger-api/swagger-core/wiki/Annotations-1.5.X
-* http://raml.org
-
-### Swagger 
+## Swagger 
 
 A swagger "document" describes a REST interface:
 
@@ -312,13 +296,9 @@ A swagger "document" describes a REST interface:
 * Can be used to generate human readable documentation 
 * There are editors http://editor.swagger.io/
 
-The "document" can be play tested, there are open source tools you can use to try out sample requests prior to code generation/documentation.
-
-For our purposes a swagger "document" can be generated from annotations (the spring-fox extension is widely used can read spring mvc annotations, and has extra annotations for descriptions):
-
 **<s>Choose Spring-fox Annotations?</s>**
 
-**Decision: We are not using Spring-fox, because it relies on static content, but Xstream is doing its serialization programmatically.**
+**Decision: We are not using Spring-fox, because it relies on static content, but Xstream is doing its serialization programmatically. We will need to hand create the Swagger-based API docs.**
 
 <s>Pros:</s>
 <s>- we have been able to work with annotations for process definition</s>
