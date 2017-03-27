@@ -473,11 +473,14 @@ The parent swagger file is `/doc/en/target/api/api.yaml`, and this file can refe
 For example, to add a new endpoint for `/workspaces`, you could add:
 
 ```yaml
+# api.yaml
 # ...
 paths:
   # ...
   /workspaces:
     $ref: "./workspaces/workspaces.yaml#/paths/Workspaces"
+  /workspaces/{workspaceName}:
+    $ref: "./workspaces/workspaces.yaml#/paths/WorkspacesByName"
 ```
 
 In this ref, the part before the `#` refers to a relative file path, and the part after the `#` refers to a definition inside the file. The above would expect a file at `/doc/en/target/api/workspaces/workspaces.yaml` that contains at least the following:
@@ -486,11 +489,29 @@ In this ref, the part before the `#` refers to a relative file path, and the par
 paths:
   Workspaces:
     # ... 
-    # e.g., get: ...    
+    # e.g., get: ...  
+  WorkspacesByName
+    # ...
+    # e.g., get: ...
 ```
 
 **Note** that the way you choose to structure the referenced yaml file is up to you. (The 'paths' lookup could be something else, or it could be left out, in which case the $ref would be `"./workspaces/workspaces.yaml#Workspaces`.)
 
 These yaml files can also reference further yaml files if it's necessary to break things up further.
 
+See the existing /styles endpoints for reference.
+
+**Reference**
+
+[Swagger Specification](http://swagger.io/specification/)
+
+**LOOK OUT** When defining a parameter, the "in" property MUST BE LOWER CASE due to a bug in swagger-codegen:
+
+```
+        - name: styleName
+          **in: path # DEFINITELY NOT: Path**
+          required: true
+          description: The name of the style to retrieve.
+          type: string
+```
 
