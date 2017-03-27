@@ -508,6 +508,8 @@ See the existing /styles endpoints for reference.
 **LOOK OUT** When defining a parameter, the "in" property MUST BE LOWER CASE due to a bug in swagger-codegen:
 
 ```
+      # ...
+      Parameters:
         - name: styleName
           in: path # DEFINITELY NOT: Path
           required: true
