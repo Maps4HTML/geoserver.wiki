@@ -274,12 +274,6 @@ A swagger "document" describes a REST interface:
 
 **Decision: We are not using Spring-fox, because it relies on static content, but Xstream is doing its serialization programmatically. We will need to hand create the Swagger-based API docs.**
 
-<s>Pros:</s>
-<s>- we have been able to work with annotations for process definition</s>
-
-<s>Cons:</s>
-<s>- is spring-fox stable enough for geoserver (will it be around in five years)</s>
-
 **Swagger**
 
 **Decision: We are going with Swagger.**
@@ -295,116 +289,7 @@ Cons:
 
 * **See the /styles endpoint, written in Swagger, committed to the rest-api-refresh branch:** [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml)
 
-* The following example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
-
-
-````
-swagger: '2.0'
-info:
-  version: 1.0.0
-  title: GeoServer REST API
-  description: |
-    **This example is for the workspace rest api endpoint**
-
-    You can try all HTTP operation described in this Swagger spec.
-    
-    Find source code of this API [here](https://github.com/mohsen1/petstore-api)
-host: petstore-api.herokuapp.com
-basePath: /
-schemes:
-  - http
-  - https
-consumes:
-  - application/json
-  - text/xml
-produces:
-  - application/json
-  - text/xml
-  - text/html
-paths:
-  /geoserver/rest/workspaces:
-    get:
-      parameters:
-        - name: limit
-          in: query
-          description: number of workspaces to list
-          type: integer
-          default: 10000
-          minimum: 1
-          maximum: 10000
-      responses:
-        200:
-          description:  List all workspaces
-          schema:
-            title: Workspaces
-            type: array
-            items:
-              $ref: '#/definitions/WorkspaceList'
-    post:
-      parameters:
-        - name: workspace
-          in: body
-          description: The workspace XML or JSON you want to post
-          schema:
-            $ref: '#/definitions/Workspace'
-          required: true
-      responses:
-        200:
-          description: Make a new pet
-    put:
-      parameters:
-        - name: workspace
-          in: body
-          description: The workspace XML or JSON you want to post
-          schema:
-            $ref: '#/definitions/Workspace'
-          required: true
-      responses:
-        200:
-          description: Updates the workspace
-  /geoserver/rest/workspaces/{workspaceId}:
-    get:
-      parameters:
-        - name: workspaceId
-          in: path
-          type: string
-          description: ID of the workspace
-          required: true
-      responses:
-        200:
-          description: Sends the workspace with workspace Id
-
-definitions:
-  WorkspaceList:
-    type: array
-    items: 
-      $ref:  '#/definitions/WorkspaceListItem'
-  WorkspaceListItem:
-    type: object
-    required: [name,href]
-    properties:
-      name:
-        type: string
-      href:
-        type: string
-      default:
-        type: boolean
-  Workspace:
-    type: object
-    required: [name,dataStores,coverageStores,wmsStores]
-    properties:
-      name:
-        type: string
-        description: name of workspace
-      default:
-        type: boolean
-      dataStores:
-        type: string
-      coverageStores:
-        type: string
-      wmsStores:
-        type: string
-````
+* The aboveg example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
 
 Here is what that looks like:
 
