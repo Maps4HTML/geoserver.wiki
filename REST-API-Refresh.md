@@ -14,7 +14,7 @@ Reference:
 
 ## Rough plan:
 
-### Create gs-rest-ng
+Create gs-rest-ng:
 
 * Do this work on a branch: https://github.com/geoserver/geoserver/tree/rest-api-refresh
 
@@ -27,9 +27,18 @@ Reference:
   
 * For the others such as gs-importer-rest we will update in place (being sure to have a serialize/deserialize test case in place)
 
-### Migrate existing rest functionality
+Migrate existing rest functionality
 
-See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
+* See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
+* For each endpoint, ut your name next to the activity when starting, cross off when done:
+  
+  * de/serialization test
+  * endpoint controller
+  * endpoint html
+  * api docs
+  * rst examples
+
+Expectations for the sprint:
 
 1. Migrate core functionality
 2. GWC compatibility (this is likely to need a dedicated resource with commit access)
@@ -40,7 +49,7 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
 
    * importer - may need its own team, initial evaluation is "not too bad"
 
-4. Migrate community modules (the ones that compile, priority to communityRelease modules)
+4. Time permitting: migrate community modules (the ones that compile, priority to communityRelease modules)
 
    * authkey
    * script
@@ -61,35 +70,33 @@ See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9
 ### Documentation
 
 1. Create API documentation using Swagger.
+   
+   * See example showing styles endpoint: [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/src/main/resources/api/styles.yaml)
+   
+   * Cut and paste example into online editor for writing, and then save into codebase.
 
 2. Create new examples in the User Manual.
 
    * Move from content organized by tool, to content organized by endpoint
 
-   * Ensure regression test cases used provide a complete request and response documents (to be "inlined" as examples for sphinx docs)
    * Example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
 
-   * See example showing the styles endpoint: https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst
+   * See example showing the styles endpoint: [styles.rst](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst)
 
-### Audit functionality against GUI
+### Out of Scope
 
-As time permits make a note of any functionality missing from the REST API:
+The following activities are out of scope:
 
-* Shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
-* If there is already a JIRA issue, add the link to spreadsheet above
+* Audit functionality against GUI: As time permits make a note of any functionality missing from the REST API:
+
+  * Shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
+  * If there is already a JIRA issue, add the link to spreadsheet above
 
 ***
 
 # Set up Tests prior to Migration
 
 We are looking for two tests:
-
-1. Regression Tests with xml files committed to the codebase (for use as inline documentation example)
-   
-   * Reference XML Request for CREATE
-   * Reference XML Response for GET
-   * Reference JSON Request for CREATE 
-   * Refernece JSON Response for GET
 
 2. Serialization / Deserialization test
    
@@ -457,4 +464,3 @@ Here is what that looks like:
           description: The name of the style to retrieve.
           type: string
 ```
-
