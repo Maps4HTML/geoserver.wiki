@@ -260,7 +260,7 @@ And there is an outstanding bug to "improve" the documentation [GEOS-7931](https
    
    * Cut and paste example into online editor for writing, and then save into codebase.
 
-2. Create new examples in the User Manual.
+2. Restructure examples in the User Manual.
 
    * Move from content organized by tool, to content organized by endpoint
 
@@ -268,39 +268,7 @@ And there is an outstanding bug to "improve" the documentation [GEOS-7931](https
 
    * See example showing the styles endpoint: [styles.rst](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst)
 
-## Sphinx Documentation
-
-The existing documentation is written in RST, reviewing the 70+ REST API tickets documentation fixes may close a large portion of them (as many of are due to documentation confusion).
-
-- API reference: http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
-
-The MapBox REST API provides a good template with info / curl example / request / response.
-Compare:
-
-* https://www.mapbox.com/api-documentation/#datasets
-* http://docs.geoserver.org/latest/en/user/rest/api/datastores.html
-
-Approach:
-
-1. Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets and prioritize what to focus on for rest api docs.
-
-2. Hand update the RST, but using inline examples from test cases in the code.
-
-## REST API Examples
-
-The user manual includes some examples directly:
-
-- api example curl: http://docs.geoserver.org/latest/en/user/rest/examples/curl.html#adding-a-new-workspace
-- api example php: http://docs.geoserver.org/latest/en/user/rest/examples/php.html
-- api example ruby: http://docs.geoserver.org/latest/en/user/rest/examples/ruby.html
-
-And library examples are available online:
-
-- python gsconfig examples: http://boundlessgeo.github.io/gsconfig/model.html#working-with-workspaces (we could link better)
-- java geoserver manager: https://github.com/geosolutions-it/geoserver-manager/wiki/Various-Examples (we could link better)
-- java gsrcj: https://code.google.com/archive/p/gsrcj/wikis/Quickstart.wiki
-
-## Swagger 
+## Reference API Documentation (Swagger)
 
 A swagger "document" describes a REST interface:
 
@@ -353,6 +321,95 @@ Here is what that looks like:
           type: string
 ```
 
+## REST Examples (Sphinx)
+
+The existing documentation is written in RST, reviewing the 70+ REST API tickets documentation fixes may close a large portion of them (as many of are due to documentation confusion).
+
+- API reference: http://docs.geoserver.org/latest/en/user/rest/api/workspaces.html
+- Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets
+
+References:
+
+* Existing docs
+
+  * api example curl: http://docs.geoserver.org/latest/en/user/rest/examples/curl.html#adding-a-new-workspace
+  * api example php: http://docs.geoserver.org/latest/en/user/rest/examples/php.html
+  * api example ruby: http://docs.geoserver.org/latest/en/user/rest/examples/ruby.html
+
+* Library examples:
+
+  * python gsconfig examples: http://boundlessgeo.github.io/gsconfig/model.html#working-with-workspaces (we could link better)
+  * java geoserver manager: https://github.com/geosolutions-it/geoserver-manager/wiki/Various-Examples (we could link better)
+  * java gsrcj: https://code.google.com/archive/p/gsrcj/wikis/Quickstart.wiki
+
+* The MapBox REST API provides a good template with multiple examples for each endpoint
+
+  * https://www.mapbox.com/api-documentation/#datasets
+
+## REST API Example Update
+
+Here is an example of updating a REST API example so we have multiple examples for each endpoint: [styles.rst](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst).
+
+```
+Listing all styles
+------------------
+
+**List all styles on the server, in JSON format:**
+
+*Request*
+
+.. admonition:: curl
+
+   ::
+
+     curl -u admin:geoserver -XGET http://localhost:8080/geoserver/rest/styles.json
+
+.. admonition:: python
+
+   TBD
+
+.. admonition:: java
+
+   TBD
+
+*Response*
+
+.. code-block:: json
+
+   {"styles":{"style":[{"name":"burg","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/burg.json"},{"name":"capitals","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/capitals.json"},{"name":"dem","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/dem.json"},{"name":"generic","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/generic.json"},{"name":"giant_polygon","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/giant_polygon.json"},{"name":"grass","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/grass.json"},{"name":"green","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/green.json"},{"name":"line","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/line.json"},{"name":"poi","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/poi.json"},{"name":"point","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/point.json"},{"name":"polygon","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/polygon.json"},{"name":"poly_landmarks","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/poly_landmarks.json"},{"name":"pophatch","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/pophatch.json"},{"name":"population","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/population.json"},{"name":"rain","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/rain.json"},{"name":"raster","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/raster.json"},{"name":"restricted","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/restricted.json"},{"name":"simple_roads","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/simple_roads.json"},{"name":"simple_streams","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/simple_streams.json"},{"name":"tiger_roads","href":"http:\/\/localhost:8080\/geoserver\/rest\/styles\/tiger_roads.json"}]}}
+
+
+**List all styles in a workspace, in XML format:**
+
+*Request*
+
+.. admonition:: curl
+
+   ::
+
+     curl -u admin:geoserver -XGET http://localhost:8080/geoserver/rest/cite/styles.xml
+
+.. admonition:: python
+
+   TBD
+
+.. admonition:: java
+
+   TBD
+
+*Response*
+
+.. code-block:: xml
+
+   <styles>
+     <style>
+       <name>citerain</name>
+       <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate" href="http://localhost:8080/geoserver/rest/workspaces/cite/styles/citerain.xml" type="application/xml"/>
+     </style>
+   </styles>
+```
+
+
 # Out of Scope
 
 The following activities are out of scope:
@@ -361,6 +418,10 @@ The following activities are out of scope:
 
   * Shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
   * If there is already a JIRA issue, add the link to spreadsheet above
+
+* Shortlist documentation issues
+
+  * Review the [REST API](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20in%20(Open%2C%20Reopened)%20AND%20component%20%3D%20REST%20ORDER%20BY%20created%20DESC%2C%20issuetype%20ASC) tickets
 
 * Review outstanding REST API JIRA issues
 
