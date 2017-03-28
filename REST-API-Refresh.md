@@ -4,15 +4,20 @@ The REST API for GeoServer is popular, but not well maintained, collecting a lar
 
 Internally the REST API is written using an early java library called "restlet" (http://restlet.com/). There is a desire to migrate to spring rest api which is annotation driven and better supported. The risk in performing a migration to Spring MVC is introducing more bugs than are fixed. This is somewhat offset by having a larger pool of developers familiar with the codebase and the technologies used.
 
-This activity will require quite a bit of people (all hands on deck).
+This activity will require quite a bit of people (all hands on deck):
 
-Reference:
+* See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
+* For each endpoint, ut your name next to the activity when starting, cross off when done:
+  
+  * de/serialization test
+  * endpoint controller
+  * endpoint html
+  * api docs
+  * rst examples
 
-* [Searching for REST](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST)
-* [Searching for Module](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST) (not always properly assigned)
+## Sprint Planning
 
-
-## Rough plan:
+### Sprint Prep
 
 Create gs-rest-ng:
 
@@ -27,80 +32,26 @@ Create gs-rest-ng:
   
 * For the others such as gs-importer-rest we will update in place (being sure to have a serialize/deserialize test case in place)
 
-Migrate existing rest functionality
+### Monday
 
-* See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
-* For each endpoint, ut your name next to the activity when starting, cross off when done:
-  
-  * de/serialization test
-  * endpoint controller
-  * endpoint html
-  * api docs
-  * rst examples
+* Migrate core functionality
+* [x] Setup documentation build
+* 
 
-Expectations for the sprint:
-
-1. Migrate core functionality
-2. GWC compatibility (this is likely to need a dedicated resource with commit access)
-
-   * gwc-sqlite (currently uses mvc, multiple mvc contexts are problematic)
-
-3. Migrate extensions
-
-   * importer - may need its own team, initial evaluation is "not too bad"
-
-4. Time permitting: migrate community modules (the ones that compile, priority to communityRelease modules)
-
-   * authkey
-   * script
-   * rest-ext
-   * jms-geoserver
-   * rest-upload
-   * geofence - has an existing spring mvc to look out for
-   * sldservice
-   * geogig - this has its own rest api which we depend on, this will require a team with geogig commit
-   * backuprestore-rest
-   * notification
-
-4. Test cases should remain unchanged to verify no regressions
-  
-   * Initial review shows test-coverage for XML is pretty good, json and html are poor
-   * IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
-
-### Documentation
-
-1. Create API documentation using Swagger.
-   
-   * See example showing styles endpoint: [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/src/main/resources/api/styles.yaml)
-   
-   * Cut and paste example into online editor for writing, and then save into codebase.
-
-2. Create new examples in the User Manual.
-
-   * Move from content organized by tool, to content organized by endpoint
-
-   * Example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
-
-   * See example showing the styles endpoint: [styles.rst](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst)
-
-### Out of Scope
-
-The following activities are out of scope:
-
-* Audit functionality against GUI: As time permits make a note of any functionality missing from the REST API:
-
-  * Shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
-  * If there is already a JIRA issue, add the link to spreadsheet above
+### Tuesday
 
 ***
 
 # Set up Tests prior to Migration
 
-We are looking for two tests:
+Test cases should remain unchanged to verify no regressions
+  
+ * Initial review shows test-coverage for XML is pretty good, json and html are poor
 
-2. Serialization / Deserialization test
+Serialization / Deserialization test
    
-   * This captures 90% of any XStream issues
+* IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
+* This captures 90% of any XStream issues
 
 # Migration Approach and Notes
 
@@ -261,9 +212,23 @@ from simple to aggravating. Here are a few tips, from most obvious to least:
 all the handlers to find the one that matches. Useful for debugging why a controller isn't being hit (415 response code).
 Digging around here is your last resort to find out WHY a specific handler is being rejected.
 
-# REST Documentation
+# Documentation
 
 And there is an outstanding bug to "improve" the documentation [GEOS-7931](https://osgeo-org.atlassian.net/browse/GEOS-7931).
+
+1. Create API documentation using Swagger.
+   
+   * See example showing styles endpoint: [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/src/main/resources/api/styles.yaml)
+   
+   * Cut and paste example into online editor for writing, and then save into codebase.
+
+2. Create new examples in the User Manual.
+
+   * Move from content organized by tool, to content organized by endpoint
+
+   * Example of each kind of request (GET, PUT, POST, DELETE) as appropriate. See [mapbox example](https://www.mapbox.com/api-documentation/?language=cURL#styles) and [example](https://github.com/boundlessgeo/suite/wiki/Layers-API boundless).
+
+   * See example showing the styles endpoint: [styles.rst](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst)
 
 ## Sphinx Documentation
 
@@ -464,3 +429,17 @@ Here is what that looks like:
           description: The name of the style to retrieve.
           type: string
 ```
+
+# Out of Scope
+
+The following activities are out of scope:
+
+* Audit functionality against GUI: As time permits make a note of any functionality missing from the REST API:
+
+  * Shortlist missing functionality for proposal and implementation (examples recalculate feature type columns, rest layer bounds from SRS bounds, ...)
+  * If there is already a JIRA issue, add the link to spreadsheet above
+
+* Review outstanding REST API JIRA issues
+
+  * [Searching for REST](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST)
+  * [Searching for Module](https://osgeo-org.atlassian.net/issues/?jql=project%20%3D%20GEOS%20AND%20status%20%3D%20Open%20AND%20component%20%3D%20REST) (not always properly assigned)
