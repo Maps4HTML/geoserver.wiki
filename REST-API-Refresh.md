@@ -275,31 +275,74 @@ A swagger "document" describes a REST interface:
 * Can be used to generate Spring MVC (if you are making a new API from scratch)
 * Can be used to generate human readable documentation 
 * There are editors http://editor.swagger.io/
-
-**<s>Choose Spring-fox Annotations?</s>**
-
-**Decision: We are not using Spring-fox, because it relies on static content, but Xstream is doing its serialization programmatically. We will need to hand create the Swagger-based API docs.**
-
-**Swagger**
-
-**Decision: We are going with Swagger.**
-
-Pros:
-- easy to edit and update the docs
-- Uses Maven to generate output, so integrates well with workflow
-
-Cons:
-- Is swagger stable enough for GeoServer (will it be around in five years)
+* We considered "spring-fox annotions" - it did not work - it relies on static content, but Xstream is doing its serialization programmatically.
 
 ### Examples of Swagger
 
-* **See the /styles endpoint, written in Swagger, committed to the rest-api-refresh branch:** [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml)
+* **See the /styles endpoint, written in Swagger, committed to the rest-api-refresh branch:** [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/src/main/resources/api/styles.yaml)
 
 * The aboveg example can be cut and pasted into the http://editor.swagger.io/ allowing you to play test the api and the doc generation.
 
 Here is what that looks like:
 
 ![swagger editor example for workspace](https://raw.githubusercontent.com/wiki/geoserver/geoserver/swagger-editor.png)
+
+And a sample form the file:
+
+```
+---
+swagger: '2.0'
+info:
+  version: 1.0.0
+  title: GeoServer Styles
+  description: A style describes how a resource is symbolized or rendered by the Web Map Service.
+
+paths:
+  /styles:
+    get:
+      operationId: getStyles
+      summary: Get a list of styles
+      description: Displays a list of all styles on the server. Use the "Accept:" header to specify format or append an extension to the endpoint (example "/styles.xml" for XML)
+      produces:
+        - text/html
+        - application/json
+        - application/xml
+      responses:
+        200:
+          description: OK
+          schema:
+            $ref: "#/definitions/StyleList"
+          examples:
+            application/json: '
+            {
+                "styles": {
+                    "style": [
+                        {
+                            "href": "http://localhost:8080/geoserver/rest/styles/burg.json",
+                            "name": "burg"
+                        },
+                        {
+                            "href": "http://localhost:8080/geoserver/rest/styles/capitals.json",
+                            "name": "capitals"
+                        }
+                    ]
+                }
+            }
+            '
+            application/xml: '
+              <styles>
+                  <style>
+                      <name>burg</name>
+                      <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate" href="http://localhost:8080/geoserver/rest/styles/burg.xml" type="application/xml"/>
+                  </style>
+                  <style>
+                      <name>capitals</name>
+                      <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="alternate" href="http://localhost:8080/geoserver/rest/styles/capitals.xml" type="application/xml"/>
+                  </style>    
+              </styles>'
+        401:
+          description: Unauthorized
+```
 
 **Swagger Implementation**
 
