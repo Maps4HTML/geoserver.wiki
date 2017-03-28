@@ -291,7 +291,7 @@ Pros:
 Cons:
 - Is swagger stable enough for GeoServer (will it be around in five years)
 
-***Examples of Swagger***
+### Examples of Swagger
 
 * **See the /styles endpoint, written in Swagger, committed to the rest-api-refresh branch:** [styles.yaml](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/api/source/styles.yaml)
 
@@ -346,7 +346,7 @@ References:
 
   * https://www.mapbox.com/api-documentation/#datasets
 
-## REST API Example Update
+### REST API Example Update
 
 Here is an example of updating a REST API example so we have multiple examples for each endpoint: [styles.rst](https://github.com/geoserver/geoserver/blob/rest-api-refresh/doc/en/user/source/rest/examples/styles.rst).
 
