@@ -442,47 +442,6 @@ Here is what that looks like:
 
 **Location**: Swagger API documentation lives in `/doc/en/src/main/resources/api`.
 
-**Build**: Use the new `pom.xml` in `/doc/en` to execute `mvn clean process-resources`, which will build only the swagger docs without also building the sphinx docs. 
-
-This goal runs swagger-codegen-maven-plugin to generate an html output using a default template. See [swagger-codegen](https://github.com/swagger-api/swagger-codegen) and [swagger-codegen-maven-plugin](https://github.com/swagger-api/swagger-codegen/tree/master/modules/swagger-codegen-maven-plugin). The default templates can be customized or replaced completely, and custom swagger-codegen generators can be written to change how we render the parsed swagger document.
-
-**Output**: The generated API docs are built to `/doc/en/target/api`
-
-**How to document an endpoint**:
-
-The parent swagger file is `/doc/en/target/api/api.yaml`, and this file can reference components and definitions provided in other files.
-
-For example, to add a new endpoint for `/workspaces`, you could add:
-
-```yaml
-# api.yaml
-# ...
-paths:
-  # ...
-  /workspaces:
-    $ref: "./workspaces/workspaces.yaml#/paths/Workspaces"
-  /workspaces/{workspaceName}:
-    $ref: "./workspaces/workspaces.yaml#/paths/WorkspacesByName"
-```
-
-In this ref, the part before the `#` refers to a relative file path, and the part after the `#` refers to a definition inside the file. The above would expect a file at `/doc/en/target/api/workspaces/workspaces.yaml` that contains at least the following:
-
-```
-paths:
-  Workspaces:
-    # ... 
-    # e.g., get: ...  
-  WorkspacesByName
-    # ...
-    # e.g., get: ...
-```
-
-**Note** that the way you choose to structure the referenced yaml file is up to you. (The 'paths' lookup could be something else, or it could be left out, in which case the $ref would be `"./workspaces/workspaces.yaml#Workspaces`.)
-
-These yaml files can also reference further yaml files if it's necessary to break things up further. In general, you can break out definitions for anything in the spec that allows a $ref value.
-
-See the existing /styles endpoints for reference.
-
 **Reference**
 
 [Swagger Specification](http://swagger.io/specification/)
