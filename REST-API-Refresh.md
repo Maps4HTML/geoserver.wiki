@@ -64,7 +64,7 @@ Create gs-rest-ng:
 
 ***
 
-# Set up Tests prior to Migration
+# Set up Tests
 
 Test cases should remain unchanged to verify no regressions
   
@@ -73,7 +73,23 @@ Test cases should remain unchanged to verify no regressions
 Serialization / Deserialization test
    
 * IMPORTANT: For each endpoint - ensure that one deserialize/serialize test case is in place prior to migrating
-* This captures 90% of any XStream issues
+* This captures 90% of any XStream issues - GET an XML document, PUT it back, verify it is unchanged
+
+```
+@Test
+public void testRoundTripCoverageStoreXML() throws Exception {
+    CoverageInfo before = getCatalog().getCoverageByName(getLayerId(MockData.TASMANIA_BM));
+
+    // get and re-write, does not go boom
+    String xml = getAsString( "/rest/workspaces/wcs/coveragestores/BlueMarble.xml");
+    MockHttpServletResponse response = putAsServletResponse("/rest/workspaces/wcs/coveragestores/BlueMarble.xml", xml, "text/xml");
+    assertEquals(200, response.getStatus());
+
+    // check nothing actually changed
+    CoverageInfo after = getCatalog().getCoverageByName(getLayerId(MockData.TASMANIA_BM));
+    assertEquals(before, after);
+}
+```
 
 # Migration Approach and Notes
 
