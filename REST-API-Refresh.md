@@ -34,11 +34,33 @@ Create gs-rest-ng:
 
 ### Monday
 
-* Migrate core functionality
+* Migrate workspaces
+* Migrate coveragestores
+* Migrate datastores
+* Migrate wmsstores / wmslayers
+* Migrate layergroup
 * [x] Setup documentation build
-* 
 
 ### Tuesday
+
+* Migrate workspaces
+* Migrate coveragestores
+* Migrate datastores
+* Migrate wmsstores / wmslayers
+* Migrate layergroup
+
+### Wednesday
+
+* TBD
+
+### Thursday
+
+* TBD
+
+### Friday
+
+* TBD
+* Documentation Wrapup
 
 ***
 
