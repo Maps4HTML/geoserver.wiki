@@ -67,6 +67,7 @@ Create gs-rest-ng:
   * Remove gs-rest and gs-restconfig
   * Rename "restng" endpoint to "rest" (Using the RestBaseController.ROOT_PATH)
   * Run gsconfig and geoserver-manager integration tests against the new REST API
+  * Ensure constructor for each class extending CatalogController is annotated with `@Qualifier("catalog")`
   
 
 
