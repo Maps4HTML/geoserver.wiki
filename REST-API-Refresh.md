@@ -59,6 +59,11 @@ Create gs-rest-ng:
 
 * TBD
 * Documentation Wrapup
+* Code Wrapup:
+  * Re-enable disabled tests (Core UI module, ...)
+  * Determine restconfig catalog package (catalog.rest vs rest.catalog - tests use one, implementation uses the other)
+  * Combine multiple paths in all controllers (See StyleController for an example)
+
 
 ***
 
