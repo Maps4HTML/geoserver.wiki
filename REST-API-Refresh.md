@@ -63,6 +63,11 @@ Create gs-rest-ng:
   * Re-enable disabled tests (Core UI module, ...)
   * Determine restconfig catalog package (catalog.rest vs rest.catalog - tests use one, implementation uses the other)
   * Combine multiple paths in all controllers (See StyleController for an example)
+  * Make PathVariable names consistent (e.g `{workspace}` or `{workspaceName}`)
+  * Remove gs-rest and gs-restconfig
+  * Rename "restng" endpoint to "rest" (Using the RestBaseController.ROOT_PATH)
+  * Run gsconfig and geoserver-manager integration tests against the new REST API
+  
 
 
 ***
