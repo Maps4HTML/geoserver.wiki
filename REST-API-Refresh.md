@@ -68,8 +68,8 @@ Create gs-rest-ng:
   * Rename "restng" endpoint to "rest" (Using the RestBaseController.ROOT_PATH)
   * Run gsconfig and geoserver-manager integration tests against the new REST API
   * Ensure constructor for each class extending CatalogController is annotated with `@Qualifier("catalog")`
-  
-
+  * Add license headers to all files
+  * Use consistent method names, e.g. "workspaceGet"
 
 ***
 
