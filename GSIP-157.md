@@ -53,11 +53,11 @@ As a consequence of these API changes, the following updated have been made to a
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: 
 * Christian Mueller: 
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
