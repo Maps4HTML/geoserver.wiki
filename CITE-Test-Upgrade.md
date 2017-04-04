@@ -30,3 +30,7 @@ Rough planning:
 * Reference Implementation 
 
   * Maybe stand up a reference server for OGC to use (if OSGeo or OGC provide hardware) with one test per workspace/virtual service?
+
+# Resource Planning
+
+* [[CITE Sprint]] - foss4gna activity to get developers set up to run cite tests locally
