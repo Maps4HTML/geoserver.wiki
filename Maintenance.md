@@ -8,11 +8,12 @@ Inspiration:
 * [[UI improvements]] - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
 
 Technical Debt:
-* [[CITE Test Upgrade]]
+
 * [[Consistent Event Notification]]
 
 ## GeoServer 2.12
 
+* [[CITE Test Upgrade]] - fork cite engine now that it is in github and work on certification
 * [[REST API Refresh]] - migrate to spring mvc, focus of [2017 code sprint](https://wiki.osgeo.org/wiki/Java_2017_Code_Sprint)
 
 ## GeoServer 2.9
