@@ -33,4 +33,4 @@ Rough planning:
 
 # Resource Planning
 
-* [[CITE Sprint]] - foss4gna activity to get developers set up to run cite tests locally
+* [[FOSS4G NA 2014 CITE Sprint]] - foss4gna activity to get developers set up to run cite tests locally
