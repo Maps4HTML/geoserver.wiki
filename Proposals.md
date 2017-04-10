@@ -8,7 +8,6 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
-* [GSIP 157 - Track modified properties in CatalogPostModifyEvent](GSIP-157)
 * [GSIP 158 - NetCDF Output Support for Variable Attributes and Extra Variables](GSIP-158)
 
 Active Proposals
@@ -17,7 +16,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* no proposals are currently active
+* [GSIP 157 - Track modified properties in CatalogPostModifyEvent](GSIP-157)
 
 Completed Proposals
 ===================
