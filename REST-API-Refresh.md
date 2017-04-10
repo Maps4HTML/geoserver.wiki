@@ -61,15 +61,21 @@ Create gs-rest-ng:
 * Documentation Wrapup
 * Code Wrapup:
   * Re-enable disabled tests (Core UI module, ...)
-  * Determine restconfig catalog package (catalog.rest vs rest.catalog - tests use one, implementation uses the other)
+  * Remove gs-rest and gs-restconfig
+  * Rename "restng" endpoint to "rest" (Using the RestBaseController.ROOT_PATH)
+  * Ensure constructor for each class extending CatalogController is annotated with `@Qualifier("catalog")`
+
+### Post-sprint
+
+* Code Wrapup:
+  * Change restconfig catalog package to rest.catalog for consistency 
   * Combine multiple paths in all controllers (See StyleController for an example)
   * Make PathVariable names consistent (e.g `{workspace}` or `{workspaceName}`)
   * Remove gs-rest and gs-restconfig
-  * Rename "restng" endpoint to "rest" (Using the RestBaseController.ROOT_PATH)
   * Run gsconfig and geoserver-manager integration tests against the new REST API
-  * Ensure constructor for each class extending CatalogController is annotated with `@Qualifier("catalog")`
   * Add license headers to all files
   * Use consistent method names, e.g. "workspaceGet"
+
 
 ***
 
