@@ -16,13 +16,17 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* [GSIP 157 - Track modified properties in CatalogPostModifyEvent](GSIP-157)
+* No currently active proposals
 
 Completed Proposals
 ===================
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.12
+
+* [GSIP 157 - Track modified properties in CatalogPostModifyEvent](GSIP-157)
 
 GeoServer 2.11
 
