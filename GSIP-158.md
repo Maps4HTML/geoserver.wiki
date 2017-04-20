@@ -47,14 +47,12 @@ Draft of proposed interface:
 
 ### Implementation
 
-The proposed approach is to pass a NetCDF/GRIB source URL from GeoTools to GeoServer gs-netcdf-out and have `NetCDFOutputManager` do all the work.
+The proposed approach is to pass a NetCDF/GRIB source URL from GeoTools to GeoServer gs-netcdf-out in a coverage property and have `NetCDFOutputManager` do all the work.
 
 Proposed changes:
 
-* Addition of a coverage property `SourceUrl` for GeoTools NetCDF and ImageMosaic readers; this property can be discovered by `NetCDFOutputManager` in GeoServer gs-netcdf-out
-    * [Draft implementation](https://github.com/bencaradocdavies/geotools/compare/master...coverage-source-url)
+* Addition of a coverage property `SourceUrl` for NetCDF and ImageMosaic readers that can be discovered by `NetCDFOutputManager` in GeoServer gs-netcdf-out. The property is a URL for the source of the coverage.
 * Implementation of the user interface and settings serialisation in GeoServer gs-netcdf-out
-    * [Draft implementation](https://github.com/bencaradocdavies/geoserver/compare/master...netcdf-output)
 * Implementation of the new variable attribute and extra variable functionality in `NetCDFOutputManager` in GeoServer gs-netcdf-out
 
 ### Backwards Compatibility
@@ -81,7 +79,7 @@ Project Steering Committee:
 ## Links
 
 * [Discussion on geoserver-devel mailing list](http://osgeo-org.1560.x6.nabble.com/GSIP-158-NetCDF-Output-Support-for-Variable-Attributes-and-Extra-Variables-td5314170.html)
-* [Draft implementation of GeoTools support for `SourceUrl`](https://github.com/bencaradocdavies/geotools/compare/coverage-source-url%5E...coverage-source-url)
-* [Draft implementation of GeoServer user interface and settings serialisation](https://github.com/bencaradocdavies/geoserver/compare/master...netcdf-output)
+* Draft implementation: [[GEOT-5709] Support coverage property SourceUrl](https://github.com/bencaradocdavies/geotools/compare/coverage-source-url%5E...coverage-source-url)
+* Draft implementation: [[GEOS-8099] GSIP 158 - NetCDF output support for variable attributes and extra variables](https://github.com/bencaradocdavies/geoserver/compare/netcdf-output%5E...netcdf-output)
 * Jira: [[GEOT-5709] Support coverage property SourceUrl](https://osgeo-org.atlassian.net/browse/GEOT-5709)
 * Jira: [[GEOS-8099] GSIP 158 - NetCDF output support for variable attributes and extra variables](https://osgeo-org.atlassian.net/browse/GEOS-8099)
