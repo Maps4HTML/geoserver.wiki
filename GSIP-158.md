@@ -81,7 +81,7 @@ Project Steering Committee:
 ## Links
 
 * [Discussion on geoserver-devel mailing list](http://osgeo-org.1560.x6.nabble.com/GSIP-158-NetCDF-Output-Support-for-Variable-Attributes-and-Extra-Variables-td5314170.html)
-* [Draft implementation of GeoTools support for `SourceUrl`](https://github.com/bencaradocdavies/geotools/compare/master...coverage-source-url)
+* [Draft implementation of GeoTools support for `SourceUrl`](https://github.com/bencaradocdavies/geotools/compare/coverage-source-url%5E...coverage-source-url)
 * [Draft implementation of GeoServer user interface and settings serialisation](https://github.com/bencaradocdavies/geoserver/compare/master...netcdf-output)
-* [[GEOT-5709] Support coverage property SourceUrl](https://osgeo-org.atlassian.net/browse/GEOT-5709)
-* [[GEOS-8099] GSIP 158 - NetCDF output support for variable attributes and extra variables](https://osgeo-org.atlassian.net/browse/GEOS-8099)
+* Jira: [[GEOT-5709] Support coverage property SourceUrl](https://osgeo-org.atlassian.net/browse/GEOT-5709)
+* Jira: [[GEOS-8099] GSIP 158 - NetCDF output support for variable attributes and extra variables](https://osgeo-org.atlassian.net/browse/GEOS-8099)
