@@ -1,4 +1,4 @@
-# GSIP 158 - NetCDF Output Support for Variable Attributes and Extra Variables
+# GSIP 158 - NetCDF output support for variable attributes and extra variables
 
 ## Overview
 
