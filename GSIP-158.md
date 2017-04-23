@@ -32,7 +32,7 @@ For NetCDF output add:
 
 1. An option to allow all attributes to be copied from the source NetCDF/GRIB variable to the target variable.
 1. Support for manual configuration of variable attributes, much like the current support for setting global attributes.
-1. Support for configuration of extra variables which are copied from the NetCDF/GRIB source to the output; initially only scalar variables will be supported. Extra variables are expanded over "higher" dimensions, that is, values copied from one scalar per ImageMosaic granule are assembled into a multidimensional variable over, for example, time and elevation.
+1. Support for configuration of extra variables which are copied from the NetCDF/GRIB source to the output; initially only scalar variables will be supported. Extra variables can be expanded over "higher" dimensions, that is, values copied from one scalar per ImageMosaic granule are assembled into a multidimensional variable over, for example, time and elevation.
 
 ### User interface changes
 
@@ -40,7 +40,7 @@ Current interface:
 
 [[gsip-158-netcdf-output-settings-current.png]]
 
-Draft of proposed interface:
+Proposed interface:
 
 [[gsip-158-netcdf-output-settings-proposed.png]]
 
