@@ -89,7 +89,9 @@ Proposed changes:
 
 ### Backwards Compatibility
 
-The proposed implementation is designed to preserve existing functionality and behaviour. Configuration files that lack the new settings will continue to work as before.
+The proposed implementation is designed to preserve existing functionality and behaviour.
+* Configuration files that lack the new settings will continue to work as before.
+* *Variable Attributes* and *Global Attributes* defined in users settings to have integer values are written as NetCDF `int` and those with double precision values are written as NetCDF `double`. All other values are written as strings. This is a change from the current behaviour, which is to write all values as strings.
 
 ## Feedback
 
