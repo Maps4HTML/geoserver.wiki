@@ -95,7 +95,7 @@ The proposed implementation is designed to preserve existing functionality and b
 
 ## Feedback
 
-* Would it be clearer if the *Extra Variables* section was called *Extra Scalar Variables Copied from NetCDF/GRIB Source*?
+* (Proposer asks): Would it be clearer if the *Extra Variables* section was called *Extra Scalar Variables Copied from NetCDF/GRIB Source*?
 
 ## Voting
 
