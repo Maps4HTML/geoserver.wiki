@@ -40,7 +40,7 @@ For NetCDF output add:
 
 [[gsip-158-netcdf-output-settings-current.png]]
 
-#### Proposed interface (from user manual)
+#### Proposed interface and user manual section
 
 NetCDF output settings can be configured for each raster layer.
 
