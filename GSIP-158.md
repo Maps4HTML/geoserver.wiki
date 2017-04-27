@@ -95,7 +95,7 @@ The proposed implementation is designed to preserve existing functionality and b
 
 ## Feedback
 
-* (Proposer asks): Would it be clearer if the *Extra Variables* section was called *Extra Scalar Variables Copied from NetCDF/GRIB Source*?
+* Proposer notes: the *Extra Variables* section of the user interface will be renamed *Scalar Variables Copied from NetCDF/GRIB Source* and moved after the *Global Attributes* section.
 
 ## Voting
 
