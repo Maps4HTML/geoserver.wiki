@@ -102,7 +102,7 @@ The proposed implementation is designed to preserve existing functionality and b
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: +0
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: +0
 * Christian Mueller: 
