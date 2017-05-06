@@ -8,7 +8,6 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
-* [GSIP 158 - NetCDF output support for variable attributes and extra variables](GSIP-158)
 
 Active Proposals
 ================
@@ -26,6 +25,7 @@ public release.
 
 GeoServer 2.12
 
+* [GSIP 158 - NetCDF output support for variable attributes and extra variables](GSIP-158)
 * [GSIP 157 - Track modified properties in CatalogPostModifyEvent](GSIP-157)
 
 GeoServer 2.11
