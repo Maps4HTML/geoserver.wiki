@@ -13,8 +13,8 @@ This proposal is for GeoServer 2.12-beta.
 ### State
 
 * [ ] Under Discussion
-* [x] In Progress
-* [ ] Completed
+* [ ] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
