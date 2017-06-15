@@ -1,12 +1,10 @@
-# DRAFT GSIP
-
-# GSIP XXXX - GeoWebCache data security API
+# GSIP 159 - GeoWebCache data security API
 
 ## Overview
 
 Add an extension point to GeoWebCache allowing for a security check based on the layer and extent of the tile.  Add an implementation of this extension point to GeoServer's GWC integration.
 
-API changes will primarily be upstream in GeoWebCache but as it does not presently have a formal proposal system and the most active GWC developers are also GeoServer developers, this proposal will be handled as a GSIP.
+API changes will primarily be upstream in GeoWebCache but as it does not presently have a formal proposal system, the most active GWC developers are also GeoServer developers, and this has security implications for GeoServer, this proposal will be handled as a GSIP.
 
 ### Proposed By
 
@@ -18,7 +16,7 @@ This proposal is for GeoServer 2.12 and GeoWebCache 1.12.
 
 ### State
 
-* [ ] Under Discussion
+* [X] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
@@ -86,7 +84,7 @@ Project Steering Committee:
 * Ian Turton: 
 * Jody Garnett: 
 * Jukka Rahkonen: 
-* Kevin Smith: 
+* Kevin Smith:
 * Simone Giannecchini: 
 
 ## Links
