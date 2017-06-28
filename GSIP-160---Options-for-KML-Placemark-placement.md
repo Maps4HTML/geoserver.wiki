@@ -6,7 +6,7 @@ The subject of this proposal is the addition of options for KML encoding to cont
 
 ### Proposed By
 
-[jdeolive]
+Justin Deoliveira
 
 ### Assigned to Release
 
