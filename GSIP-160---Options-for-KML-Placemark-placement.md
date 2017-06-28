@@ -30,6 +30,8 @@ Currently in KML output placemark icons are placed simply by using the centroid 
 
 ## Proposal
 
+The current patch can be found [here](https://github.com/geoserver/geoserver/compare/master...jdeolive:kml-centroids).
+
 The proposal is to add a new format option for kml called "kmcentroid" that would allow for controlling how the "centroid" is computed. This new option would allow for the following:
 
 1. To use a sampling approach to finding a central point of the geometry rather than just the centroid. This is the same approach that the image renderer uses when placing labels and graphics to solve similar issues. This addresses problem 1 above. 
@@ -71,4 +73,5 @@ Project Steering Committee:
 
 ## Links
 
+[Git Branch](https://github.com/jdeolive/geoserver/tree/kml-centroids)
 [JIRA](https://osgeo-org.atlassian.net/browse/GEOS-8033)
