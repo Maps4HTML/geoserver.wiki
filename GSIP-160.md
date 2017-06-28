@@ -73,5 +73,5 @@ Project Steering Committee:
 
 ## Links
 
-[Git Branch](https://github.com/jdeolive/geoserver/tree/kml-centroids)
-[JIRA](https://osgeo-org.atlassian.net/browse/GEOS-8033)
+* [Git Branch](https://github.com/jdeolive/geoserver/tree/kml-centroids)
+* [JIRA](https://osgeo-org.atlassian.net/browse/GEOS-8033)
