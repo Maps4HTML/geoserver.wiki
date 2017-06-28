@@ -44,7 +44,7 @@ Which specifies that the centroid must be contained by the geometry, to use 10 s
 
 An alternative syntax would be to use additional top level format options for the parameters. Such as:
 
-   &format_options=kmcentroid_contain:true;kmcentroid_samples:10;kmcentroid_clip:true
+    &format_options=kmcentroid_contain:true;kmcentroid_samples:10;kmcentroid_clip:true
 
 If there is a consensus that the second syntax is better I'll happily change it.
 
