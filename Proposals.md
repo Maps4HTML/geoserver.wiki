@@ -9,6 +9,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 * [GSIP 159 - GeoWebCache data security API](GSIP-159)
+* [GSIP-160 - Options for KML Placemark placement](GSIP-160)
 
 Active Proposals
 ================
