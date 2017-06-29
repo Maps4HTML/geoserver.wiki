@@ -38,17 +38,11 @@ The proposal is to add a new format option for kml called "kmcentroid" that woul
 
 2. To clip the geometry with the viewport before calculating the centroid. Again something the image renderer does and a solution to problem 2 above. 
 
-The syntax of the new option would introduce another level of key value pairs to specify which options to turn on, and in the case of the sampling to which degree to sample. The following is an example:
-
-    &format_options=kmcentroid:contain@true,samples@10,clip@true
-
-Which specifies that the centroid must be contained by the geometry, to use 10 samples to derive it, and also to clip the geometry before choosing the point. 
-
-An alternative syntax would be to use additional top level format options for the parameters. Such as:
+The syntax of the new options would introduce three new top level format options keys. 
 
     &format_options=kmcentroid_contain:true;kmcentroid_samples:10;kmcentroid_clip:true
 
-If there is a consensus that the second syntax is better I'll happily change it.
+Which specifies that the centroid must be contained by the geometry, to use 10 samples to derive it, and also to clip the geometry before choosing the point. 
 
 ### Backwards Compatibility
 
