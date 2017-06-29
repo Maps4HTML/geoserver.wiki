@@ -14,8 +14,8 @@ This proposal is for GeoServer 2.12
 
 ### State
 
-* [X] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -30,7 +30,7 @@ Currently in KML output placemark icons are placed simply by using the centroid 
 
 ## Proposal
 
-The current patch can be found [here](https://github.com/geoserver/geoserver/compare/master...jdeolive:kml-centroids).
+The current patch can be found [here](https://github.com/geoserver/geoserver/pull/2443).
 
 The proposal is to add a new format option for kml called "kmcentroid" that would allow for controlling how the "centroid" is computed. This new option would allow for the following:
 
@@ -46,7 +46,10 @@ Which specifies that the centroid must be contained by the geometry, to use 10 s
 
 ### Backwards Compatibility
 
-This proposal is 100% additive, no default behaviour will be changed. 
+This proposal changes the default behaviour of the centroid generation as follows:
+
+- Uses the clip option described above
+- Used the contain option as described above with a default sample number of 5
 
 ## Discussion
 
@@ -67,5 +70,5 @@ Project Steering Committee:
 
 ## Links
 
-* [Git Branch](https://github.com/jdeolive/geoserver/tree/kml-centroids)
+* [Pull Request](https://github.com/geoserver/geoserver/pull/2443)
 * [JIRA](https://osgeo-org.atlassian.net/browse/GEOS-8033)
