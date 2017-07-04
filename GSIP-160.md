@@ -58,11 +58,11 @@ This proposal changes the default behaviour of the centroid generation as follow
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: +0
 * Christian Mueller: 
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith:
