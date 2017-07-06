@@ -1,14 +1,16 @@
 # GSIP 161 - Style Based Layer Groups
 
 ## Overview
-Extend the LayerGroup model to enable defining LayerGroups by referencing SLD, YSLD or MapBox style using NamedLayers.  This functionality "exists" currently when making WMS requests and referencing external styles using SLD.  This GSIP proposes to promote this capability to "1st class citizenship" by adding a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
+
+Extend the LayerGroup model to enable defining LayerGroups by referencing a style which uses one or more NamedLayers. This functionality "exists" currently when making WMS requests and referencing external styles using the SLD parameter. This GSIP proposes to promote this capability to "1st class citizenship" by adding a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
+
 ### Proposed By
 
-Torben Barsballe - David Vick
+Torben Barsballe, David Vick
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.13-beta.
+This proposal is for GeoServer 2.12-beta.
 
 ### State
 
@@ -19,11 +21,17 @@ This proposal is for GeoServer 2.13-beta.
 * [ ] Deferred
 
 ### Motivation
-The ability to reference multiple layers from a single SLD within GeoServer using NamedLayers, while currently supported by using an external style in your WMS request, by tying this functionality into the GeoServer layers handling, makes it more accessible and allows us to reference additional layers within such an SLD.  Additionally, this feature would bring to GeoServer what is already available with the "Sources" property of a MapBox style thereby making GeoServer's implementation of MapBox Style more complete.
+
+SLD provides the ability to reference multiple layers from a single GeoServer using NamedLayers. While this is currently supported in GeoServer by using an external style in your WMS request, tying this functionality into the GeoServer WMS layer handling makes it more accessible, and allows us to reference additional layers in the WMS request alongside those referenced by such an SLD. 
+
+Additionally, this feature would provide an avenue for supporting the "sources" property of a MapBox style, thereby making GeoServer's MapBox Style extension more complete.
+
 ## Proposal
+
 * Add a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
 * Make the necessary changes to GeoServer WMS to support this new collection of layers.
 * Add support for this new functionality to the GeoServer style editor
+
 ### Backwards Compatibility
 
 ## Feedback
