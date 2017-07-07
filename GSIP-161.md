@@ -30,29 +30,30 @@ Additionally, this feature would provide an avenue for supporting the "sources" 
 
 1. Add a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
 
-Create a new class extending PublishedInfo, called "StyleGroupInfo". The implementation will be similar to LayerGroupInfo in most respects, except that it will have not contents (layers or styles), and instances will not be stored as catalog objects (similar to LegendInfo). Instead, this class will act as a marker, indicating that the contained layers will be provided by the associated style.
-This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
-Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
+   1.1. Create a new class extending PublishedInfo, called "StyleGroupInfo". The implementation will be similar to 
+LayerGroupInfo in most respects, except that it will have not contents (layers or styles), and instances will not be stored as catalog objects (similar to LegendInfo). Instead, this class will act as a marker, indicating that the contained layers will be provided by the associated style.
+      This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
+      Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
 
-Any number of Style Groups are permissible in a layer group.
+      Any number of Style Groups are permissible in a layer group.
 
-Add support for this new PublishedInfo to the `layergroups` REST API endpoint, e.g.
+   1.2. Add support for this new PublishedInfo to the `layergroups` REST API endpoint, e.g.
 
-PUT
+      PUT
 
-    <layerGroup>
-      <name>nyc</name>
-      <layers>
-        <styleGroup></styleGroup>
-        <layer>parks</layer>
-      </layers>
-      <styles>
-        <style>roads_style</style>
-        <style>polygon</style>
-      </styles>
-    </layerGroup>
+          <layerGroup>
+            <name>nyc</name>
+            <layers>
+              <styleGroup></styleGroup>
+              <layer>parks</layer>
+            </layers>
+            <styles>
+              <style>roads_style</style>
+              <style>polygon</style>
+            </styles>
+          </layerGroup>
 
-Add support for this new PublishedInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons. Rather than bringing up a dialog, this button will just add a style group to the layers list. The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
+   1.3. Add support for this new PublishedInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons. Rather than bringing up a dialog, this button will just add a style group to the layers list. The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
 
 2. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
