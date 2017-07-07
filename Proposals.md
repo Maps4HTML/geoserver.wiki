@@ -11,6 +11,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 159 - GeoWebCache data security API](GSIP-159)
 * [GSIP-160 - Options for KML Placemark placement](GSIP-160)
 * [GSIP-161 - Style Based Layer Groups](GSIP-161)
+* [GSIP-162 - WMTS cascading](GSIP-162)
 
 Active Proposals
 ================
