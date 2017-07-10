@@ -61,6 +61,8 @@ LayerGroupInfo in most respects, except that it will have not contents (layers o
 
 ### Backwards Compatibility
 
+This change is additive-only, so there should be no backwards compatibility concerns. 
+
 ## Feedback
 
 ## Voting
