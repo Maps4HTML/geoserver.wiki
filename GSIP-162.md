@@ -200,7 +200,7 @@ wms layers in a given store (to be checked).
 
 ### Missing features
 
-* `getFeatureInfo` not implemented
+* `getFeatureInfo` not implemented (the WMS GetCapabilities will return `queryable="0"` for all WMTS layers)
 
 ### Backwards Compatibility
 
