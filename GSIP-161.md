@@ -59,6 +59,8 @@ LayerGroupInfo in most respects, except that it will have not contents (layers o
 
 3. Add support for this new functionality to the GeoServer style editor
 
+   Add a "Style Group" option to the select preview layer dialog, which uses the WMS external SLD parameter to preview a style defining multiple named layers. This is technically entirely independent of the work necessary to add "Style Group" support, but will allow previewing styles as if they were being used as a StyleGroup or an external style.
+
 ### Backwards Compatibility
 
 This change is additive-only, so there should be no backwards compatibility concerns. 
