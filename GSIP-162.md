@@ -144,6 +144,21 @@ custom page to configure the WMTS store.
 Icons to identify a WMTS store, layer and type have been copied from
 the WMS ones.
 
+#### Add a new store
+![New store](http://demo.geo-solutions.it/share/etj/wiki/wmts_new_data_source.png)
+
+#### Edit a WMTS store
+![Edit store](http://demo.geo-solutions.it/share/etj/wiki/wmts_store_edit.png)
+
+#### Stores list
+![Store list](http://demo.geo-solutions.it/share/etj/wiki/wmts_store_list.png)
+
+#### Create layer: choose store
+![Choose store for layer](http://demo.geo-solutions.it/share/etj/wiki/wmts_new_layer.png)
+
+#### Publish WMTS layer
+![Publish layer](http://demo.geo-solutions.it/share/etj/wiki/wmts_layer_choose.png)
+
 ### WMTS module
 
 Cascading has been implemented by using the GeoTools tile-client, and in
