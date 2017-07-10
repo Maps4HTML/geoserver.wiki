@@ -27,6 +27,7 @@ This proposal is for GeoServer 2.12-beta.
 WMTS cascading allows for proxying a remote WMTS server and merging the results with locally rendered data. This can be useful for a number of reasons:
 
 * printing
+* reprojecting
 * watermarking and decoration in general
 * proxying a secured remote WMTS into an intranet available server
 
@@ -53,8 +54,7 @@ and `WMTSLayerInfo`.
 connection such as the capabilities link, and could contain other
 information such as authentication credentials and http timeout.
 A couple of attributes, "HTTP header name" and "HTTP header value", have been added
-since an initial use case required a special authentication using HTTP headers; this 
-can be made more generic by replacing these two fields with a `Map<String,String>`.
+since an initial use case required a special authentication using HTTP headers.
 
 `WMTSLayerInfo`, which extends `ResourceInfo` contains the layer name
 and eventually will be be place to host eventual vendor parameter to be
