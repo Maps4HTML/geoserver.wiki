@@ -22,7 +22,9 @@ This proposal is for GeoServer 2.12-beta.
 
 ### Motivation
 
-SLD provides the ability to reference multiple layers from a single GeoServer using NamedLayers. While this is currently supported in GeoServer by using an external style in your WMS request, tying this functionality into the GeoServer WMS layer handling makes it more accessible, and allows us to reference additional layers in the WMS request alongside those referenced by such an SLD.
+SLD provides the ability to reference multiple layers from a single GeoServer using NamedLayers. This is currently supported by GetMap in GeoServer (using an external style URL in your GetMap request).
+
+This proposal makes this multi-layer SLD functionality accessible to a wider range of users through a modification to the GeoServer layer and layer group data model. 
 
 ## Proposal
 
@@ -60,13 +62,13 @@ Add a new type of LayerGroup entry that uses a style to define the layers includ
 
 4. Create a new class extending PublishedInfo, called "StyleGroupInfo", which to be used as a member of a LayerGroupInfo.
     
-   * This class will act as a marker, indicating that the contained layers will be provided by the associated style.
-   * Instances of StyleGroupInfo will not be stored as catalog objects (similar to LegendInfo). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group.
-   * If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
-   * Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
-   * Any number of Style Groups are permissible in a layer group.
+   * This class will act as a marker, indicating that the contained layers will be defined by the associated style.
+   * Instances of StyleGroupInfo will not be stored as catalog objects (similar to how LegendInfo is handled). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group.
+   * In a LayerGroup, if no style is associated with an instance of StyleGroupInfo, then will not contribute any layers to the LayerGroup (it will be in effect empty).
+   * Because all configuration is defined by the associated style, only a single instance of StyleGroupInfo is required (as a placeholder or marker instance it can be shared among all layer groups).
+   * Any number of StyleGroupInfo can be included in a layer group.
 
-   The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
+   The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to a nested LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
 
 4. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
@@ -110,8 +112,6 @@ Project Steering Committee:
 * [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2016-05-12-tt5142734.html)
 
 ## Use of NamedLayers in SLD
-
-*(This represents existing functionality, which this GSIP is based on)*
 
 The following StyleLayerDescriptor document defines styling for an entire map, we do not generally use SLD in this fashion in the GeoServer codebase - but the functionality is supported by the WMS GetMap operations.
 
