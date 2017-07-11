@@ -143,6 +143,8 @@ Project Steering Committee:
 
 ## Use of Multi-Layered SLD Files in GeoServer
 
+*(This represents existing functionality, which this GSIP is based on)*
+
 The following StyleLayerDescriptor document defines styling for an entire map, we do not generally use SLD in this fashion in the GeoServer codebase - but the functionality is supported by the WMS GetMap operations.
 
 ```
