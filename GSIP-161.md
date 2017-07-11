@@ -36,7 +36,7 @@ Additionally, this feature would provide an avenue for supporting the "sources" 
 
       Any number of Style Groups are permissible in a layer group.
 
-      The actual implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will note have contents (layers or styles).
+      The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
       
       
 
