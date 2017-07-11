@@ -46,10 +46,7 @@ Which specifies that the centroid must be contained by the geometry, to use 10 s
 
 ### Backwards Compatibility
 
-This proposal changes the default behaviour of the centroid generation as follows:
-
-- Uses the clip option described above
-- Used the contain option as described above with a default sample number of 5
+This change doesn't change any default behaviour and is purely additive so shouldn't have any backwards compatibility issues. 
 
 ## Discussion
 
