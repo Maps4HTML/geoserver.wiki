@@ -63,11 +63,13 @@ Additionally, this feature would provide an avenue for supporting the "sources" 
 2. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
     2.1 Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter. Current code is shown below. 
+    
     // ok, parse the styles parameter in isolation
     if (styleNameList.size() > 0) {
         List<Style> parseStyles = parseStyles(styleNameList);
         getMap.setStyles(parseStyles);
      }
+
         After getting the list of styles add a method to process the styles creating *LayerGroupInfo* objects for styles containing multiple NamedLayers and *LayerInfo* objects for single NamedLayers.  These objects can then
         be appended to the existing *requestedLayerInfos* list thereby adding the style defined layers to the map.
 
