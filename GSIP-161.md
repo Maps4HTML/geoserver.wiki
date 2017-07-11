@@ -22,25 +22,21 @@ This proposal is for GeoServer 2.12-beta.
 
 ### Motivation
 
-SLD provides the ability to reference multiple layers from a single GeoServer using NamedLayers. While this is currently supported in GeoServer by using an external style in your WMS request, tying this functionality into the GeoServer WMS layer handling makes it more accessible, and allows us to reference additional layers in the WMS request alongside those referenced by such an SLD. 
-
-Additionally, this feature would provide an avenue for supporting the "sources" property of a MapBox style, thereby making GeoServer's MapBox Style extension more complete.
+SLD provides the ability to reference multiple layers from a single GeoServer using NamedLayers. While this is currently supported in GeoServer by using an external style in your WMS request, tying this functionality into the GeoServer WMS layer handling makes it more accessible, and allows us to reference additional layers in the WMS request alongside those referenced by such an SLD.
 
 ## Proposal
 
-1. Add a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
+1. Add a new type of LayerGroup entry that uses a style to define the layers included.
 
-   1.1. Create a new class extending PublishedInfo, called "StyleGroupInfo", which is intended to be a member of a LayerGroupInfo. This class will act as a marker, indicating that the contained layers will be provided by the associated style. Instances of StyleGroupInfo will not be stored as catalog objects (similar to LegendInfo). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
+   1. Create a new class extending PublishedInfo, called "StyleGroupInfo", which is intended to be a member of a LayerGroupInfo. This class will act as a marker, indicating that the contained layers will be provided by the associated style. Instances of StyleGroupInfo will not be stored as catalog objects (similar to LegendInfo). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
  
       Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
 
       Any number of Style Groups are permissible in a layer group.
 
       The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
-      
-      
 
-   1.2. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
+   2. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
 
       PUT
 
@@ -56,21 +52,25 @@ Additionally, this feature would provide an avenue for supporting the "sources" 
             </styles>
           </layerGroup>
 
-   1.3. Add support for StyleGroupInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons. Rather than bringing up a dialog, this button will just add a style group to the layers list. The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
+   1.3. Add support for StyleGroupInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons.
+        
+        Rather than bringing up a dialog, this button will just add a style group to the layers list. The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
 
-      Also add an (i) informational popup describing what a StyleGroupInfo is and how it works.
+        Also add an (i) informational popup describing what a StyleGroupInfo is and how it works.
 
 2. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
-    2.1 Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter. Current code is shown below. 
-    
+   2.1 Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter. Current code is shown below. 
+
+```Java
         // ok, parse the styles parameter in isolation
         if (styleNameList.size() > 0) {
             List<Style> parseStyles = parseStyles(styleNameList);
             getMap.setStyles(parseStyles);
         }
+```
 
-    After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
+       After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
 
 3. Add support for this new functionality to the GeoServer style editor
 
@@ -102,3 +102,89 @@ Project Steering Committee:
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-161-tt5327463.html)
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
 * [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2016-05-12-tt5142734.html)
+
+## Use of NamedLayers in SLD
+
+The following StyleLayerDescriptor document defines styling for an entire map, we do not generally use SLD in this fashion in the GeoServer codebase - but the functionality is supported by the WMS GetMap operations.
+
+```
+http://localhost:8080/geoserver/topp/wms?service=WMS&version=1.1.0&request=GetMap&styles=&bbox=145.97161899999998,-43.031944,147.219696,-41.775558&width=762&height=768&srs=EPSG:4326&format=application/openlayers&SLD=file:/Users/vickdw/Documents/lakes.sld
+```
+
+Resulting in the following output:
+
+IMAGE
+
+Here is the reference SLD used for the above image:
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<StyledLayerDescriptor version="1.0.0" xmlns="http://www.opengis.net/sld" xmlns:ogc="http://www.opengis.net/ogc"
+  xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.opengis.net/sld http://schemas.opengis.net/sld/1.0.0/StyledLayerDescriptor.xsd">
+  <NamedLayer>
+    <Name>topp:tasmania_water_bodies</Name>
+    <UserStyle>
+      <Title>Blue lake</Title>
+      <Abstract>A blue fill, solid black outline style</Abstract>
+      <FeatureTypeStyle>
+        <Rule>
+          <Name>name</Name>
+          <PolygonSymbolizer>
+            <Fill>
+              <CssParameter name="fill">
+                <ogc:Literal>#f0f0C0</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="fill-opacity">
+                <ogc:Literal>1.0</ogc:Literal>
+              </CssParameter>
+            </Fill>
+            <Stroke>
+              <CssParameter name="stroke">
+                <ogc:Literal>#000000</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="stroke-linecap">
+                <ogc:Literal>butt</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="stroke-linejoin">
+                <ogc:Literal>miter</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="stroke-opacity">
+                <ogc:Literal>1</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="stroke-width">
+                <ogc:Literal>1</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="stroke-dashoffset">
+                <ogc:Literal>0</ogc:Literal>
+              </CssParameter>
+            </Stroke>
+          </PolygonSymbolizer>
+        </Rule>
+      </FeatureTypeStyle>
+    </UserStyle>
+  </NamedLayer>
+  <NamedLayer>
+    <Name>topp:tasmania_roads</Name>
+    <UserStyle>
+
+      <Title>Default Styler for simple road segments</Title>
+      <Abstract>Light red line, 2px wide</Abstract>
+      <FeatureTypeStyle>
+        <Rule>
+          <Title>Roads</Title>
+          <LineSymbolizer>
+            <Stroke>
+              <CssParameter name="stroke">
+                <ogc:Literal>#AA3333</ogc:Literal>
+              </CssParameter>
+              <CssParameter name="stroke-width">
+                <ogc:Literal>2</ogc:Literal>
+              </CssParameter>
+            </Stroke>
+          </LineSymbolizer>
+        </Rule>
+      </FeatureTypeStyle>
+    </UserStyle>
+  </NamedLayer>
+</StyledLayerDescriptor>
+```
