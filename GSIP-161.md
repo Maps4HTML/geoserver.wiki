@@ -94,7 +94,7 @@ Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to 
 
    1. To do this using the UI, got to the Layer Groups page, and click add layer group, and fill in the standard details. To add the style group, click *New Style Group*. Set the style for this entry to "multilayer_style" Associate your style with this Style Group, and save the layer group.
 
-      ![image](gsip161-ui.png)
+      ![image](gsip161-ui-example.png)
 
    2. Using the REST API, POST the following to the `/layergroups` endpoint:
 
