@@ -111,6 +111,8 @@ Project Steering Committee:
 
 ## Use of NamedLayers in SLD
 
+*(This represents existing functionality, which this GSIP is based on)*
+
 The following StyleLayerDescriptor document defines styling for an entire map, we do not generally use SLD in this fashion in the GeoServer codebase - but the functionality is supported by the WMS GetMap operations.
 
 ```
