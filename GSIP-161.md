@@ -30,7 +30,7 @@ This proposal makes this multi-layer SLD functionality accessible to a wider ran
 
 ## Proposal
 
-Add a new type of LayerGroup entry that uses a style to define the layers included:
+Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to define the layers included:
 
 1. Add support for StyleGroupInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons.
         
@@ -72,7 +72,7 @@ Add a new type of LayerGroup entry that uses a style to define the layers includ
 
    The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to a nested LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
 
-4. Make the necessary changes to GeoServer WMS to support this new collection of layers.
+5. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
    * Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter.
 
@@ -85,6 +85,34 @@ Add a new type of LayerGroup entry that uses a style to define the layers includ
    ```
 
    * After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
+
+### Using Style Groups
+
+1. Create (or upload) a new SLD file containing multiple NamedLayers and associated styles (See "Use of Multi-Layered SLD Files in GeoServer" below for an example of such an SLD). For the purposes of this example, this will be named "multilayer_style"
+
+2. Add a new layer group (named "lg_stylegroup"), and create a StyleGroup within it.
+
+   1. To do this using the UI, got to the Layer Groups page, and click add layer group, and fill in the standard details. To add the style group, click *New Style Group*. Set the style for this entry to "multilayer_style" Associate your style with this Style Group, and save the layer group.
+
+      ![image](gsip161-ui.png)
+
+   2. Using the REST API, POST the following to the `/layergroups` endpoint:
+
+          <layerGroup>
+            <name>lg_stylegroup</name>
+            <layers>
+              <styleGroup></styleGroup>
+            </layers>
+            <styles>
+              <style>multilayer_style</style>
+            </styles>
+          </layerGroup>
+
+   3. Optionally, you may add regular layers and layergroups to the "lg_stylegroup" layergroup alongside the style group.
+
+3. You will now be able to refer to "lg_stylegroup" in the LAYERS list of a WMS request. This will render a layer using the layers and styles defined in the "multilayer_style". Unlike using the SLD parameter, you can use additional layers alongside this one. For instance, you might define a basemap using a style group, and render addition layers on top of it.
+
+   Like other layer groups, you can also view this one using the layer preview.
 
 ### Backwards Compatibility
 
