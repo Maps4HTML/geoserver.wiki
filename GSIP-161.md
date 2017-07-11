@@ -26,17 +26,21 @@ SLD provides the ability to reference multiple layers from a single GeoServer us
 
 ## Proposal
 
-1. Add a new type of LayerGroup entry that uses a style to define the layers included.
+Add a new type of LayerGroup entry that uses a style to define the layers included:
 
-   1. Create a new class extending PublishedInfo, called "StyleGroupInfo", which is intended to be a member of a LayerGroupInfo. This class will act as a marker, indicating that the contained layers will be provided by the associated style. Instances of StyleGroupInfo will not be stored as catalog objects (similar to LegendInfo). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
- 
-      Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
+1. Add support for StyleGroupInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons.
+        
+   * Rather than bringing up a dialog, this button will just add a style group to the layers list.
 
-      Any number of Style Groups are permissible in a layer group.
+   * The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
 
-      The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
+   * Also add an (i) informational popup describing what a StyleGroupInfo is and how it works.
 
-   2. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
+2. Add support for this new functionality to the GeoServer style editor
+
+   Add a "Style Group" option to the select preview layer dialog, which uses the WMS external SLD parameter to preview a style defining multiple named layers. This is technically entirely independent of the work necessary to add "Style Group" support, but will allow previewing styles as if they were being used as a StyleGroup or an external style.
+
+3. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
 
       PUT
 
@@ -52,29 +56,29 @@ SLD provides the ability to reference multiple layers from a single GeoServer us
             </styles>
           </layerGroup>
 
-   1.3. Add support for StyleGroupInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons.
-        
-        Rather than bringing up a dialog, this button will just add a style group to the layers list. The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
+4. Create a new class extending PublishedInfo, called "StyleGroupInfo", which to be used as a member of a LayerGroupInfo.
+    
+   * This class will act as a marker, indicating that the contained layers will be provided by the associated style.
+   * Instances of StyleGroupInfo will not be stored as catalog objects (similar to LegendInfo). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group.
+   * If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
+   * Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
+   * Any number of Style Groups are permissible in a layer group.
 
-        Also add an (i) informational popup describing what a StyleGroupInfo is and how it works.
+   The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
 
-2. Make the necessary changes to GeoServer WMS to support this new collection of layers.
+4. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
-   2.1 Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter. Current code is shown below. 
+   * Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter.
 
-```Java
+   ```Java
         // ok, parse the styles parameter in isolation
         if (styleNameList.size() > 0) {
             List<Style> parseStyles = parseStyles(styleNameList);
             getMap.setStyles(parseStyles);
         }
-```
+   ```
 
-       After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
-
-3. Add support for this new functionality to the GeoServer style editor
-
-   Add a "Style Group" option to the select preview layer dialog, which uses the WMS external SLD parameter to preview a style defining multiple named layers. This is technically entirely independent of the work necessary to add "Style Group" support, but will allow previewing styles as if they were being used as a StyleGroup or an external style.
+   * After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
 
 ### Backwards Compatibility
 
