@@ -114,7 +114,16 @@ Project Steering Committee:
 The following StyleLayerDescriptor document defines styling for an entire map, we do not generally use SLD in this fashion in the GeoServer codebase - but the functionality is supported by the WMS GetMap operations.
 
 ```
-http://localhost:8080/geoserver/topp/wms?service=WMS&version=1.1.0&request=GetMap&SLD=http://localhost:8080/geoserver/styles/multilayer_style.sld&bbox=145.19754,-43.423512,148.27298000000002,-40.852802&width=768&height=641&srs=EPSG:4326&format=application/openlayers
+http://localhost:8080/geoserver/topp/wms?
+  service=WMS&
+  version=1.1.0&
+  request=GetMap&
+  SLD=http://localhost:8080/geoserver/styles/multilayer_style.sld&
+  bbox=145.19754,-43.423512,148.27298000000002,-40.852802&
+  width=768&
+  height=641&
+  srs=EPSG:4326&
+  format=application/openlayers
 ```
 
 Resulting in the following output:
@@ -122,6 +131,7 @@ Resulting in the following output:
 ![image](gsip-161-getmap_sld_example.png)
 
 Here is the reference multilayer_style.sld used for the above image:
+
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <StyledLayerDescriptor version="1.0.0" xmlns="http://www.opengis.net/sld" xmlns:ogc="http://www.opengis.net/ogc"
