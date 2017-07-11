@@ -35,11 +35,13 @@ Add a new type of LayerGroup entry that uses a style to define the layers includ
    * The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
 
    * Also add an (i) informational popup describing what a StyleGroupInfo is and how it works.
+   
+   ![image](gsip161-ui.png)
 
 2. Add support for this new functionality to the GeoServer style editor
 
    Add a "Style Group" option to the select preview layer dialog, which uses the WMS external SLD parameter to preview a style defining multiple named layers. This is technically entirely independent of the work necessary to add "Style Group" support, but will allow previewing styles as if they were being used as a StyleGroup or an external style.
-
+   
 3. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
 
       PUT
