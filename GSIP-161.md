@@ -70,7 +70,7 @@ Additionally, this feature would provide an avenue for supporting the "sources" 
         getMap.setStyles(parseStyles);
      }
 
-        After getting the list of styles add a method to process the styles creating *LayerGroupInfo* objects for styles containing multiple NamedLayers and *LayerInfo* objects for single NamedLayers.  These objects can then
+    After getting the list of styles add a method to process the styles creating *LayerGroupInfo* objects for styles containing multiple NamedLayers and *LayerInfo* objects for single NamedLayers.  These objects can then
         be appended to the existing *requestedLayerInfos* list thereby adding the style defined layers to the map.
 
 3. Add support for this new functionality to the GeoServer style editor
