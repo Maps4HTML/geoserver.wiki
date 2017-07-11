@@ -2,7 +2,7 @@
 
 ## Overview
 
-Extend the LayerGroup model to enable defining LayerGroups by referencing a style which uses one or more NamedLayers. This functionality "exists" currently when making WMS requests and referencing external styles using the SLD parameter. This GSIP proposes to promote this capability to "1st class citizenship" by adding a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
+Extend the LayerGroup model to enable defining a LayerGroup by referencing a style which uses one or more NamedLayers. This functionality "exists" currently when making WMS requests and referencing external styles using the SLD parameter. This GSIP proposes to promote this capability to "1st class citizenship" by adding a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
 
 ### Proposed By
 
@@ -30,12 +30,15 @@ Additionally, this feature would provide an avenue for supporting the "sources" 
 
 1. Add a new type of LayerGroup entry that delegates to the Style to get the details on the layers included.
 
-   1.1. Create a new class extending PublishedInfo, called "StyleGroupInfo". The implementation will be similar to 
-LayerGroupInfo in most respects, except that it will have not contents (layers or styles), and instances will not be stored as catalog objects (similar to LegendInfo). Instead, this class will act as a marker, indicating that the contained layers will be provided by the associated style.
-      This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
+   1.1. Create a new class extending PublishedInfo, called "StyleGroupInfo", which is intended to be a member of a LayerGroupInfo. This class will act as a marker, indicating that the contained layers will be provided by the associated style. Instances of StyleGroupInfo will not be stored as catalog objects (similar to LegendInfo). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group. If no style is associated with an instance of StyleGroupInfo, then it will behave as an empty layer group.
+ 
       Given that all configuration is stored in the style, only a single instance of StyleGroupInfo among all layer groups will be necessary.
 
       Any number of Style Groups are permissible in a layer group.
+
+      The actual implementation of the PublishedInfo interface will be more similar to LayerGroupInfo than LayerInfo, except that it will note have contents (layers or styles).
+      
+      
 
    1.2. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
 
