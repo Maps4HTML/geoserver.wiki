@@ -5,8 +5,7 @@ Summary
 -------
 
 In this section we will go through updating the `Catalog` client code
-identified as exemplary performance/scalability offenders in the [Use
-Cases|GSIP 69 - Use Cases] section, to the new API, in order to validate
+identified as exemplary performance/scalability offenders in the [Use Cases](GSIP-69-Use-Cases) section, to the new API, in order to validate
 it in terms of usability.
 
 {quote}

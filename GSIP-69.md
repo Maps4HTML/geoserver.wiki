@@ -22,11 +22,8 @@ Under Discussion, In Progress, **Completed**, Rejected, Deferred
 Motivation
 ----------
 
-With the arrival of [Virtual Services](GSIP) 44 - Virtual services with
-workspaces , [Workspace Local Services](GSIP) 66 - Workspace Local
-Services , and [Workspace Local Settings](GSIP) 67 - Workspace Local
-Settings GeoServer gets more suited to
-[Multitenancy](http://en.wikipedia.org/wiki/Multitenancy) and hence
+With the arrival of [Virtual Services](GSIP-44) with
+workspaces , [Workspace Local Services](GSIP-66), and [Workspace Local Settings](GSIP-67)GeoServer gets more suited to [Multitenancy](http://en.wikipedia.org/wiki/Multitenancy) and hence
 supporting a large number of configuration resources becomes even more
 important.
 
@@ -79,7 +76,7 @@ edit the configuration objects.
 Use Case Drivers
 ----------------
 
-Check the [GSIP 69 - Use Cases](GSIP 69 - Use Cases) page for further detail.
+Check the [GSIP 69 - Use Cases](GSIP-69-Use-Cases) page for further detail.
 
 Requirements
 ------------
@@ -110,7 +107,7 @@ proposal:
 Proposed Catalog API extensions
 -------------------------------
 
-Check the [GSIP 69 - API Proposal](GSIP 69 - API Proposal) page for further detail.
+Check the [GSIP 69 - API Proposal](GSIP-69-API-Proposal) page for further detail.
 
 API Validation
 --------------
@@ -123,12 +120,12 @@ its implementability and effectiveness.
 
 ### Migration of identified sample offending code
 
-[GSIP 69 - Use Case Code Migration](GSIP 69 - Use Case Code Migration)
+[GSIP 69 - Use Case Code Migration](GSIP-69-Use-Case-Code-Migration)
 
 ### Multiple Back-End Implementations
 
 In addition to the [default Catalog
-implementation](http://geoserver.org/display/GEOS/GSIP+69+-+API+Proposal#GSIP69-APIProposal-DefaultImplementation)
+implementation](GSIP-69-API-Proposal)
 , a JDBC based catalog and configuration storage has been developed.
 
 The current prototype for the JDBC backend is located at [this github branch](https://github.com/groldan/geoserver/tree/GSIP69/src/community/jdbcconfig).

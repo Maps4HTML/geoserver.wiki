@@ -1,4 +1,4 @@
-GSIP 125 - KML Usability Improvements
+GSIP 125b - KML Usability Improvements
 =================
 
 Overview

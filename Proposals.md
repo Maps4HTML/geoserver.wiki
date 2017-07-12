@@ -70,6 +70,7 @@ GeoServer 2.8
 
 GeoServer 2.7
 
+* [GSIP 125b - KML Usability Improvements](GSIP-125b)
 * [GSIP 124 - WMS WCS Relative Time Support](GSIP-124)
 * [GSIP 123 - WPS input and execution limits](GSIP-123)
 * [GSIP 122 - Dismissing WPS 1.0 process execution](GSIP-122)
@@ -148,7 +149,7 @@ Earlier
 * [GSIP 44 - Virtual services with workspaces](GSIP-44)
 * [GSIP 42 - Official testing team](GSIP-42)
 * [GSIP 41 - Promote perLayerSecurity UI to extension](GSIP-41)
-* [GSIP 39 - Promote app-schema to extension](GSIP-39)
+* [GSIP 39b - Promote app-schema to extension](GSIP-39b)
 * [GSIP 39 - Centralized, pluggable URL mangling](GSIP-39)
 * [GSIP 38 - Join Open Source Geospatial Foundation](GSIP-38)
 * [GSIP 35 - WMS Decorations](GSIP-35)
@@ -207,11 +208,12 @@ during the submission process.
 * [GSIP 95 - GetLegendGraphics BBOX and SRS parameter](GSIP-95)
 * [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116) (replaced by [GSIP-118](GSIP-118)
 * [GSIP 120 - REST API for access control](GSIP-120)
-* [GSIP 125 - Layer with Service Security](GSIP-125---Layer-with-Service-Security)
-* [GSIP 126 - Runtime ProcessParameterIO creation](GSIP-126---Runtime-ProcessParameterIO-creation)
+* [GSIP 125 - Layer with Service Security](GSIP-125)
+* [GSIP 126 - Runtime ProcessParameterIO creation](GSIP-126)
 * [GSIP 127 - Name Validation / Migration](GSIP-127)
-* [GSIP 128 - JAI-EXT integration in GeoServer](GSIP-128---JAI-EXT-integration-in-GeoServer)
+* [GSIP 128 - JAI-EXT integration in GeoServer](GSIP-128)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
+* [GSIP 135b - Setting of default data store](GSIP-135b)
 * [GSIP 139 - GeoServer Resource Browser GUI](GSIP-139)
 * [GSIP 156 - Upgrade to Jettison 1.2](GSIP-156)
 
