@@ -206,7 +206,7 @@ during the submission process.
 * [GSIP 70 - Reduce CatalogFacade API](GSIP-70)
 * [GSIP 81 - GetLegendGraphic as text (JSON)](GSIP-81)
 * [GSIP 95 - GetLegendGraphics BBOX and SRS parameter](GSIP-95)
-* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116) (replaced by [GSIP-118](GSIP-118)
+* [GSIP 116 - Use Apache Style Contributor Agreement](GSIP-116) (replaced by [GSIP-118](GSIP-118) )
 * [GSIP 120 - REST API for access control](GSIP-120)
 * [GSIP 125 - Layer with Service Security](GSIP-125)
 * [GSIP 126 - Runtime ProcessParameterIO creation](GSIP-126)
