@@ -2,7 +2,7 @@
 
 ## Overview
 
-Add the ability create WMS layers backed by remote WMTS layers.
+Add the ability to create WMS layers backed by remote WMTS layers.
 
 Share the same rationale as [WMS Cascading](GSIP-47---WMS-cascading).
 
