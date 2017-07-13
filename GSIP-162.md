@@ -228,3 +228,4 @@ Project Steering Committee:
 * Email Discussion
 * Pull Request
 * [GEOT-5766: WMTS CoverageReader](https://osgeo-org.atlassian.net/browse/GEOT-5766), [Proposal](https://github.com/geotools/geotools/wiki/Add-a-WMTS-CoverageReader)
+* [GEOS-8222: WMTS cascading](https://osgeo-org.atlassian.net/browse/GEOS-8222)
