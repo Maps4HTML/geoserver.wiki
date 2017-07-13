@@ -225,7 +225,7 @@ Project Steering Committee:
 
 ## Links
 
-* Email Discussion
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-162-WMTS-cascading-td5327754.html)
 * [Pull Request](https://github.com/geoserver/geoserver/pull/2461)
 * [GEOT-5766: WMTS CoverageReader](https://osgeo-org.atlassian.net/browse/GEOT-5766), [Proposal](https://github.com/geotools/geotools/wiki/Add-a-WMTS-CoverageReader)
 * [GEOS-8222: WMTS cascading](https://osgeo-org.atlassian.net/browse/GEOS-8222)
