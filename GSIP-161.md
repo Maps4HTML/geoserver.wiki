@@ -30,15 +30,15 @@ This proposal makes this multi-layer SLD functionality accessible to a wider ran
 
 ## Proposal
 
-Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to define the layers included:
+Add a new method of defining layers in layer groups, referred to as a "style group". For this case, the "layer" entry would be null, and the style would be relied upon to define the layers included:
 
-1. Add support for StyleGroupInfo to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons.
+1. Add support for style groups to the Layer Groups page in the Web UI: Add an "Add Style Group..." button after the existing "Add Layer..." and "Add Layer Group..." buttons.
         
    * Rather than bringing up a dialog, this button will just add a style group to the layers list.
 
    * The text "Style Group" (italicized, to differentiate it from a proper layer name) will show up under the Layer column. A null or default style will be equivalent to no style, and will show the text "Choose Style..." in the Style column.
 
-   * Also add an (i) informational popup describing what a StyleGroupInfo is and how it works.
+   * Also add an (i) informational popup describing what a Style Group is and how it works.
    
    ![image](gsip161-ui.png)
 
@@ -46,14 +46,14 @@ Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to 
 
    Add a "Style Group" option to the select preview layer dialog, which uses the WMS external SLD parameter to preview a style defining multiple named layers. This is technically entirely independent of the work necessary to add "Style Group" support, but will allow previewing styles as if they were being used as a StyleGroup or an external style.
    
-3. Add support for StyleGroupInfo to the `layergroups` REST API endpoint, e.g.
+3. Add support for Style Groups to the `layergroups` REST API endpoint, e.g.
 
       PUT
 
           <layerGroup>
             <name>nyc</name>
             <layers>
-              <styleGroup></styleGroup>
+              <layer></layer>
               <layer>parks</layer>
             </layers>
             <styles>
@@ -62,17 +62,9 @@ Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to 
             </styles>
           </layerGroup>
 
-4. Create a new class extending PublishedInfo, called "StyleGroupInfo", which to be used as a member of a LayerGroupInfo.
-    
-   * This class will act as a marker, indicating that the contained layers will be defined by the associated style.
-   * Instances of StyleGroupInfo will not be stored as catalog objects (similar to how LegendInfo is handled). This also means that standalone instances of this class will not exist; they will only exist as members of a layer group.
-   * In a LayerGroup, if no style is associated with an instance of StyleGroupInfo, then will not contribute any layers to the LayerGroup (it will be in effect empty).
-   * Because all configuration is defined by the associated style, only a single instance of StyleGroupInfo is required (as a placeholder or marker instance it can be shared among all layer groups).
-   * Any number of StyleGroupInfo can be included in a layer group.
+(The empty layer should be interpreted as null, and treated as a style group).
 
-   The StyleGroupInfo implementation of the PublishedInfo interface will be more similar to a nested LayerGroupInfo than LayerInfo, except that it will not have contents (layers or styles). Namely, getType() will return `PublishedType.GROUP`. Methods such as setMetadataLinks will necessarily have no effect, since StyleGroupInfo will not be stored in the catalog.
-
-5. Make the necessary changes to GeoServer WMS to support this new collection of layers.
+4. Make the necessary changes to GeoServer WMS to support this new collection of layers.
 
    * Add logic to GetMapKvpRequestReader.java and GetMapXmlReader.java to handle Layer Groups being defined by a Style parameter.
 
@@ -85,12 +77,19 @@ Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to 
    ```
 
    * After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
+   * If a style group refers to an invalid layer, it should just drop the layer from the output, to match with the current treatment of layer groups. It may be valuable to extend this implementation to the treatment of external styles as well (Perhaps as a configurable option if this is necessary to remain compliant with the SLD / WMS spec).
+
+5. Add new validation for handling style groups / styles with named layers.
+  * Add a validation step for when layers are renamed or deleted. 
+    * In the UI, this will present itself as a dialog allowing the user to either rewrite the style, updating the name of the layer (Keeping a copy of the old style in the data directory for reference) or leaving the style as-is, to be updated by hand layer.
+  * In the Rest API, this will present itself as a failure if such a rename or deletion would invalidate such a style. A new parameter ("styleUpdateStrategy") will be added allowing users to define a resolution strategy ("rewrite" style or "ignore"). The failure message will provide basic usage information for this parameter.
+  * Add a new validation step for saving styles with named layers, which verifies that the named layers exist.
 
 ### Using Style Groups
 
 1. Create (or upload) a new SLD file containing multiple NamedLayers and associated styles (See "Use of Multi-Layered SLD Files in GeoServer" below for an example of such an SLD). For the purposes of this example, this will be named "multilayer_style"
 
-2. Add a new layer group (named "lg_stylegroup"), and create a StyleGroup within it.
+2. Add a new layer group (named "lg_stylegroup"), and create a Style Group within it.
 
    1. To do this using the UI, got to the Layer Groups page, and click add layer group, and fill in the standard details. To add the style group, click *New Style Group*. Set the style for this entry to "multilayer_style" Associate your style with this Style Group, and save the layer group.
 
@@ -101,7 +100,7 @@ Add a new type of LayerGroup entry, named "StyleGroupInfo" that uses a style to 
           <layerGroup>
             <name>lg_stylegroup</name>
             <layers>
-              <styleGroup></styleGroup>
+              <layer></layer>
             </layers>
             <styles>
               <style>multilayer_style</style>
