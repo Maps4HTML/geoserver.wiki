@@ -138,7 +138,6 @@ Project Steering Committee:
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-161-tt5327463.html)
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2016-05-12-tt5142734.html)
 
 ## Use of Multi-Layered SLD Files in GeoServer
 
