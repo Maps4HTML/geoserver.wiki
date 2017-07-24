@@ -79,7 +79,7 @@ Add a new method of defining layers in layer groups, referred to as a "style gro
    * After getting the list of styles add a method to process the styles, adding *MapLayerInfo* and *Style* to the WMS request for each NamedLayer.
    * If a style group refers to an invalid layer, it should just drop the layer from the output, to match with the current treatment of layer groups. It may be valuable to extend this implementation to the treatment of external styles as well (Perhaps as a configurable option if this is necessary to remain compliant with the SLD / WMS spec).
 
-5. Add new validation for handling style groups / styles with named layers.
+5. Add new validation for handling style groups / styles with named layers. For both these cases, it does not matter if the style is used as a style group, only that it has named layers.
    * Add a validation step for when layers are renamed or deleted. 
      * In the UI, this will present itself as a dialog allowing the user to either rewrite the style, updating the name of the layer (Keeping a copy of the old style in the data directory for reference) or leaving the style as-is, to be updated by hand layer.
      * In the Rest API, this will present itself as a failure if such a rename or deletion would invalidate such a style. A new parameter ("styleUpdateStrategy") will be added allowing users to define a resolution strategy ("rewrite" style or "ignore"). The failure message will provide basic usage information for this parameter.
