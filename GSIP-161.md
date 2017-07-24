@@ -82,7 +82,7 @@ Add a new method of defining layers in layer groups, referred to as a "style gro
 5. Add new validation for handling style groups / styles with named layers.
    * Add a validation step for when layers are renamed or deleted. 
      * In the UI, this will present itself as a dialog allowing the user to either rewrite the style, updating the name of the layer (Keeping a copy of the old style in the data directory for reference) or leaving the style as-is, to be updated by hand layer.
-   * In the Rest API, this will present itself as a failure if such a rename or deletion would invalidate such a style. A new parameter ("styleUpdateStrategy") will be added allowing users to define a resolution strategy ("rewrite" style or "ignore"). The failure message will provide basic usage information for this parameter.
+     * In the Rest API, this will present itself as a failure if such a rename or deletion would invalidate such a style. A new parameter ("styleUpdateStrategy") will be added allowing users to define a resolution strategy ("rewrite" style or "ignore"). The failure message will provide basic usage information for this parameter.
    * Add a new validation step for saving styles with named layers, which verifies that the named layers exist.
 
 ### Using Style Groups
