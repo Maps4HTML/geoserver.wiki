@@ -124,12 +124,12 @@ This change is additive-only, so there should be no backwards compatibility conc
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Christian Mueller: 
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
