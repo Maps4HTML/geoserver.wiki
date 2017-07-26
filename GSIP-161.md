@@ -128,11 +128,11 @@ Project Steering Committee:
 * Ben Caradoc-Davies: +1
 * Brad Hards: +1
 * Christian Mueller: 
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1
 * Kevin Smith: +1
-* Simone Giannecchini:  
+* Simone Giannecchini: +0
 
 ## Links
 
