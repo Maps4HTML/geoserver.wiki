@@ -17,7 +17,7 @@ This proposal is for GeoServer 2.12-beta.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -138,7 +138,7 @@ Project Steering Committee:
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-161-tt5327463.html)
 * JIRA Issue - [GEOS-8245](https://osgeo-org.atlassian.net/browse/GEOS-8245)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
+* [Pull Request 2490](https://github.com/geoserver/geoserver/pull/2490)
 
 ## Use of Multi-Layered SLD Files in GeoServer
 
