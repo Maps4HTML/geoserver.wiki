@@ -4,6 +4,11 @@ Internally the REST API is written using an early java library called "restlet" 
 
 This activity will require quite a bit of people (all hands on deck):
 
+* Tickets
+
+  * [GEOS-8275 Migrate from Reslet to Spring-MVC](https://osgeo-org.atlassian.net/browse/GEOS-8275)
+  * [GEOS-7931 Improved REST API Documentation](https://osgeo-org.atlassian.net/browse/GEOS-7931)
+
 * See the full list of endpoints [here](https://docs.google.com/spreadsheets/d/1q9HV5cjMhh94zQW4H_u9SH-sUsoM0zrf4bmbdGjqtHM).
 * For each endpoint, ut your name next to the activity when starting, cross off when done:
   
