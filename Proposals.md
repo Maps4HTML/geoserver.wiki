@@ -8,9 +8,6 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
-* [GSIP 159 - GeoWebCache data security API](GSIP-159)
-* [GSIP-161 - Style Based Layer Groups](GSIP-161)
-* [GSIP-162 - WMTS cascading](GSIP-162)
 
 Active Proposals
 ================
@@ -18,7 +15,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* No currently active proposals
+* [GSIP-162 - WMTS cascading](GSIP-162)
 
 Completed Proposals
 ===================
@@ -28,7 +25,9 @@ public release.
 
 GeoServer 2.12
 
+* [GSIP-161 - Style Based Layer Groups](GSIP-161)
 * [GSIP-160 - Options for KML Placemark placement](GSIP-160)
+* [GSIP 159 - GeoWebCache data security API](GSIP-159)
 * [GSIP 158 - NetCDF output support for variable attributes and extra variables](GSIP-158)
 * [GSIP 157 - Track modified properties in CatalogPostModifyEvent](GSIP-157)
 
