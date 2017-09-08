@@ -15,7 +15,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* [GSIP-162 - WMTS cascading](GSIP-162)
+* no active proposals
 
 Completed Proposals
 ===================
@@ -25,6 +25,7 @@ public release.
 
 GeoServer 2.12
 
+* [GSIP-162 - WMTS cascading](GSIP-162)
 * [GSIP-161 - Style Based Layer Groups](GSIP-161)
 * [GSIP-160 - Options for KML Placemark placement](GSIP-160)
 * [GSIP 159 - GeoWebCache data security API](GSIP-159)
