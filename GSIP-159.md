@@ -17,8 +17,8 @@ This proposal is for GeoServer 2.12 and GeoWebCache 1.12.
 ### State
 
 * [X] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
