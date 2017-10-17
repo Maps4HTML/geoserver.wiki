@@ -79,4 +79,4 @@ Project Steering Committee:
   * [Discussion of geofence module Promotion](TBD).
 * Pull Request - Coming
 * Jira issue
-  * [[GEOS-xxxx] Promote geofence community modules to extension (GSIP-xxx)](https://osgeo-org.atlassian.net/browse/GEOS-xxxx)
+  * [[GEOS-8350] Promote geofence/geofence-server community modules to extension (GSIP-164)](https://osgeo-org.atlassian.net/browse/GEOS-8350)
