@@ -1,0 +1,81 @@
+# GSIP 154 - Promote geofence and geofence-server modules from Community to Extension
+
+## Overview
+
+Proposal to promote the community geofence modules to an extension.
+
+### Proposed By
+
+Emanuele Tajariol
+
+
+### Assigned to Release
+
+This proposal is for GeoServer 2.13?.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+To expand GeoServer's authorization capabilities using the [GeoFence](https://github.com/geoserver/geofence/) rule engine.
+
+## Proposal
+
+To move the community `geofence` and `geofence-server` modules to extension status.
+
+The 2 modules are used for different configurations:
+
+- the `geofence` module needs an external GeoFence webapp running, and performs remote auth requests.
+- the `geofence-server` module runs the GeoFence rule engine internally in GeoServer, and imports the `geofence` module logic.
+
+According to the mail in the ML, the `geofence-server` module seems the most used configuration, so, in order to have this module as a supported extension, the `geofence` module should be moved in supported as well.
+Since there is a strong dependence between the two modules, they are presented here for promotion in a single proposal.
+
+The geofence module has been a community module since Oct/14. 
+The geofence-server module has been a community module since May/15. 
+
+At this point, the modules already satisfy many of the requirements for promotion:
+
+- [x] The modules have at least a “handful” of users: judging by Jira and mailing list activity, the module is used by at least a "handful" of users.
+- [x] The modules have a designated and active maintainer: Emanuele Tajariol is currently the maintainer of the [GeoFence](https://github.com/geoserver/geofence/) rule engine, so the bridging modules 
+- [ ] The modules are considered “stable” by the majority of the PSC.
+- [ ] The modules maintain xx% test coverage: (to be checked) ~~The package scores a xx% line coverage / xx% branch coverage with Cobertura.~~
+- [x] The modules have no IP violations.
+- [ ] The module has a page in the user manual:
+   - [ ] `geofence`: documentation for this module can be found as a [wiki page](https://github.com/geoserver/geofence/wiki/First-steps#basic-geoserver-configuration) in the geofence project. These pages should be ported into the GeoServer user manual.
+   - [ ] `geofence-server`: [extensive documentation](http://docs.geoserver.org/latest/en/user/community/geofence-server/index.html) already exists in the user manual.
+- [x] The maintainer (Emanuele Tajariol) has signed the GeoServer Contributor Agreement, also as a maintaner of other GeoServer modules.
+
+
+## Backwards Compatibility
+
+## Feedback
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: 
+* Brad Hards: 
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Kevin Smith: 
+* Simone Giannecchini: 
+
+## Links
+
+* Email Discussion
+  * [Discussion of geofence module Promotion](TBD).
+* Pull Request - Coming
+* Jira issue
+  * [[GEOS-xxxx] Promote geofence community modules to extension (GSIP-xxx)](https://osgeo-org.atlassian.net/browse/GEOS-xxxx)
