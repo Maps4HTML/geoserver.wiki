@@ -1,8 +1,8 @@
-# GSIP 154 - Promote geofence and geofence-server modules from Community to Extension
+# GSIP 154 - Promote geofence modules from Community to Extension
 
 ## Overview
 
-Proposal to promote the community geofence modules to an extension.
+Proposal to promote the community `geofence` and `geofence-server` modules to an extension.
 
 ### Proposed By
 
