@@ -51,7 +51,7 @@ At this point, the modules already satisfy many of the requirements for promotio
 - [ ] The module has a page in the user manual:
    - [ ] `geofence`: documentation for this module can be found as a [wiki page](https://github.com/geoserver/geofence/wiki/First-steps#basic-geoserver-configuration) in the geofence project. These pages should be ported into the GeoServer user manual.
    - [x] `geofence-server`: [extensive documentation](http://docs.geoserver.org/latest/en/user/community/geofence-server/index.html) already exists in the user manual.
-- [x] The maintainer (Emanuele Tajariol) has signed the GeoServer Contributor Agreement, also as a maintaner of other GeoServer modules.
+- [x] The maintainer (Emanuele Tajariol) has signed the GeoServer Contributor Agreement, also as a maintaner of other GeoServer features (WMTS cascading).
 
 
 ## Backwards Compatibility
