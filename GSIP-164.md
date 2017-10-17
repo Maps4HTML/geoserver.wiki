@@ -1,4 +1,4 @@
-# GSIP 154 - Promote geofence modules from Community to Extension
+# GSIP 164 - Promote geofence modules from Community to Extension
 
 ## Overview
 
@@ -11,11 +11,12 @@ Emanuele Tajariol
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.13?.
+This proposal is for GeoServer 2.13.
 
 ### State
 
-* [x] Under Discussion
+* [x] Preparing proposal
+* [ ] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
