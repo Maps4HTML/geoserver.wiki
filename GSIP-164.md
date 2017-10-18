@@ -43,10 +43,12 @@ The geofence-server module has been a community module since May/15.
 
 At this point, the modules already satisfy many of the requirements for promotion:
 
-- [x] The modules have at least a “handful” of users: judging by Jira and mailing list activity, the module is used by at least a "handful" of users.
+- [x] The modules have at least a "handful" of users: judging by Jira and mailing list activity, the module is used by at least a "handful" of users.
 - [x] The modules have a designated and active maintainer: Emanuele Tajariol is also currently the maintainer of the [GeoFence](https://github.com/geoserver/geofence/) project, which contains the core authorization rule engine.
-- [ ] The modules are considered “stable” by the majority of the PSC.
-- [ ] The modules maintain xx% test coverage: (to be checked) ~~The package scores a xx% line coverage / xx% branch coverage with Cobertura.~~
+- [ ] The modules are considered "stable" by the majority of the PSC.
+- [ ] The modules maintain 40% test coverage: 
+   - [x] `geofence` The package scores a 47% line coverage / 27% branch coverage with Jacoco (32%/6% with integration tests turned off).
+   - [ ] `geofence-server` The package scores a 26% line coverage / 36% branch coverage with Jacoco.
 - [x] The modules have no IP violations.
 - [ ] The module has a page in the user manual:
    - [ ] `geofence`: documentation for this module can be found as a [wiki page](https://github.com/geoserver/geofence/wiki/First-steps#basic-geoserver-configuration) in the geofence project. These pages should be ported into the GeoServer user manual.
