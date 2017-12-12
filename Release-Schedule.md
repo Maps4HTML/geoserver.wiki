@@ -3,7 +3,7 @@ each release.
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
 ------------|-----------------|------------------|---------------|------------------------|---------------------------
-2017-12-18  | 17.4            | 2.11.4           | 1.11.2        |                        | maintenance release
+2017-12-18  | 17.4            | 2.11.4           | 1.11.2        |  Ben                   | maintenance release
 2017-11-18  | 18.1            | 2.12.1           | 1.12.1        |  Torben, David?        | stable release
 2017-10-18  | 17.3            | 2.11.3           | 1.11.1        |  Andrea, Jody          | maintenance release
 2017-10-03  | 18.0            | 2.12             | 1.12          |  Ian, Kevin?           | initial stable release
