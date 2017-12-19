@@ -3,6 +3,15 @@ each release.
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
 ------------|-----------------|------------------|---------------|------------------------|---------------------------
+2018-03-18  | 19.0            | 2.13.0           | 1.13.0        |                        | new stable release
+2018-02-18  | 19-beta         | 2.13-beta        | 1.13-beta     |                        | beta release / code freeze
+2018-02-18  | 17.5            | 2.11.5           | 1.11.4        |                        | final maintenance release
+2018-01-18  | 18.2            | 2.12.2           | 1.12.2        |                        | stable release
+
+## 2017
+
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
+------------|-----------------|------------------|---------------|------------------------|---------------------------
 2017-12-18  | 17.4            | 2.11.4           | 1.11.3        |  Ben and Andrea        | maintenance release
 2017-11-18  | 18.1            | 2.12.1           | 1.12.1        |  Torben, David?        | stable release
 2017-10-18  | 17.3            | 2.11.3           | 1.11.2        |  Andrea, Jody          | maintenance release
