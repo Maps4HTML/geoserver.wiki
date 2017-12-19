@@ -1,12 +1,12 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
-Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
-------------|-----------------|------------------|---------------|------------------------|-----------------------
-2018-03-18  | 19.0            | 2.13.0           | 1.13.0        |                        | new stable release
-2018-02-18  | 19-beta         | 2.13-beta        | 1.13-beta     |                        | beta release / code freeze
-2018-02-18  | 17.5            | 2.11.5           | 1.11.4        |                        | final maintenance release
-2018-01-18  | 18.2            | 2.12.2           | 1.12.2        |                        | stable release
+Date          | GeoTools        | GeoServer        | GWC           | Responsible            | Note
+--------------|-----------------|------------------|---------------|------------------------|-----------------------
+2018-03-18    | 19.0            | 2.13.0           | 1.13.0        |                        | new stable release
+2018-02-18    | 19-beta         | 2.13-beta        | 1.13-beta     |                        | beta release / code freeze
+2018-02-18    | 17.5            | 2.11.5           | 1.11.4        |                        | final maintenance release
+2018-01-18    | 18.2            | 2.12.2           | 1.12.2        |                        | stable release
 
 ## 2017
 
