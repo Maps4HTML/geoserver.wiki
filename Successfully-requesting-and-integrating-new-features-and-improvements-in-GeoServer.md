@@ -18,7 +18,7 @@ Which mailing list works best depends on your background:
 
 Finding development resources is really up to you and the other people interested in the feature/improvement. 
 Just sharing an idea, hoping that someone will implement it, in their spare time, within any useful deadline for your consumption, is normally a recipe for failure: the ticket tracker is full of such requests that are several years old.
-In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand.
+In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand. These tickets are also systematically closed after one year of inactivity due to lack of resourcing (bug reports are kept indefinitely instead).
 
 Two simple forms of resources are your own time, or money.
 
