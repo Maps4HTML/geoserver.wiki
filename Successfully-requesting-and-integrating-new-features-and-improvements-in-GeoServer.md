@@ -20,7 +20,7 @@ Finding development resources is really up to you and the other people intereste
 Just sharing an idea, hoping that someone will implement it, in their spare time, within any useful deadline for your consumption, is normally a recipe for failure: the ticket tracker is full of such requests that are several years old.
 In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand.
 
-The two simple forms of resources are your own time, or money.
+Two simple forms of resources are your own time, or money.
 
 If you have developer skills and want to contribute to the project directly, you can just do the coding yourself (following the contribution rules, see below), make a pull request, follow up with the reviews and get it merged. It's normally a good idea to ask directions, while you cannot demand it, core developers are normally happy to give you some pointers to the classes/code areas that will need to be modified, and discussing a bit your implementation plans in advance might avoid unpleasant surprises when the pull request is done.
 
