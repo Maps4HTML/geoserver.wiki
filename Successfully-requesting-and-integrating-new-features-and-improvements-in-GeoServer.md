@@ -1,4 +1,4 @@
-This page assumes you want to ask for a new feature, or an improvement, against GeoServer (or GeoTools) and describes what expectations you should have, and how to proceed for its succesful integration into the code base.
+This page assumes you want to ask for a new feature, or an improvement, in GeoServer (or GeoTools), describes what expectations you should have, and how to proceed for its successful integration into the code base.
 
 ## Asking for a new feature/improvement
 
