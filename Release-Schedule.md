@@ -1,6 +1,8 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
+## 2018
+
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
 ------------|-----------------|------------------|---------------|------------------------|-----------------------
 2018-03-18  | 19.0            | 2.13.0           | 1.13.0        |                        | new stable release
