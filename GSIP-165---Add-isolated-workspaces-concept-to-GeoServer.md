@@ -9,7 +9,7 @@ Consider the following image which shows to workspaces (st1 and st2) that use th
 
 ![](http://drive.google.com/uc?id=1LQppu-Frd4gyBC70JuBmB9OYsfb7ux6U)
 
-It is only possible to create two or more workspaces with the same namespace in GeoServer if at least one of them is marked as isolated, in the example above st2 is the isolated workspace. Consider the following WFS GetFeature requests:
+It is only possible to create two or more workspaces with the same namespace in GeoServer if only one of them is non isolated, in the example above st2 is the isolated workspace. Consider the following WFS GetFeature requests:
 
 1. http://<host>/geoserver/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&**typeName=layer2**
 2. http://<host>/geoserver/**st2**/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&**typeName=layer2**
