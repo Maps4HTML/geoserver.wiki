@@ -69,14 +69,14 @@ This proposal is fully backward compatible, users will not be affected by this u
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1 
+* Andrea Aime: +1 
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Christian Mueller: 
-* Ian Turton: 
+* Ian Turton: +1 
 * Jody Garnett: 
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1 
 * Kevin Smith: 
 * Simone Giannecchini: 
 
