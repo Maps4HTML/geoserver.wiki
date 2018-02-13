@@ -10,6 +10,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 * [GSIP 164 - Promote geofence modules from Community to Extension](GSIP-164)
+* [GSIP 165 - Add isolated workspaces concept to GeoServer](GSIP-165---Add-isolated-workspaces-concept-to-GeoServer)
 
 Active Proposals
 ================
