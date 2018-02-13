@@ -53,7 +53,7 @@ Catalog implementation ``CatalogImpl`` validation rule for workspaces and namesp
 
 A small change will need to be done in ``DefaultCatalogFacade`` in method ``public NamespaceInfo getNamespaceByURI(String uri)``, basically we will need to ignore any isolated namespace and return only a non isolated one if available.
 
-To avoid any backward compatibility issue a new interface named ``CatalogCapabilities`` will be created allowing catalogs and facades implementations to express the features they support, in this case if the support the storage and handling of isolated workspaces.
+To avoid any backward compatibility issue a new interface named ``CatalogCapabilities`` will be created allowing catalogs and facades implementations to express the features they support, in this particular case if they support the storage and handling of isolated workspaces.
 
 GeoServer web UI workspaces pages will also be extended, a check-box will allow users to mark an workspace as isolated.
 
