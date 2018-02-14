@@ -9,15 +9,15 @@ It is only possible to create two or more workspaces with the same namespace in 
 
 The following situation will be valid:
 
-* Prefix: st1 Namesspace: http://www.stations.org/1.0 Isolated: false
-* Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: true
-* Prefix: st3 Namesspace: http://www.stations.org/1.0 Isolated: true
+* Prefix: st1 Namespace: http://www.stations.org/1.0 Isolated: false
+* Prefix: st2 Namespace: http://www.stations.org/1.0 Isolated: true
+* Prefix: st3 Namespace: http://www.stations.org/1.0 Isolated: true
 
 But this one will not be a valid one:
 
-* Prefix: st1 Namesspace: http://www.stations.org/1.0 Isolated: false
-* **Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: false**
-* Prefix: st3 Namesspace: http://www.stations.org/1.0 Isolated: true
+* Prefix: st1 Namespace: http://www.stations.org/1.0 Isolated: false
+* **Prefix: st2 Namespace: http://www.stations.org/1.0 Isolated: false**
+* Prefix: st3 Namespace: http://www.stations.org/1.0 Isolated: true
 
 Only one non isolated workspace can use a certain namespace.
 
