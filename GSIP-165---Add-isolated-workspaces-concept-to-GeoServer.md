@@ -13,7 +13,7 @@ The following situation will be valid:
 * Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: true
 * Prefix: st3 Namesspace: http://www.stations.org/1.0 Isolated: true
 
-But this will not be a valid:
+But this one will not be a valid one:
 
 * Prefix: st1 Namesspace: http://www.stations.org/1.0 Isolated: false
 * **Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: false**
