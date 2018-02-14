@@ -16,7 +16,7 @@ The following situation will be valid:
 But this will not be a valid:
 
 * Prefix: st1 Namesspace: http://www.stations.org/1.0 Isolated: false
-* Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: false
+* **Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: false**
 * Prefix: st3 Namesspace: http://www.stations.org/1.0 Isolated: true
 
 Only one non isolated workspace can use a certain namespace.
