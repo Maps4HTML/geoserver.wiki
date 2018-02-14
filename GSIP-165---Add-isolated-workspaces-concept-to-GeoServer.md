@@ -5,11 +5,27 @@ Proposal to add isolated workspaces concept to GeoServer. The main use case for 
 
 An isolated workspace will be able to reuse a namespace already used by another workspace, but is resources (layers, styles, etc ...) can only be retrieved when using that workspace virtual services and will only show up in those virtual services capabilities documents.
 
+It is only possible to create two or more workspaces with the same namespace in GeoServer if only one of them is non isolated, i.e. isolated workspaces have no restrictions in namespaces usage but the existing restrictions still apply for non isolated workspaces. 
+
+The following situation will be valid:
+
+* Prefix: st1 Namesspace: http://www.stations.org/1.0 Isolated: false
+* Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: true
+* Prefix: st3 Namesspace: http://www.stations.org/1.0 Isolated: true
+
+But this will not be a valid:
+
+* Prefix: st1 Namesspace: http://www.stations.org/1.0 Isolated: false
+* Prefix: st2 Namesspace: http://www.stations.org/1.0 Isolated: false
+* Prefix: st3 Namesspace: http://www.stations.org/1.0 Isolated: true
+
+Only one non isolated workspace can use a certain namespace.
+
 Consider the following image which shows to workspaces (st1 and st2) that use the same namespace (http://www.stations.org/1.0) and several layers contained by them:
 
 ![](http://drive.google.com/uc?id=1LQppu-Frd4gyBC70JuBmB9OYsfb7ux6U)
 
-It is only possible to create two or more workspaces with the same namespace in GeoServer if only one of them is non isolated, in the example above st2 is the isolated workspace. Consider the following WFS GetFeature requests:
+In the example above st2 is the isolated workspace. Consider the following WFS GetFeature requests:
 
 1. http://<host>/geoserver/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&**typeName=layer2**
 2. http://<host>/geoserver/**st2**/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&**typeName=layer2**
