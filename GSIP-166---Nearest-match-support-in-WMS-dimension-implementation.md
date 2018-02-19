@@ -32,8 +32,14 @@ This also poses some challenges, as "nearest" does not mean anywhere near the re
 
 In particular, the user interface for a layer will have two new entries in the "dimensions" tab:
 
+![Nearest match configuration](https://raw.githubusercontent.com/aaime/images/master/nearestUI.png)
 
-
+In particular:
+* The "Nearest Match" checkbox would enable nearest matching (off by default for backwards compatibility)
+* The "Acceptable interval" would control how far away to look for a match, in particular:
+  * An empty box would imply no limit
+  * A single value would allow a symmetric search in both before/lower and after/higher directions
+  * Two values separated by a slash would allow to setup an asymmetric search range , e.g., `P1D/P0D` to search at most one day in the past, but not in the future, '10/20' to search 10 meters below, and up to 20 meters above, in case of elevation. The syntax is obvious for numerical values, for time values it uses the already familiar time period syntax from ISO, already used when setting default values for time (e.g. ``PT1H/PRESENT`` to display by default the last hour of data).
 
 ### Backwards Compatibility
 
