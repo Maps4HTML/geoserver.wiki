@@ -40,7 +40,7 @@ This also poses some challenges, as "nearest" does not actually mean anywhere ne
 
 This GSIP allows some extended configuration syntax to enable controlled matching, in particular, allowing to match in a given direction (e.g. only in the past) and/or at a given distance (e.g., no more than 1 day away from the requested value).
 
-**This GSIP will add nearest match support only for the time dimension, while leaving the possibility to add support for nearest match on elevation/custom dimensions at a later date, depending on development resource availability**
+**This GSIP will add nearest match support only for the time dimension, on both raster and vector layers, while leaving the possibility to add support for nearest match on elevation/custom dimensions at a later date, depending on development resource availability**
 
 ### User interface and range search specification
 
