@@ -63,7 +63,7 @@ It is to be noted that setting a search range would make the server not comply w
 
 The WMS service will be modified so that:
 * Capabilities returns the nearest match attribute on time dimension, if configured
-* GetMap/GetFeatureInfo follow the nearest match specification and, complying with the spec, return a HTTP header reporting the actual matched dimension values, e.g. ``Warning: 99 Nearest value used: time=2018-01-12T00:00:00.000Z ISO8601`", for each dimension and layer in use.
+* GetMap/GetFeatureInfo follow the nearest match specification and, complying with the spec, return a HTTP header reporting the actual matched dimension values, e.g. "`Warning: 99 Nearest value used: time=2018-01-12T00:00:00.000Z ISO8601`", for each dimension and layer in use.
 * When no match is found a blank image will be used, matching the current behavior without nearest match enabled.
 
 ### Backwards Compatibility
@@ -78,7 +78,7 @@ Project Steering Committee:
 
 * Alessio Fabiani: 
 * Andrea Aime: 
-* Ben Caradoc-Davies: 
+* Ben Caradoc-Davies: +1
 * Brad Hards: 
 * Christian Mueller: 
 * Ian Turton: 
