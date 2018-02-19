@@ -8,7 +8,6 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 * [GSIP 164 - Promote geofence modules from Community to Extension](GSIP-164)
-* [GSIP 165 - Add isolated workspaces concept to GeoServer](GSIP-165---Add-isolated-workspaces-concept-to-GeoServer)
 
 Active Proposals
 ================
@@ -23,6 +22,10 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.13
+
+* [GSIP 165 - Add isolated workspaces concept to GeoServer](GSIP-165---Add-isolated-workspaces-concept-to-GeoServer)
 
 GeoServer 2.12
 
