@@ -5,9 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
-* [GSIP 140 - Coverage statistics calculation](GSIP-140)
-* [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
+
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 * [GSIP 164 - Promote geofence modules from Community to Extension](GSIP-164)
 * [GSIP 165 - Add isolated workspaces concept to GeoServer](GSIP-165---Add-isolated-workspaces-concept-to-GeoServer)
@@ -215,10 +213,12 @@ during the submission process.
 * [GSIP 126 - Runtime ProcessParameterIO creation](GSIP-126)
 * [GSIP 127 - Name Validation / Migration](GSIP-127)
 * [GSIP 128 - JAI-EXT integration in GeoServer](GSIP-128)
+* [GSIP 130 - Layer Group Scale Ranges](GSIP-130)
 * [GSIP 133 - Server-wide SRS list rework](GSIP-133)
 * [GSIP 135b - Setting of default data store](GSIP-135b)
 * [GSIP 139 - GeoServer Resource Browser GUI](GSIP-139)
+* [GSIP 140 - Coverage statistics calculation](GSIP-140)
+* [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 * [GSIP 156 - Upgrade to Jettison 1.2](GSIP-156)
-
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
