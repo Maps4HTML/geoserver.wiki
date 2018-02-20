@@ -55,7 +55,7 @@ In particular:
 The "Acceptable interval" allows three possible inputs:
   * An **empty value** would imply no limit (default behavior)
   * A **single value** would allow a symmetric search in both before/lower and after/higher directions
-  * **Two values separated by a slash** would allow to setup an asymmetric search range, e.g., `P1D/P0D` to search at most one day in the past, but not in the future. The time period syntax comes from ISO and it's already supported used when setting default values for time (e.g. ``PT1H/PRESENT`` to display by default the last hour of data).
+  * **Two values separated by a slash** would allow to setup an asymmetric search range, e.g., `P1D/P0D` to search at most one day in the past, but not in the future. The time period syntax comes from ISO and it's already supported used when setting default values for time.
 
 It is to be noted that setting a search range would make the server not comply with the WMS specification, but still, in custom applications and controlled environments it will allow for a more useful behavior (e.g., overlaying data that is far away in time would normally make the user looking at the map draw invalid conclusions).
 
