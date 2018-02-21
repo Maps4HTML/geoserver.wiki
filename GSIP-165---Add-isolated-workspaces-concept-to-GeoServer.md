@@ -50,8 +50,8 @@ This proposal is for GeoServer 2.13.
 
 * [x] Setup
 * [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
