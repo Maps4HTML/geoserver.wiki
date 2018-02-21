@@ -68,7 +68,7 @@ The WMS service will be modified so that:
 
 ### Backwards Compatibility
 
-The new settings default values imply no nearest match, so there will be no 
+The new settings default values imply no nearest match, so there will be no backwards compatibility issue.
 
 ## Feedback
 
