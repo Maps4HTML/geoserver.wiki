@@ -76,14 +76,14 @@ The new settings default values imply no nearest match, so there will be no back
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: +1
 * Christian Mueller: 
 * Ian Turton: +1
 * Jody Garnett: 
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1 
 * Kevin Smith: 
 * Simone Giannecchini:  +1
 
