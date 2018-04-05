@@ -1,4 +1,4 @@
-# GSIP 167 - Title
+# GSIP 167 - Log4j Upgrade
 
 ## Overview
 
@@ -37,6 +37,8 @@ Upgrading to log4j 2 provides:
 
 * XML, JSON, YAML, or Java properties syntax (included nested properties)
 * compatibility with log4j 'chainsaw" GUI
+
+For more information https://logging.apache.org/log4j/2.x/manual/configuration.html
 
 ### Backwards Compatibility
 
