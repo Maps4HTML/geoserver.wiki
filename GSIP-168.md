@@ -53,11 +53,15 @@ Project Steering Committee:
 * Ben Caradoc-Davies: +1
 * Brad Hards: 
 * Christian Mueller: 
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
+
+And from the GeoTools PMC:
+
+* Justin Deoliveira
 
 ## Links
 
