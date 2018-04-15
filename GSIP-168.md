@@ -1,4 +1,4 @@
-# GSIP 168 - Remove beta releases
+# GSIP 168 - Skip beta releases and remove feature freeze
 
 ## Overview
 
