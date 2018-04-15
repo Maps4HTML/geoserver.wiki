@@ -22,7 +22,7 @@ This proposal is for GeoServer 2.13.
 
 The current release procedure requires us to cut a beta release and have a freeze of the developer branch for a couple of weeks, until the RC is released, to focus developer attentions on bug fixes.
 
-However, in practice users have not been testing the beta and reporting bugs, making the freeze and extra releases unnecessary complications.
+However, in practice users have not been testing the beta and reporting bugs in a long while, making the freeze and extra releases unnecessary complications.
 
 ## Proposal
 
