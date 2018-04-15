@@ -21,7 +21,8 @@ This proposal is for GeoServer 2.13.
 ### Motivation
 
 The current release procedure requires us to cut a beta release and have a freeze of the developer branch for a couple of weeks, until the RC is released, to focus developer attentions on bug fixes.
-However, practice has shown that users are not testing the beta and reporting bugs, making the freeze an un-necessary complication and the beta being basically equals to the first release candidate. A second release candidate will be issued in case there is enough changes to warrant one, otherwise will be skipped and the final be released one month after the RC.
+
+However, practice has shown that users are not testing the beta and reporting bugs, making the freeze an un-necessary complication and the beta being basically equals to the first release candidate. 
 
 ## Proposal
 
