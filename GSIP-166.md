@@ -14,9 +14,9 @@ This proposal is for GeoServer 2.14-beta. A backport to stable might happen, but
 
 ### State
 
-* [x] Under Discussion
+* [ ] Under Discussion
 * [ ] In Progress
-* [ ] Completed
+* [X] Completed
 * [ ] Rejected
 * [ ] Deferred
 
