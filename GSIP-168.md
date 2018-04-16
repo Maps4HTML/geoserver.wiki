@@ -48,7 +48,7 @@ No backwards compatibility issues found.
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ben Caradoc-Davies: +1
 * Brad Hards: +0
