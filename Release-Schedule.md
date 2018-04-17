@@ -7,7 +7,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|------------------------|-----------------------
 2018-05-18  | 19.1            | 2.13.1           | 1.13.1        |                        |  stable release
 2018-04-18  | 18.3            | 2.12.3           | 1.12.3        |                        |  maintenance release
-2018-03-18  | 19.0            | 2.13.0           | 1.13.0        |                        | new stable release
+2018-03-18  | 19.0            | 2.13.0           | 1.13.0        | Andrea/Alessandro      | new stable release
 2018-02-18  | 19-beta         | 2.13-beta        | 1.13-beta     | Torben and Kevin       | beta release / code freeze
 2018-02-18  | 17.5            | 2.11.5           | 1.11.4        | Andrea/Alessandro      | final maintenance release
 2018-01-18  | 18.2            | 2.12.2           | 1.12.2        | Jody and Kevin         | stable release
