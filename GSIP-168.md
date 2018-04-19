@@ -55,8 +55,8 @@ Project Steering Committee:
 * Christian Mueller: 
 * Ian Turton: +1
 * Jody Garnett: 
-* Jukka Rahkonen: 
-* Kevin Smith: 
+* Jukka Rahkonen: +1 
+* Kevin Smith: +1
 * Simone Giannecchini: +1
 
 And from the GeoTools PMC:
