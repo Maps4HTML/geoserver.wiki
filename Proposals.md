@@ -27,6 +27,7 @@ public release.
 GeoServer 2.14
 
 * [GSIP 166 - Nearest match support in WMS dimension implementation](GSIP-166)
+* [GSIP 168 - Skip beta releases and remove feature freeze](GSIP-168)
 
 GeoServer 2.13
 
