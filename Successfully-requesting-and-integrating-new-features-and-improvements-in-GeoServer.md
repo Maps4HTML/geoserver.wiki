@@ -16,7 +16,7 @@ Which mailing list works best depends on your background:
 
 ### Resourcing
 
-Finding development resources is really up to you and the other people interested in the feature/improvement. 
+Finding development resources is up to you and the other people interested in the feature/improvement. 
 Sharing an idea, hoping that someone will implement it, in his/her spare time, within any useful deadline for your consumption, is normally a recipe for failure.
 
 In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand. These tickets are also systematically closed after one year of inactivity (bug reports are kept indefinitely instead).
