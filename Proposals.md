@@ -6,6 +6,7 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 
+* [GSIP 168 - WPS Extension "GetExecutions" Operation](GSIP-168)
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 * [GSIP 164 - Promote geofence modules from Community to Extension](GSIP-164)
