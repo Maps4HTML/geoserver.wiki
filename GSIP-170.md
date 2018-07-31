@@ -1,0 +1,71 @@
+# GSIP 170 - Promote SLDService module from Community to Extension
+
+## Overview
+
+Proposal to promote the community `sldservice` module to an extension.
+
+### Proposed By
+
+Mauro Bartolomeoli
+
+
+### Assigned to Release
+
+This proposal is for GeoServer 2.14.
+
+### State
+
+* [x] Setup
+* [ ] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+SLDservice is a set of web services that can be used to dynamically style vector and raster layers using a classification method.
+Its usage has increased recently for a bunch of projects, and we received interest in a regular build by some GeoServer users, so it would be nice to have it as an extension.
+
+## Proposal
+
+To move the community `sldservice` module to extension status.
+
+The sldservice module has been a community module for a long time (at least from 2011). 
+
+At this point, the module already satisfy many of the requirements for promotion:
+
+- [x] The module have at least a "handful" of users: judging by Jira and mailing list activity, the module is used by at least a "handful" of users.
+- [x] The module have a designated and active maintainer: Mauro Bartolomeoli has recently improved the service with some PRs and is going to propose more improvements in the future.
+- [ ] The module is considered "stable" by the majority of the PSC.
+- [x] The module maintains 40% test coverage: The package scores a 41% line coverage with Jacoco.
+- [x] The module has no IP violations.
+- [x] The module has a page in the user manual, [here](http://docs.geoserver.org/stable/en/user/community/sldservice/index.html)
+- [x] The maintainer (Mauro Bartolomeoli) has signed the GeoServer Contributor Agreement.
+
+
+## Backwards Compatibility
+
+## Feedback
+
+## Voting
+
+Project Steering Committee:
+
+* Alessio Fabiani: 
+* Andrea Aime: 
+* Ben Caradoc-Davies: 
+* Brad Hards: 
+* Christian Mueller: 
+* Ian Turton: 
+* Jody Garnett: 
+* Jukka Rahkonen: 
+* Kevin Smith: 
+* Simone Giannecchini: 
+
+## Links
+
+* Email Discussion
+  * [Discussion of sldservice module Promotion](TBD).
+* Pull Request - Coming
+* Jira issue - Coming
