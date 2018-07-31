@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-
+* [GSIP 170 - Promote SLDservice module to Extension](GSIP-170)
 * [GSIP 169 - WPS Extension "GetExecutions" Operation](GSIP-169)
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
