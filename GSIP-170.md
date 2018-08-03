@@ -16,7 +16,7 @@ This proposal is for GeoServer 2.14.
 ### State
 
 * [x] Setup
-* [ ] Under Discussion
+* [x] Under Discussion
 * [ ] In Progress
 * [ ] Completed
 * [ ] Rejected
@@ -52,16 +52,16 @@ At this point, the module already satisfy many of the requirements for promotion
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: +0
 * Christian Mueller: 
-* Ian Turton: 
-* Jody Garnett: 
+* Ian Turton: +1
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
 ## Links
 
