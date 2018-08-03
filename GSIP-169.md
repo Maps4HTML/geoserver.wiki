@@ -67,6 +67,13 @@ The GetExecutions Request is a common structure for synchronous execution. It in
 ### GetExecutionsResponse
 The GetStatusesListresponse it is always in the form of an XML document. Except in case of Exception, the response document will contain a list of StatusInfo elements filtered, refined or ordered accordingly to the specified parameters.
 
+### Response paging
+Response paging is the ability of a client to scroll through a set of response values, N values at-a-time much like one scrolls through the response from a search engine one page at a time.
+
+Similarly to the WFS 2.0.0 response paging mechanism (see See section “7.7.4.4 Response paging” of the specification), the output will show to the client the following attributes as part of the response document.
+
+![](https://i.paste.pics/3IJMT.png)
+
 ### GetExecutionsExceptions
 When a WPS server encounters an error while performing an GetStatusesListoperation, it shall return an exception report as specified in clause 8 of [OGC 06-121r9]. If appropriate, the server shall use additional exception codes as defined in this section.
 
