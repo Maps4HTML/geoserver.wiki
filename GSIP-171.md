@@ -28,7 +28,7 @@ Going forward the Java roadmap has changed to a six month release cycle, with bo
 
 This proposal covers the planning and time commitment to run under Java 18.9.
 
-### Code Sprint 2018 Q3
+### Code Sprint 2018 Q4
 
 To reduce travel costs we are looking at supporting multiple locations:
 - North America - location TBD
