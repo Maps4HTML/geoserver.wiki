@@ -46,7 +46,7 @@ Review of dependencies, update/replace with compatible versions as required:
 
 Ideally we would like repackage the codebase, introducing MANIFEST.MF directives, producing a codebase that can run under both Java 8 and newer.
 
-This work is done in conjunction with [GeoTools Java-9-Compatibility](https://github.com/geotools/geotools/wiki/Java-9-Compatibility] efforts already underway. This library anticipates a refactoring into jigsaw modules with some unavoidable package changes.
+This work is done in conjunction with [GeoTools Java-9-Compatibility](https://github.com/geotools/geotools/wiki/Java-9-Compatibility) efforts already underway. This library anticipates a refactoring into jigsaw modules with some unavoidable package changes.
 
 ### Backwards Compatibility
 
