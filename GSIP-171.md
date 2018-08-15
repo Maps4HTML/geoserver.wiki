@@ -40,7 +40,10 @@ We have some funding via OSGeo (thanks!) and will put together a sponsorship pro
 
 Review of dependencies, update/replace with compatible versions as required:
 
-* Spring 5
+* Spring 5 - Older versions of spring are not compatible with Java 18.9. Upgrading to from Spring 4 to Spring 5 does involve handling some API changes, including:
+  * NativeJdbcExtractors in SpringUnWrapper no longer exist
+
+* HazelCast - Like Spring, HazelCast involves a lot of reflection. Any GeoServer components which use it will need to upgrade to a Java 18.9-compatible version.
 
 ### GeoServer codebase Jigsaw compatibility
 
@@ -76,6 +79,8 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
+* Email Discussion:
+  * [Some look over at the world past Java 8](http://osgeo-org.1560.x6.nabble.com/Some-look-over-at-the-world-past-Java-8-td5371380.html) - Most recent discussion (Jul 2018)
+  * [GeoTools / GeoServer Meeting 2018-01-22](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2018-01-22-td5351006.html) - Further details on testing GeoServer with Java 9 (Jan 2018)
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
 * [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
