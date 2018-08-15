@@ -8,7 +8,7 @@ Jody Garnett
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.15-beta scheduled for February 2019.
+This proposal is for GeoServer 2.15-RC scheduled for February 2019.
 
 ### State
 
@@ -83,4 +83,4 @@ Project Steering Committee:
   * [Some look over at the world past Java 8](http://osgeo-org.1560.x6.nabble.com/Some-look-over-at-the-world-past-Java-8-td5371380.html) - Most recent discussion (Jul 2018)
   * [GeoTools / GeoServer Meeting 2018-01-22](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2018-01-22-td5351006.html) - Further details on testing GeoServer with Java 9 (Jan 2018)
 * [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
+* [GeoTools / GeoServer Meeting 2018-08-07 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-meeting-minutes-August-7th-2018-td5373736.html)
