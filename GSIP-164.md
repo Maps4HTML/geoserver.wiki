@@ -48,7 +48,7 @@ At this point, the modules already satisfy many of the requirements for promotio
 - [ ] The modules are considered "stable" by the majority of the PSC.
 - [x] The modules maintain 40% test coverage: 
    - [x] `geofence` The package scores a 47% line coverage / 27% branch coverage with Jacoco (32%/6% with integration tests turned off).
-   - [x] `geofence-server` The package scores a 26% line coverage / 36% branch coverage with Jacoco.
+   - [x] `geofence-server` The package scores a 59% line coverage / 45% branch coverage with Jacoco.
 - [x] The modules have no IP violations.
 - [x] The module has a page in the user manual:
    - [x] `geofence`: documentation for this module can be found as a [wiki page](https://github.com/geoserver/geofence/wiki/First-steps#basic-geoserver-configuration) in the geofence project. These pages should be ported into the GeoServer user manual.
