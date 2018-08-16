@@ -15,9 +15,9 @@ This proposal is for GeoServer 2.13.
 
 ### State
 
-* [x] Setup
+* [ ] Setup
 * [ ] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -46,12 +46,12 @@ At this point, the modules already satisfy many of the requirements for promotio
 - [x] The modules have at least a "handful" of users: judging by Jira and mailing list activity, the module is used by at least a "handful" of users.
 - [x] The modules have a designated and active maintainer: Emanuele Tajariol is also currently the maintainer of the [GeoFence](https://github.com/geoserver/geofence/) project, which contains the core authorization rule engine.
 - [ ] The modules are considered "stable" by the majority of the PSC.
-- [ ] The modules maintain 40% test coverage: 
+- [x] The modules maintain 40% test coverage: 
    - [x] `geofence` The package scores a 47% line coverage / 27% branch coverage with Jacoco (32%/6% with integration tests turned off).
-   - [ ] `geofence-server` The package scores a 26% line coverage / 36% branch coverage with Jacoco.
+   - [x] `geofence-server` The package scores a 26% line coverage / 36% branch coverage with Jacoco.
 - [x] The modules have no IP violations.
-- [ ] The module has a page in the user manual:
-   - [ ] `geofence`: documentation for this module can be found as a [wiki page](https://github.com/geoserver/geofence/wiki/First-steps#basic-geoserver-configuration) in the geofence project. These pages should be ported into the GeoServer user manual.
+- [x] The module has a page in the user manual:
+   - [x] `geofence`: documentation for this module can be found as a [wiki page](https://github.com/geoserver/geofence/wiki/First-steps#basic-geoserver-configuration) in the geofence project. These pages should be ported into the GeoServer user manual.
    - [x] `geofence-server`: [extensive documentation](http://docs.geoserver.org/latest/en/user/community/geofence-server/index.html) already exists in the user manual.
 - [x] The maintainer (Emanuele Tajariol) has signed the GeoServer Contributor Agreement, also as a maintaner of other GeoServer features (WMTS cascading).
 
@@ -64,7 +64,7 @@ At this point, the modules already satisfy many of the requirements for promotio
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +1
 * Andrea Aime: 
 * Ben Caradoc-Davies: 
 * Brad Hards: 
