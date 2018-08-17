@@ -46,7 +46,7 @@ Refers to http://docs.opengeospatial.org/is/14-065/14-065.html 9.5 and extends i
 
 The StatusInfo document is used to provide identification and status information about jobs on a WPS server. The proposal here is to add another field to the StatusInfo Document reporting also the WPS Process Identifier.
 
-![](https://i.paste.pics/3HP9X.png)
+![](https://i.paste.pics/3L3T3.png)
 
 ### GetExecutionsOperation
 
@@ -65,7 +65,7 @@ The GetExecutions Request is a common structure for synchronous execution. It in
 ![](https://i.paste.pics/3HPB3.png)
 
 ### GetExecutionsResponse
-The GetStatusesListresponse it is always in the form of an XML document. Except in case of Exception, the response document will contain a list of StatusInfo elements filtered, refined or ordered accordingly to the specified parameters.
+The GetExecutionsResponse it is always in the form of an XML document. Except in case of Exception, the response document will contain a list of StatusInfo elements filtered, refined or ordered accordingly to the specified parameters.
 
 ### Response paging
 Response paging is the ability of a client to scroll through a set of response values, N values at-a-time much like one scrolls through the response from a search engine one page at a time.
@@ -75,9 +75,9 @@ Similarly to the WFS 2.0.0 response paging mechanism (see See section “7.7.4.4
 ![](https://i.paste.pics/3IJMT.png)
 
 ### GetExecutionsExceptions
-When a WPS server encounters an error while performing an GetStatusesListoperation, it shall return an exception report as specified in clause 8 of [OGC 06-121r9]. If appropriate, the server shall use additional exception codes as defined in this section.
+When a WPS server encounters an error while performing an GetExecutionsResponse, it shall return an exception report as specified in clause 8 of [OGC 06-121r9]. If appropriate, the server shall use additional exception codes as defined in this section.
 
-![](https://i.paste.pics/3HPBR.png)
+![](https://i.paste.pics/3L3SE.png)
 
 ### Retrieve the WPS Execute Input values
 
