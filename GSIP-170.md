@@ -67,4 +67,4 @@ Project Steering Committee:
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Promoting-SLDservice-community-module-to-extension-td5372523.html)
 * Pull Request - Coming
-* Jira issue - Coming
+* [Jira issue](https://osgeo-org.atlassian.net/browse/GEOS-8897)
