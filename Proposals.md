@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 171 - Java 18.9 Compatibility](GSIP-171)
-* [GSIP 169 - WPS Extension "GetExecutions" Operation](GSIP-169)
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 
@@ -16,7 +15,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
-* no active proposals
+* [GSIP 169 - WPS Extension "GetExecutions" Operation](GSIP-169)
 
 Completed Proposals
 ===================
