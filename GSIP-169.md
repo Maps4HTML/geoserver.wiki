@@ -14,8 +14,8 @@ This proposal is for GeoServer 2.14.
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -95,8 +95,8 @@ No backwards compatibility issues found.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Ben Caradoc-Davies:
 * Brad Hards:
 * Christian Mueller: 
@@ -104,7 +104,7 @@ Project Steering Committee:
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 
 ## Links
 
