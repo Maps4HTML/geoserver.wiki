@@ -65,7 +65,7 @@ At this point, the modules already satisfy many of the requirements for promotio
 Project Steering Committee:
 
 * Alessio Fabiani: +1
-* Andrea Aime: 
+* Andrea Aime: +1
 * Ben Caradoc-Davies: 
 * Brad Hards: +0
 * Christian Mueller: 
