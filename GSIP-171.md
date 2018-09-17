@@ -36,6 +36,8 @@ To reduce travel costs we are looking at supporting multiple locations:
 
 We have some funding via OSGeo (thanks!) and will put together a sponsorship program to support this work.
 
+* https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint
+
 ### Dependency Review / Update / Replace
 
 Review of dependencies, update/replace with compatible versions as required:
