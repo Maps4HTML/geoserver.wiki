@@ -10,7 +10,7 @@ Alessio Fabiani
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.14.
+This proposal is for GeoServer 2.15.
 
 ### State
 
