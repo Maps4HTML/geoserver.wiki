@@ -54,16 +54,11 @@ Update: We have enough participants to run the sprint, many are working remotely
 
 Java 11 places additional restrictions on reflection and new versions of many of our dependencies are available:
 
-Review of dependencies, update/replace with compatible versions as required:
+Activity covers review of dependencies, update/replace with compatible versions as required:
 
-* Spring 5 - Older versions of spring are not compatible with Java 18.9. Upgrading to from Spring 4 to Spring 5 does involve handling some API changes, including:
-  * NativeJdbcExtractors in SpringUnWrapper no longer exist
+* Andrea has run the jdeps automatic tool detecting incompatible dependencies: [Java 11 upgrade, looking for internal API usage](https://sourceforge.net/p/geoserver/mailman/message/36428500/).
 
-* HazelCast - Like Spring, HazelCast involves a lot of reflection. Any GeoServer components which use it will need to upgrade to a Java 18.9-compatible version.
-
-Andrea has run the jdeps automatic tool detecting incompatible dependencies: [Java 11 upgrade, looking for internal API usage](https://sourceforge.net/p/geoserver/mailman/message/36428500/).
-
-Jody has added a tab to the code [spreadsheet](https://docs.google.com/spreadsheets/d/1bSuf32MjgP7NKZcqvV7IilpxakKdocJ4CPUEF8jq5Z4/edit?usp=sharing) for initial review task scheduling.
+* Jody has added a tab to the code [spreadsheet](https://docs.google.com/spreadsheets/d/1bSuf32MjgP7NKZcqvV7IilpxakKdocJ4CPUEF8jq5Z4/edit?usp=sharing) for initial review task scheduling.
 
 #### split package
 
@@ -88,7 +83,7 @@ Examples:
 
 As long as we enable "jdk.unsupported" these jars will continue to function. Warnings will show up in the logs but we will not be in a position to get rid of them until we can use their Java 11 safe replacements. 
 
-These are a low priority to fix, requiring the following:
+These are a low priority to fix, requiring the following startup option:
 
 ```
 --add-modules=jdk.unsupported
@@ -97,6 +92,7 @@ These are a low priority to fix, requiring the following:
 Examples:
 
 * ehcache-2.10.3
+* guava-25.1-jre.jar
 
 This may also be fixed by adding a module-info.java to geoserver enabling the ``java.desktop`` and ``jdk.unsupported``.
 
@@ -109,6 +105,17 @@ This can be fixed with either:
 ```
 --add-modules=java.desktop
 ```
+
+### Spring 5
+
+Older versions of spring are not compatible with Java 18.9. Upgrading to from Spring 4 to Spring 5 does involve handling some API changes, including:
+
+* NativeJdbcExtractors in SpringUnWrapper no longer exist
+
+### HazelCast
+
+Like Spring, HazelCast involves a lot of reflection. Any GeoServer components which use it will need to upgrade to a Java 18.9-compatible version.
+
 
 ### Java 9 Build Chain (out of scope)
 
@@ -123,24 +130,23 @@ Notes:
 
 * The [maven-compiler-plugin](https://maven.apache.org/plugins/maven-compiler-plugin/examples/module-info.html) provides recipe for having a Java 8 jar with a Java 9 module-info.
 
-### Embrace JPMS
+### Embrace Java Package Module System
 
-Despite the fact that this release of GeoServer will be JDK8 based we wish to start preparation for the module system.
+Despite the fact that this release of GeoServer will be JDK8 based we wish to start preparation for the module system:
 
+* Repackage the codebase to resolve split-dependencies
+* Introducing ``MANIFEST.MF`` directives, giving each module a stable name
 
+Context:
 
-
-
-Ideally we would like repackage the codebase, introducing MANIFEST.MF directives, producing a codebase that can run under both Java 8 and newer.
-
-This work builds on the [GeoTools Java-9-Compatibility](https://github.com/geotools/geotools/wiki/Java-9-Compatibility) efforts already underway, addressing incompatibilities with Factory SPI and units system.
-
-This work is done in conjunction with [Restructure GeoTools into Jigsaw modules](https://github.com/geotools/geotools/wiki/Restructure-GeoTools-into-Jigsaw-modules), a refactoring into jigsaw modules with some unavoidable package changes.
+* This work builds on the [GeoTools Java-9-Compatibility](https://github.com/geotools/geotools/wiki/Java-9-Compatibility) efforts already underway, addressing incompatibilities with Factory SPI and units system.
+* This work is done in conjunction with [Restructure GeoTools into Jigsaw modules](https://github.com/geotools/geotools/wiki/Restructure-GeoTools-into-Jigsaw-modules), a refactoring into jigsaw modules with some unavoidable package changes.
 
 ### Backwards Compatibility
 
 User facing:
 
+* GeoServer will continue to function as a Java 8 application
 * Our persistence mechanisms use full java classnames on occasion, and thus may be affected by any package changes.
 
 Internal:
