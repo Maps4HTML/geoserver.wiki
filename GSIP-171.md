@@ -168,11 +168,12 @@ Project Steering Committee:
 * Email Discussion:
   * [Some look over at the world past Java 8](http://osgeo-org.1560.x6.nabble.com/Some-look-over-at-the-world-past-Java-8-td5371380.html) - Most recent discussion (Jul 2018)
   * [GeoTools / GeoServer Meeting 2018-01-22](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2018-01-22-td5351006.html) - Further details on testing GeoServer with Java 9 (Jan 2018)
-* [GeoTools / GeoServer Meeting 2018-08-07 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-meeting-minutes-August-7th-2018-td5373736.html)
-* [EE4J Projects - Technical Direction](https://www.eclipse.org/ee4j/direction.php)
-* [Java Dependency Analysis Tool](https://wiki.openjdk.java.net/display/JDK8/Java+Dependency+Analysis+Tool)
+  * [GeoTools / GeoServer Meeting 2018-08-07 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-meeting-minutes-August-7th-2018-td5373736.html)
+* [EE4J Projects - Technical Direction](https://www.eclipse.org/ee4j/direction.php) - confirmation on the direction of Java Enterprise Edition
+* [Java Dependency Analysis Tool](https://wiki.openjdk.java.net/display/JDK8/Java+Dependency+Analysis+Tool) - good summary of what the errors mean and how to approach
 * [Five Command Line Options To Hack The Java Module System](https://blog.codefx.org/java/five-command-line-options-hack-java-module-system/)
 * https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint
-** To reduce travel costs we are looking at supporting multiple locations: North America and Europe.
-** We have some funding via OSGeo (thanks!) and will put together a sponsorship program to support this work.
-** Update: We have enough participants to run the sprint, many are working remotely to reduce costs. While this will impact productivity we will do our best to make effective use of everyones time.
+
+  * To reduce travel costs we are looking at supporting multiple locations: North America and Europe.
+  * We have some funding via OSGeo (thanks!) and will put together a sponsorship program to support this work.
+  * Update: We have enough participants to run the sprint, many are working remotely to reduce costs. While this will impact productivity we will do our best to make effective use of everyones time.
