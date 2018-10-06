@@ -63,15 +63,15 @@ Review of dependencies, update/replace with compatible versions as required:
 
 Andrea has run the jdeps automatic tool detecting incompatible dependencies: [Java 11 upgrade, looking for internal API usage](https://sourceforge.net/p/geoserver/mailman/message/36428500/).
 
-There are three categories of problems found:
+Jody has added a tab to the code [spreadsheet](https://docs.google.com/spreadsheets/d/1bSuf32MjgP7NKZcqvV7IilpxakKdocJ4CPUEF8jq5Z4/edit?usp=sharing) for initial review task scheduling.
 
-*split package*
+#### split package
 
 The jar cannot be used on the module-path, should work on the classpath.
 
 These are a Low priority to fix.
 
-*JDK removed internal API*
+#### JDK removed internal API
 
 The jar cannot be used we need to update or replace.
 
@@ -84,16 +84,15 @@ Examples:
 ** org.relaxng.** will be repackaged in JDK 9.  Users should include the org.relaxng.** types in the classpath.
 * 
 
-Please see [spreadsheet](https://docs.google.com/spreadsheets/d/1bSuf32MjgP7NKZcqvV7IilpxakKdocJ4CPUEF8jq5Z4/edit?usp=sharing) for complete list.
-
-*jdk.unsupported*
+#### jdk.unsupported
 
 As long as we enable "jdk.unsupported" these jars will continue to function. Warnings will show up in the logs but we will not be in a position to get rid of them until we can use their Java 11 safe replacements. 
 
 These are a low priority to fix, requiring the following:
-``
+
+```
 --add-modules=jdk.unsupported
-``
+```
 
 Examples:
 
@@ -101,20 +100,28 @@ Examples:
 
 This may also be fixed by adding a module-info.java to geoserver enabling the ``java.desktop`` and ``jdk.unsupported``.
 
-*java.desktop*
+#### java.desktop
 
 As long as we enable "java.desktop" these jars will continue to function. 
 
 This can be fixed with either:
-``
+
+```
 --add-modules=java.desktop
-``
+```
 
-This may also be fixed by adding a module-info.java to geoserver enabling the ``java.desktop`` and ``jdk.unsupported``.
+### Java 9 Build Chain (out of scope)
 
+Changing to a Java 9 build chain, with ``target=1.8``, is not required at this time.
 
+Recommendation:
 
+* Stick with a Java 8 build chain for this release cycle
+* Revisit if we are blocked, or a future release when more developers use Java 11+
 
+Notes:
+
+* The [maven-compiler-plugin](https://maven.apache.org/plugins/maven-compiler-plugin/examples/module-info.html) provides recipe for having a Java 8 jar with a Java 9 module-info.
 
 ### Embrace JPMS
 
