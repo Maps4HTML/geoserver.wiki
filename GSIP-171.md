@@ -64,7 +64,14 @@ Activity covers review of dependencies, update/replace with compatible versions 
 
 The jar cannot be used on the module-path, should work on the classpath.
 
-These are a Low priority to fix.
+These are a Low priority to fix:
+
+
+Technically you can also address these conflicts using ``patch-module`` startup option:
+
+```
+--patch-module java.xml=xom-1.1.jar --patch-module java.xml=xstream-1.4.10.jar
+```
 
 #### JDK removed internal API
 
@@ -79,32 +86,29 @@ Examples:
 ** org.relaxng.** will be repackaged in JDK 9.  Users should include the org.relaxng.** types in the classpath.
 * 
 
-#### jdk.unsupported
+#### jdk.unsupported, java.naming, 
 
 As long as we enable "jdk.unsupported" these jars will continue to function. Warnings will show up in the logs but we will not be in a position to get rid of them until we can use their Java 11 safe replacements. 
 
 These are a low priority to fix, requiring the following startup option:
 
 ```
---add-modules=jdk.unsupported
+--add-modules jdk.unsupported --add-modules java.desktop --add-modules java.naming --add-modules=java.xml
 ```
 
-Examples:
+jdk.unsupported examples:
 
 * ehcache-2.10.3
 * guava-25.1-jre.jar
+* hazelcast-3.3.1.jar
+* marlin-0.7.5-Unsafe.jar
+* metrics-core-3.0.2.jar
+* spring-core-4.3.18.RELEASE.jar
 
-This may also be fixed by adding a module-info.java to geoserver enabling the ``java.desktop`` and ``jdk.unsupported``.
+java.naming examples:
 
-#### java.desktop
+* spring-ldap-core-2.3.2.RELEASE.jar
 
-As long as we enable "java.desktop" these jars will continue to function. 
-
-This can be fixed with either:
-
-```
---add-modules=java.desktop
-```
 
 ### Spring 5
 
@@ -177,3 +181,4 @@ Project Steering Committee:
 * [GeoTools / GeoServer Meeting 2018-08-07 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-meeting-minutes-August-7th-2018-td5373736.html)
 * [EE4J Projects - Technical Direction](https://www.eclipse.org/ee4j/direction.php)
 * [Java Dependency Analysis Tool](https://wiki.openjdk.java.net/display/JDK8/Java+Dependency+Analysis+Tool)
+* [Five Command Line Options To Hack The Java Module System](https://blog.codefx.org/java/five-command-line-options-hack-java-module-system/)
