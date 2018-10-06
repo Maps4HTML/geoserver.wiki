@@ -52,10 +52,19 @@ Activity covers review of dependencies, update/replace with compatible versions 
 
 #### split package
 
-The jar cannot be used on the module-path, should work on the classpath.
+The jar cannot be used on the module-path due to conflict with another jar using the same package.
 
-These are a Low priority to fix:
+These are a Low priority to fix, these jars will remain on the classpath.
 
+Examples:
+
+* hatbox-1.0.b10.jar
+* jta-1.1.jar
+* stax-api-1.0.1.jar
+* xml-apis-1.4.01.jar
+* xml-apis-xerces-2.7.1.jar
+* xom-1.1.jar
+* ...
 
 Technically you can also address these conflicts using ``patch-module`` startup option:
 
@@ -74,7 +83,6 @@ Examples:
 * dom4j-1.6.1.jar: This is a Java 1.4 era dependency, dom4j-2.1.1 is available
 ** https://dom4j.github.io
 ** org.relaxng.** will be repackaged in JDK 9.  Users should include the org.relaxng.** types in the classpath.
-* 
 
 #### jdk.unsupported, java.naming, 
 
@@ -83,7 +91,7 @@ As long as we enable "jdk.unsupported" these jars will continue to function. War
 These are a low priority to fix, requiring the following startup option:
 
 ```
---add-modules jdk.unsupported --add-modules java.desktop --add-modules java.naming --add-modules=java.xml
+--add-modules jdk.unsupported --add-modules java.desktop --add-modules java.naming --add-modules java.xml --add-modules java.base --add-modules java.xml
 ```
 
 jdk.unsupported examples:
@@ -94,11 +102,23 @@ jdk.unsupported examples:
 * marlin-0.7.5-Unsafe.jar
 * metrics-core-3.0.2.jar
 * spring-core-4.3.18.RELEASE.jar
+* ...
 
 java.naming examples:
 
 * spring-ldap-core-2.3.2.RELEASE.jar
 
+java.desktop examples:
+
+* marlin-0.7.5-Unsafe.jar
+
+java.base examples:
+
+* marlin-0.7.5-Unsafe.jar
+
+java.xml examples:
+
+* xom-1.1.jar
 
 ### Spring 5
 
@@ -110,8 +130,19 @@ Older versions of spring are not compatible with Java 18.9. Upgrading to from Sp
 
 Like Spring, HazelCast involves a lot of reflection. Any GeoServer components which use it will need to upgrade to a Java 18.9-compatible version.
 
+* hazelcast-3.3.1 currently used
+* jdeps just reports that ``--add-module jdk.unsupported` is required.
 
-### Java 9 Build Chain (out of scope)
+Any update available:
+
+* hazelcast-3.10.3 latest stable
+* 3.11-BETA-1 Release notes: Java 9 Compliance: Added support for modularization, Java 9 module system, while maintaining compatibility with Java 6.
+
+Reference:
+
+* [Add Java 9+ support (modularization)](https://github.com/hazelcast/hazelcast/issues/13182)
+
+### Java 9 Build Chain (discussion)
 
 Changing to a Java 9 build chain, with ``target=1.8``, is not required at this time.
 
