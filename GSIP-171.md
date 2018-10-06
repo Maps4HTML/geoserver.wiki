@@ -28,17 +28,31 @@ Going forward the Java roadmap has changed to a six month release cycle, with bo
 
 This proposal covers the planning and time commitment to run under Java 18.9.
 
+Required:
+
+* Two supported platforms: Java 8, Java 11
+
+Desirable:
+
+* 
+
+Out of scope:
+
+* Jakarta EE 8.0 is not expected to release until 2019 Q1, our work will continue to track JavaEE (and thus be limited to the classpath).
+
 ### Code Sprint 2018 Q4
 
-To reduce travel costs we are looking at supporting multiple locations:
-- North America - location TBD
-- Europe - location TBD
+To reduce travel costs we are looking at supporting multiple locations: North America and Europe.
 
 We have some funding via OSGeo (thanks!) and will put together a sponsorship program to support this work.
 
 * https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint
 
+Update: We have enough participants to run the sprint, many are working remotely to reduce costs. While this will impact productivity we will do our best to make effective use of everyones time.
+
 ### Dependency Review / Update / Replace
+
+Java 11 places additional restrictions on reflection and new versions of many of our dependencies are available:
 
 Review of dependencies, update/replace with compatible versions as required:
 
@@ -47,7 +61,48 @@ Review of dependencies, update/replace with compatible versions as required:
 
 * HazelCast - Like Spring, HazelCast involves a lot of reflection. Any GeoServer components which use it will need to upgrade to a Java 18.9-compatible version.
 
-### GeoServer codebase Jigsaw compatibility
+Andrea has run the jdeps automatic tool detecting incompatible dependencies: [Java 11 upgrade, looking for internal API usage](https://sourceforge.net/p/geoserver/mailman/message/36428500/).
+
+There are three categories of problems found:
+
+*split package*
+
+The jar cannot be used on the module-path, should work on the classpath.
+
+These are a Low priority to fix.
+
+*JDK removed internal API*
+
+The jar cannot be used we need to update or replace.
+
+These are a high priority to fix, and we may need to gracefully disable some functionality while we source a replacement (for example using a Factory.isAvailable() check to turn off a feature on Java 9).
+
+*jdk.unsupported*
+
+As long as we enable "jdk.unsupported" these jars will continue to function. Warnings will show up in the logs but we will not be in a position to get rid of them until we can use their Java 11 safe replacements. 
+
+These are a low priority to fix, requiring the following:
+``
+--add-modules=jdk.unsupported
+``
+
+
+* dom4j-1.6.1
+* ehcache-2.10.3
+* freemarker-2.3.18
+
+
+
+
+
+
+### Embrace JPMS
+
+Despite the fact that this release of GeoServer will be JDK8 based we wish to start preparation for the module system.
+
+
+
+
 
 Ideally we would like repackage the codebase, introducing MANIFEST.MF directives, producing a codebase that can run under both Java 8 and newer.
 
@@ -86,5 +141,5 @@ Project Steering Committee:
 * Email Discussion:
   * [Some look over at the world past Java 8](http://osgeo-org.1560.x6.nabble.com/Some-look-over-at-the-world-past-Java-8-td5371380.html) - Most recent discussion (Jul 2018)
   * [GeoTools / GeoServer Meeting 2018-01-22](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2018-01-22-td5351006.html) - Further details on testing GeoServer with Java 9 (Jan 2018)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
 * [GeoTools / GeoServer Meeting 2018-08-07 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-meeting-minutes-August-7th-2018-td5373736.html)
+* [EE4J Projects - Technical Direction](https://www.eclipse.org/ee4j/direction.php)
