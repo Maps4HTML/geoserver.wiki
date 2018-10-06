@@ -77,6 +77,15 @@ The jar cannot be used we need to update or replace.
 
 These are a high priority to fix, and we may need to gracefully disable some functionality while we source a replacement (for example using a Factory.isAvailable() check to turn off a feature on Java 9).
 
+Examples:
+
+* dom4j-1.6.1.jar: This is a Java 1.4 era dependency, dom4j-2.1.1 is available
+** https://dom4j.github.io
+** org.relaxng.** will be repackaged in JDK 9.  Users should include the org.relaxng.** types in the classpath.
+* 
+
+Please see [spreadsheet](https://docs.google.com/spreadsheets/d/1bSuf32MjgP7NKZcqvV7IilpxakKdocJ4CPUEF8jq5Z4/edit?usp=sharing) for complete list.
+
 *jdk.unsupported*
 
 As long as we enable "jdk.unsupported" these jars will continue to function. Warnings will show up in the logs but we will not be in a position to get rid of them until we can use their Java 11 safe replacements. 
@@ -86,11 +95,22 @@ These are a low priority to fix, requiring the following:
 --add-modules=jdk.unsupported
 ``
 
+Examples:
 
-* dom4j-1.6.1
 * ehcache-2.10.3
-* freemarker-2.3.18
 
+This may also be fixed by adding a module-info.java to geoserver enabling the ``java.desktop`` and ``jdk.unsupported``.
+
+*java.desktop*
+
+As long as we enable "java.desktop" these jars will continue to function. 
+
+This can be fixed with either:
+``
+--add-modules=java.desktop
+``
+
+This may also be fixed by adding a module-info.java to geoserver enabling the ``java.desktop`` and ``jdk.unsupported``.
 
 
 
@@ -143,3 +163,4 @@ Project Steering Committee:
   * [GeoTools / GeoServer Meeting 2018-01-22](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2018-01-22-td5351006.html) - Further details on testing GeoServer with Java 9 (Jan 2018)
 * [GeoTools / GeoServer Meeting 2018-08-07 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-meeting-minutes-August-7th-2018-td5373736.html)
 * [EE4J Projects - Technical Direction](https://www.eclipse.org/ee4j/direction.php)
+* [Java Dependency Analysis Tool](https://wiki.openjdk.java.net/display/JDK8/Java+Dependency+Analysis+Tool)
