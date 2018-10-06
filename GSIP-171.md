@@ -40,16 +40,6 @@ Out of scope:
 
 * Jakarta EE 8.0 is not expected to release until 2019 Q1, our work will continue to track JavaEE (and thus be limited to the classpath).
 
-### Code Sprint 2018 Q4
-
-To reduce travel costs we are looking at supporting multiple locations: North America and Europe.
-
-We have some funding via OSGeo (thanks!) and will put together a sponsorship program to support this work.
-
-* https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint
-
-Update: We have enough participants to run the sprint, many are working remotely to reduce costs. While this will impact productivity we will do our best to make effective use of everyones time.
-
 ### Dependency Review / Update / Replace
 
 Java 11 places additional restrictions on reflection and new versions of many of our dependencies are available:
@@ -182,3 +172,7 @@ Project Steering Committee:
 * [EE4J Projects - Technical Direction](https://www.eclipse.org/ee4j/direction.php)
 * [Java Dependency Analysis Tool](https://wiki.openjdk.java.net/display/JDK8/Java+Dependency+Analysis+Tool)
 * [Five Command Line Options To Hack The Java Module System](https://blog.codefx.org/java/five-command-line-options-hack-java-module-system/)
+* https://wiki.osgeo.org/wiki/Java_2018_Code_Sprint
+** To reduce travel costs we are looking at supporting multiple locations: North America and Europe.
+** We have some funding via OSGeo (thanks!) and will put together a sponsorship program to support this work.
+** Update: We have enough participants to run the sprint, many are working remotely to reduce costs. While this will impact productivity we will do our best to make effective use of everyones time.
