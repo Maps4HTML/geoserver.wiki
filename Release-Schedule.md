@@ -8,7 +8,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 2019-03-18  | 20.3            | 2.14.3           | 1.14          |                        | 8     | maintenance release
 2019-02-18  | 21.0            | 2.15.0           | 1.15          |                        | 8, 11 | stable release
 2019-01-18  | 20.2            | 2.14.2           | 1.14.2        |                        | 8     | stable release
-2019-01-18  | 21-RC           | 2.15-RC          | 1.15-RC       |                        | 8.    | release candidate
+2019-01-18  | 21-RC           | 2.15-RC          | 1.15-RC       |                        | 8, 11 | release candidate
 
 
 ## 2018
