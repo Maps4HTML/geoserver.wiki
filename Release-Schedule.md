@@ -3,12 +3,12 @@ each release.
 
 ## 2019
 
-Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Environment     | Note
-------------|-----------------|------------------|---------------|------------------------|-----------------|--------------
-2019-03-18  | 20.3            | 2.14.3           | 1.14          |                        | Java 8          | maintenance release
-2019-02-18  | 21.0            | 2.15.0           | 1.15          |                        | Java 8, Java 11 | stable release
-2019-01-18  | 20.2            | 2.14.2           | 1.14.2        |                        | Java 8.         | stable release
-2019-01-18  | 21-RC           | 2.15-RC          | 1.15-RC       |                        | Java 8, Java 11 | release candidate
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
+------------|-----------------|------------------|---------------|------------------------|-------|--------------
+2019-03-18  | 20.3            | 2.14.3           | 1.14          |                        | 8     | maintenance release
+2019-02-18  | 21.0            | 2.15.0           | 1.15          |                        | 8, 11 | stable release
+2019-01-18  | 20.2            | 2.14.2           | 1.14.2        |                        | 8     | stable release
+2019-01-18  | 21-RC           | 2.15-RC          | 1.15-RC       |                        | 8.    | release candidate
 
 
 ## 2018
