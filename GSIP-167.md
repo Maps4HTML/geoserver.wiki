@@ -122,7 +122,6 @@ log4j.category.org.geowebcache.seed.TruncateTask=WARN
 
 * XML is the most common example
 * Loggers are declared in the reverse order from most specific to least specific by convention, additivity controls if the logger passes the message up to its parent
-* Could not sort out exactly how geoserver.log RollingFileAppender defaults worked previously
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -133,12 +132,12 @@ log4j.category.org.geowebcache.seed.TruncateTask=WARN
       <PatternLayout pattern="%d{dd MMM HH:mm:ss} [%t] %-5level %logger{2} - %m%n"/>
     </Console>
     <RollingFile name="geoserverlogfile" fileName="logs/geoserver.log"
-      filePattern="logs/geoserver%i.log">
+      filePattern="logs/geoserver.log.%i">
         <PatternLayout>
             <Pattern>%d %p [%c{2}] - %m%n</Pattern>
         </PatternLayout>
         <Policies>
-            <SizeBasedTriggeringPolicy size="50 MB" />
+            <SizeBasedTriggeringPolicy size="10 MB" />
         </Policies>
         <DefaultRolloverStrategy max="3" />
     </RollingFile>
