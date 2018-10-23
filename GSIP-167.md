@@ -120,8 +120,11 @@ log4j.category.org.geowebcache.seed.TruncateTask=WARN
 
 ### Log4j 2.1 DEFAULT_LOGGING.xml Migration
 
-* XML is the most common example
-* Loggers are declared in the reverse order from most specific to least specific by convention, additivity controls if the logger passes the message up to its parent
+* XML is the most common in examples so I am using it here
+* This is a port of our DEFAULT_LOGGING.properties configuration and does reflect new features or naming conventions
+* Style convention has loggers listed in order from most specific to the least specific root logger
+* Loggers "additivity" controls if the logger passes the message up to its parent
+* Each Loggers is listing multiple AppenderRef to send to stout and geoserverlogfile
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
