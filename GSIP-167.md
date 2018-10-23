@@ -47,7 +47,7 @@ For more information https://logging.apache.org/log4j/2.x/manual/configuration.h
 
 GeoServer data directory contains named log4j configuration files, these log4j properties files are by their nature brittle and we should not expect to reuse them (they contain the class names of specific appenders which may of changed for log4j 2.x).
 
-When configured with an empty data directory their is a series of "named" log4j property file configurations that are unpacked into the data directory folder.
+When configured with an empty data directory there is a series of "named" log4j property file configurations that are unpacked into the data directory folder.
 
 Using this functionality:
 * each time we can detect an old named "built-in" log4j properties file we could replace it with the one baked into the WAR.
@@ -78,3 +78,56 @@ Project Steering Committee:
 
 * https://interviewbubble.com/log4j-1-2-is-broken-on-java-9-java-logging/
 * [Log4j upgrade... like right now... yep, I mean it](http://osgeo-org.1560.x6.nabble.com/Log4j-upgrade-like-right-now-yep-I-mean-it-tp5382738.html) (geoserver-devel)
+
+## Reference
+
+Log4j 1.2 DEFAULT_LOGGING.properties:
+
+```
+## This log4j configuration file needs to stay here, and is used as the default logging setup
+## during data_dir upgrades and in case the chosen logging config isn't available.
+
+log4j.rootLogger=WARN, geoserverlogfile, stdout
+
+log4j.appender.stdout=org.apache.log4j.ConsoleAppender
+log4j.appender.stdout.layout=org.apache.log4j.PatternLayout
+log4j.appender.stdout.layout.ConversionPattern=%d{dd MMM HH:mm:ss} %p [%c{2}] - %m%n
+
+
+log4j.appender.geoserverlogfile=org.apache.log4j.RollingFileAppender
+# Keep three backup files.
+log4j.appender.geoserverlogfile.MaxBackupIndex=3
+# Pattern to output: date priority [category] - message
+log4j.appender.geoserverlogfile.layout=org.apache.log4j.PatternLayout
+log4j.appender.geoserverlogfile.layout.ConversionPattern=%d %p [%c{2}] - %m%n
+
+log4j.category.log4j=FATAL
+
+log4j.category.org.geotools=WARN
+log4j.category.org.geotools.factory=WARN
+log4j.category.org.geoserver=INFO
+log4j.category.org.vfny.geoserver=INFO
+
+log4j.category.org.springframework=WARN
+
+log4j.category.org.geowebcache=INFO
+log4j.category.org.geowebcache.seed.TruncateTask=WARN
+```
+
+Log4j 2.1 DEFAULT_LOGGING.xml:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+  <Appenders>
+    <Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="%d{dd MMM HH:mm:ss} [%t] %-5level %logger{2} - %m%n"/>
+    </Console>
+  </Appenders>
+  <Loggers>
+    <Root level="error">
+      <AppenderRef ref="Console"/>
+    </Root>
+  </Loggers>
+</Configuration>
+```
