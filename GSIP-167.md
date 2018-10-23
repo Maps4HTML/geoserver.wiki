@@ -26,17 +26,20 @@ We are using log4j 1 series which has ended, Log4J 2.8.2 and newer is compatible
 
 ## Proposal
 
-We are currently using:
+Updating the following:
 
-* log4j - 1.2.17
-* org.slf4j - 1.6.4
-* commons-logging - 1.1.1
-* "java utility logging" - built into jre
+| library        | version          | upgrade  |
+|----------------|-----------------:|----------:|
+| log4j          |       1.2.17 | 2.11.1 |
+| org.slf4j | 1.6.4 | |
+| commons-logging | 1.1.1 | |
+| "java utility logging" | built-in | |
 
 Upgrading to log4j 2 provides:
 
 * XML, JSON, YAML, or Java properties syntax (included nested properties)
-* compatibility with log4j 'chainsaw" GUI
+* Compatibility with log4j 'chainsaw" GUI
+* Log4j 1.2 as a [small incompatibility](https://interviewbubble.com/log4j-1-2-is-broken-on-java-9-java-logging/) with Java 11 that may or may not affect us.
 
 For more information https://logging.apache.org/log4j/2.x/manual/configuration.html
 
@@ -66,13 +69,12 @@ Project Steering Committee:
 * Brad Hards: 
 * Christian Mueller: 
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2014-04-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2016-05-12-tt5142734.html)
+* https://interviewbubble.com/log4j-1-2-is-broken-on-java-9-java-logging/
+* [Log4j upgrade... like right now... yep, I mean it](http://osgeo-org.1560.x6.nabble.com/Log4j-upgrade-like-right-now-yep-I-mean-it-tp5382738.html) (geoserver-devel)
