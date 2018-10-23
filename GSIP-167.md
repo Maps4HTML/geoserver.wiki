@@ -118,17 +118,63 @@ log4j.category.org.geowebcache.seed.TruncateTask=WARN
 
 Log4j 2.1 DEFAULT_LOGGING.xml:
 
+* XML is the most common example
+* Loggers are declared in the reverse order from most specific to least specific by convention, "additivity"
+* 
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <Configuration status="WARN">
   <Appenders>
-    <Console name="Console" target="SYSTEM_OUT">
+    <Console name="stout" target="SYSTEM_OUT">
       <PatternLayout pattern="%d{dd MMM HH:mm:ss} [%t] %-5level %logger{2} - %m%n"/>
     </Console>
+    <RollingFile name="geoserverlogfile"
+                 fileName="logs/geoserver.log"
+      filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz">
+        <PatternLayout>
+            <Pattern>%d %p [%c{2}] - %m%n</Pattern>
+        </PatternLayout>
+        <Policies>
+            <OnStartupTriggeringPolicy />
+            <TimeBasedTriggeringPolicy />
+            <SizeBasedTriggeringPolicy size="50 MB" />
+        </Policies>
+        <DefaultRolloverStrategy max="20" />
+    </RollingFile>
   </Appenders>
   <Loggers>
-    <Root level="error">
-      <AppenderRef ref="Console"/>
+
+    <Logger name="log4j.category.org.geowebcache.seed.TruncateTask" additivity="false" level="warn">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+    <Logger name="log4j.category.org.geowebcache" additivity="false" level="info">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+
+    <Logger name="log4j.category.org.springframework" additivity="false" level="warn">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+
+    <Logger name="log4j.category.org.vfny.geoserver" additivity="false" level="info">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+    <Logger name="log4j.category.org.geoserver" additivity="false" level="info">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+    <Logger name="log4j.category.org.geoserver" additivity="false" level="info">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+
+    <Root level="warn">
+      <AppenderRef ref="stout"/>
+      <AppenderRef ref="geoserverlog"/>
     </Root>
   </Loggers>
 </Configuration>
