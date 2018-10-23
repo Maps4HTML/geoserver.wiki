@@ -80,10 +80,12 @@ Project Steering Committee:
 * [Log4j upgrade... like right now... yep, I mean it](http://osgeo-org.1560.x6.nabble.com/Log4j-upgrade-like-right-now-yep-I-mean-it-tp5382738.html) (geoserver-devel)
 * https://logging.apache.org/log4j/2.x/manual/layouts.html#PatternLayout
 * https://stackify.com/log4j2-java/
+* https://howtodoinjava.com/log4j2/log4j-2-xml-configuration-example/
 
 ## Reference
 
-Log4j 1.2 DEFAULT_LOGGING.properties:
+### Log4j 1.2 DEFAULT_LOGGING.properties
+
 
 ```
 ## This log4j configuration file needs to stay here, and is used as the default logging setup
@@ -116,33 +118,32 @@ log4j.category.org.geowebcache=INFO
 log4j.category.org.geowebcache.seed.TruncateTask=WARN
 ```
 
-Log4j 2.1 DEFAULT_LOGGING.xml:
+### Log4j 2.1 DEFAULT_LOGGING.xml Migration
 
 * XML is the most common example
-* Loggers are declared in the reverse order from most specific to least specific by convention, "additivity"
-* 
+* Loggers are declared in the reverse order from most specific to least specific by convention, additivity controls if the logger passes the message up to its parent
+* Could not sort out exactly how geoserver.log RollingFileAppender defaults worked previously
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <Configuration status="WARN">
+
   <Appenders>
     <Console name="stout" target="SYSTEM_OUT">
       <PatternLayout pattern="%d{dd MMM HH:mm:ss} [%t] %-5level %logger{2} - %m%n"/>
     </Console>
-    <RollingFile name="geoserverlogfile"
-                 fileName="logs/geoserver.log"
-      filePattern="logs/$${date:yyyy-MM}/app-%d{MM-dd-yyyy}-%i.log.gz">
+    <RollingFile name="geoserverlogfile" fileName="logs/geoserver.log"
+      filePattern="logs/geoserver%i.log">
         <PatternLayout>
             <Pattern>%d %p [%c{2}] - %m%n</Pattern>
         </PatternLayout>
         <Policies>
-            <OnStartupTriggeringPolicy />
-            <TimeBasedTriggeringPolicy />
             <SizeBasedTriggeringPolicy size="50 MB" />
         </Policies>
-        <DefaultRolloverStrategy max="20" />
+        <DefaultRolloverStrategy max="3" />
     </RollingFile>
   </Appenders>
+
   <Loggers>
 
     <Logger name="log4j.category.org.geowebcache.seed.TruncateTask" additivity="false" level="warn">
@@ -167,7 +168,16 @@ Log4j 2.1 DEFAULT_LOGGING.xml:
       <AppenderRef ref="traceLog" />
       <AppenderRef ref="Console" />
     </Logger>
-    <Logger name="log4j.category.org.geoserver" additivity="false" level="info">
+    <Logger name="log4j.category.org.geotools.factor" additivity="false" level="warn">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+    <Logger name="log4j.category.org.geotools" additivity="false" level="warn">
+      <AppenderRef ref="traceLog" />
+      <AppenderRef ref="Console" />
+    </Logger>
+
+    <Logger name="log4j.category.log4j" additivity="false" level="fatal">
       <AppenderRef ref="traceLog" />
       <AppenderRef ref="Console" />
     </Logger>
