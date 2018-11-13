@@ -57,7 +57,21 @@ interface ServiceLayerVoter {
 }
 ````
 
+The interface will be added in gs-main, one of the above filters will be registered in the application context in each service module that need selective resource behavior (WFS, WCS, GWC).
+
+In order to limit availability of layers to services a [CatalogFilter](https://github.com/geoserver/geoserver/blob/6e9e25c0c7cdda9ada9f33f8255130d3afc76801/src/main/src/main/java/org/geoserver/security/CatalogFilter.java) will be implemented, mimicking the behavior of the existing [DisabledResourcefilter](https://github.com/geoserver/geoserver/blob/6e9e25c0c7cdda9ada9f33f8255130d3afc76801/src/main/src/main/java/org/geoserver/security/DisabledResourceFilter.java), that is:
+* Verify if the current request is a OGC one, and what service is being used
+* Verify if the layer has selective service configuration
+* Hide the layer if the service in question is in the list of the disabled services (case insensitive)
+
 ### Backwards Compatibility
+
+There are two backwards compatibility scenarios that need to be considered:
+* Users upgrading the data directory from a version that did not have selective service configurations
+* Users plugging-in a new service while selective service configurations are already in place
+
+The first set of users, upgrading, will miss the ``serviceConfiguration`` flag, which defaults to false, preserving operation of all services.
+The second set of users, adding a new service while having the selective configuration enabled, won't have the service name in the ``disabledServices`` list, hence enabling the service by default on all layers (this default is debatable, there is not "right" solution, but adding a service that cannot be used out of the box because layers do not list it seems problematic, if the issue is security related users can switch to use a proper security system instead).
 
 ## Feedback
 
