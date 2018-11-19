@@ -30,7 +30,7 @@ UI wise, we are going to add a service selection configuration in the publishing
 
 ![Service layer settings](https://raw.githubusercontent.com/wiki/geoserver/geoserver/layer_service_selection.png)
 
-Configuration wise, this is going to be backed by two new properties in the LayerInfo:
+Configuration wise, this is going to be backed by two new properties in the ResourceInfo:
 * serviceConfiguration, ``boolean``
 * disabledServices, ``List<String>``
 
@@ -47,13 +47,13 @@ As a result, an extension point is going to be added that will vote on the suita
  * Allows to verify is a given layer is suitable for publishing on a given service. A single negative vote will 
  * make the service disappear from the selective service layer UI 
  */
-interface ServiceLayerVoter {
+interface ServiceResourceVoter {
 
    /**
     * Returns true if the services is not considered suitable for the given layer. In case the answer 
     * is unknown by this voter, false will be returned
     */
-   boolean hideService(String service, LayerInfo layer);
+   boolean hideService(String service, ResourceInfo resource);
 }
 ````
 
@@ -63,6 +63,8 @@ In order to limit availability of layers to services a [CatalogFilter](https://g
 * Verify if the current request is a OGC one, and what service is being used
 * Verify if the layer has selective service configuration
 * Hide the layer if the service in question is in the list of the disabled services (case insensitive)
+
+REST API wise, the new attributes are going to show up in the resource description endpoint, the changes will make sure the new attributes show up properly in the XML/JSON outputs.
 
 ### Backwards Compatibility
 
