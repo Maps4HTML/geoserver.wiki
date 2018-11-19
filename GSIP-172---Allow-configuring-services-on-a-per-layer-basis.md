@@ -91,7 +91,7 @@ Project Steering Committee:
 * Ben Caradoc-Davies: 
 * Brad Hards: +1
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
