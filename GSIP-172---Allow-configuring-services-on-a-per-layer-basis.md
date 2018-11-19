@@ -66,6 +66,8 @@ In order to limit availability of layers to services a [CatalogFilter](https://g
 
 REST API wise, the new attributes are going to show up in the resource description endpoint, the changes will make sure the new attributes show up properly in the XML/JSON outputs.
 
+Finally, we are going to add a new setting (system/env/servlet context variable) named ``org.geoserver.service.disabled`` which accepts a comma separated list of services that should be disabled by default, in case the resource in question has no explicit configuration.
+
 ### Backwards Compatibility
 
 There are two backwards compatibility scenarios that need to be considered:
