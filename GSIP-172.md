@@ -87,14 +87,13 @@ Since adding a new service is a matter of installing extensions and restarting t
 Project Steering Committee:
 
 * Alessio Fabiani: 
-* Andrea Aime: 
-* Ben Caradoc-Davies: 
+* Andrea Aime: +1
 * Brad Hards: +1
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +1
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini:  +1
 
 ## Links
 
