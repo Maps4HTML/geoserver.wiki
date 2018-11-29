@@ -16,6 +16,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
 * [GSIP 169 - WPS Extension "GetExecutions" Operation](GSIP-169)
+* [GSIP 172 - Allow configuring services on a per layer basis](GSIP-172)
 
 Completed Proposals
 ===================
