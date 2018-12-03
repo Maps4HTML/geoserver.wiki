@@ -222,6 +222,11 @@ Categorized vector data example
 }
 ```
 
+### Style pre-processing and code re-use
+
+The legend is generated from the style by means of filtering and pre-processing the style. The pre-processing is present in the BufferedImageLegendGraphicBuilder, and should possibly be extracted in a separate class (might be a base class or an external worker class, which ultimately returns a list of Rule objects).
+
+
 
 ### State
 
