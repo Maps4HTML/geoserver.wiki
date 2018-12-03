@@ -8,7 +8,7 @@ GeoServer should be able to generate a JSON representation of a legend that can 
 
 ### Proposed By
 
-Andrea Aime - Ian Turton
+Andrea Aime
 
 ### Assigned to Release
 
@@ -43,12 +43,12 @@ The overall JSON structure would look as follows:
 }
 ```
 
-The basic JSON structure is a “Legend” object containing an array of Rule objects (see examples section at the end of the document). 
+The basic JSON structure is a ``Legend`` object containing an array of ``Rule`` objects (also see examples section at the end of the document). 
 
-Each Rule object has a title (to be shown in the legend), a filter, a z-order (derived from the current FeatureTypeStyle order, used to determine where the rule stacks up), and an array of symbolizers. The rule does not have a min/max scale denominator, as those should have been filtered during the GetLegendGraphic request, indicating the current scale.
+Each ``Rule`` object has a ``title`` (to be shown in the legend), a ``filter``, a ``z-order`` (derived from the current FeatureTypeStyle order, used to determine where the rule stacks up), and an array of symbolizers. The rule does not have a min/max scale denominator, as those should have been filtered during the GetLegendGraphic request, indicating the current scale.
 
-Each Symbolizer has a type (“Line”, “Point”, “Polygon”, “Text”, “Raster”) and contains the visual properties of the corresponding SLD visual object, using as JSON property name the same name as the corresponding CSSProperty.
-Properties that have no visual value, such as the symbolizer geometry or most vendor options (e.g., label priority, label placement), are to be omitted. In case of doubt, the GeoCSS property names will be used.
+Each ``Symbolizer`` has a type (``Line``, ``Point``, ``Polygon``, ``Text``, ``Raster``) and contains the visual properties of the corresponding SLD visual object, using as JSON property name the same name as the corresponding CSSProperty. For other properties, in case of doubt, the GeoCSS property names will be used.
+Properties that have no visual value, such as the symbolizer geometry or most vendor options (e.g., label priority, label placement), are not going to be included. 
 
 ### Filters and dynamic properties
 
@@ -63,13 +63,13 @@ Filters, as well as any property depending on feature attributes, will be encode
 
 The point symbology can be complex to represent in JSON. 
 
-In general, all point symbolizer, graphic strokes, fill strokes will have a “url” property where they can retrieve the symbol in question, along with a “size” and a “rotation” property for eventual re-scaling.
+In general, all point symbolizer, graphic strokes, fill strokes will have a ``url`` property where they can retrieve the symbol in question, along with a ``size`` and a ``rotation`` property for eventual re-scaling.
 
-The “url” is going to be always backed by the existing KML IconService, which is going to be moved to the WMS module for re-use. The classes in that module also provide facilities for extracting the necessary properties from the style and build the URL.
+The ``url`` is going to be always backed by the existing KML ``IconService``, which is going to be moved to the WMS module for re-use. The classes in that module also provide facilities for extracting the necessary properties from the style and build the URL.
 
-In addition to that, simple external graphic will also have a “external-graphic-url” property pointing to the external graphic, and a “external-graphic-type” reporting the type of referenced image, just like in SLD.
+In addition to that, simple external graphic will also have a ``external-graphic-url`` property pointing to the external graphic, and a ``external-graphic-type`` reporting the type of referenced image, just like in SLD.
 
-Finally, for marks a “mark” property with the mark name will be provided, along with fill and stroke related properties to allow rebuilding the simplest symbols on the client side too, e.g.:
+Finally, for marks a ``mark`` property with the mark name will be provided, along with fill and stroke related properties to allow rebuilding the simplest symbols on the client side too, e.g.:
 
 ```
 {
