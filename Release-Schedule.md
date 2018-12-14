@@ -15,7 +15,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
 ------------|-----------------|------------------|---------------|------------------------|---------------------
-2018-12-18  | 19.4            | 2.13.4           | 1.13.4        |                        |  maintenance release
+2018-12-18  | 19.4            | 2.13.4           | 1.13.4        | Alessandro, Andrea     |  maintenance release
 2018-11-18  | 20.1            | 2.14.1           | 1.14.1        | Jody, Torben           |  stable release
 2018-10-18  | 19.3            | 2.13.3           | 1.13.4        | Alessandro, Andrea            |  maintenance release
 2018-09-18  | 20.0            | 2.14.0           | 1.14.0        | Torben, Kevin          |  initial release
