@@ -230,8 +230,8 @@ The legend is generated from the style by means of filtering and pre-processing 
 
 ### State
 
-* [x] Under Discussion
-* [ ] In Progress
+* [ ] Under Discussion
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -252,11 +252,11 @@ Project Steering Committee:
 * Andrea Aime: 
 * Ben Caradoc-Davies: 
 * Brad Hards: +0
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini: +0 
 
 ## Links
 
