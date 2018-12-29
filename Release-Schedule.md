@@ -15,6 +15,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Note
 ------------|-----------------|------------------|---------------|------------------------|---------------------
+2018-12-29  | 21-M0           | 2.15-M0          | 1.15-M0.      | Jody                   | milestone java 11 release
 2018-12-18  | 19.4            | 2.13.4           | 1.13.4        | Alessandro, Andrea     |  maintenance release
 2018-11-18  | 20.1            | 2.14.1           | 1.14.1        | Jody, Torben           |  stable release
 2018-10-18  | 19.3            | 2.13.3           | 1.13.4        | Alessandro, Andrea            |  maintenance release
