@@ -8,13 +8,13 @@ Jody Garnett
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.15-RC scheduled for February 2019.
+This proposal is for GeoServer 2.15-M0 released in early 2019.
 
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
+* [x] In Progress
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
@@ -34,7 +34,7 @@ Required:
 
 Desirable:
 
-* 
+* Single set of download artifacts usable on both Java 8 and Java 11.
 
 Out of scope:
 
@@ -189,7 +189,7 @@ Project Steering Committee:
 * Ben Caradoc-Davies: 
 * Brad Hards: 
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
