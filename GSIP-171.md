@@ -214,3 +214,5 @@ Project Steering Committee:
 
 * Pull Requests:
   * Initial support for JDK11: https://github.com/geoserver/geoserver/pull/3182
+
+* Issue Tracker: [GEOS-9082](https://osgeo-org.atlassian.net/browse/GEOS-9082)
