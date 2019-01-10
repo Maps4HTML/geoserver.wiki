@@ -5,13 +5,15 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 173 - GetLegendGraphic JSON output format](GSIP-173)
+
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
+
+* [GSIP 173 - GetLegendGraphic JSON output format](GSIP-173)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -27,7 +29,7 @@ GeoServer 2.15
 * [GSIP 171 - Java 18.9 Compatibility](GSIP-171)
 * [GSIP 170 - Promote SLDservice module to Extension](GSIP-170)
 * [GSIP 169 - WPS Extension "GetExecutions" Operation](GSIP-169)
-* [GSIP 164 - Promote geofence modules from Community to Extension](GSIP-164)
+* [GSIP 164 - Promote GeoFence modules from Community to Extension](GSIP-164)
 
 GeoServer 2.14
 
