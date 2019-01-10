@@ -248,9 +248,8 @@ The legend is generated from the style by means of filtering and pre-processing 
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
-* Ben Caradoc-Davies: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Brad Hards: +0
 * Ian Turton: +1
 * Jody Garnett: +1
