@@ -1,4 +1,4 @@
-This page assumes you want to ask for a new feature, or an improvement, in GeoServer (or GeoTools), describes what expectations you should have, and how to proceed for its successful integration into the code base.
+This page assumes you want to ask for a bug fix, improvement or new feature in GeoServer (or GeoTools), describes what expectations you should have, and how to proceed for its successful integration into the code base.
 
 ## Asking for a new feature/improvement
 
@@ -6,20 +6,23 @@ When considering a new feature or an improvement to an existing functionality th
 * Making sure the request is accepted by the community in terms of the functionality it provides, its interaction with the existing functional bits, the eventual protocol/GUI developments, and internal development
 * Putting enough developer resources behind the idea to make it happen
 
+Bug fixing wise, normally only the second item applies, even thought sometimes what looks like a bug some some is an intended feature for others, so a bit of discussion never hurts.
+
 ### Discussion
 
-The first item is normally achieved by open discussion: get on the GeoServer mailing lists and discuss the new functionality, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
+The first item is normally achieved by open discussion: get on the GeoServer mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
 
 Which mailing list works best depends on your background:
-* If you are a developer and will implement the functionality, probably go directly to the geoserver-devel list
-* If you are not going to develop the functionality yourself, best to stick on the geoserver-users mailing list instead
+* If you are a developer and will implement the change, probably go directly to the geoserver-devel list
+* If you are not going to develop the change yourself, best to stick on the geoserver-users mailing list instead
 
 ### Resourcing
 
-Finding development resources is up to you and the other people interested in the feature/improvement. 
-Sharing an idea, hoping that someone will implement it, in his/her spare time, within any useful deadline for your consumption, is normally a recipe for failure.
+Finding development resources is up to you and the other people interested in the fix/improvement/feature. 
+Sharing an idea or a problem, hoping that someone will implement/solve it, in his/her spare time, within any useful deadline for your consumption, is normally a recipe for failure.
 
 In fact, we want to discourage people to just opening "feature request" and "improvement" tickets unless they have successfully discussed and resourced the idea beforehand. These tickets are also systematically closed after one year of inactivity (bug reports are kept indefinitely instead).
+Bug reports are instead welcomed, just be aware that there is no expected deadline to get a fix for it.
 
 The two main forms of "resources" are your own time, and money.
 
