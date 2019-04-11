@@ -8,6 +8,12 @@ When considering a new feature or an improvement to an existing functionality th
 
 Bug fixing wise, normally only the second item applies, even thought sometimes what looks like a bug some some is an intended feature for others, so a bit of discussion never hurts.
 
+If the above is a surprise to you, especially regarding bug fixing, please remember that the [GPL license](https://www.gnu.org/licenses/gpl-2.0.en.html) is clear about that (verbatim copy here, just removed the all caps):
+
+``The entire risk as to the quality and performance of the program is with you. Should the program prove defective, you assume the cost of all necessary servicing, repair or correction``
+
+This should not stop you from reporting bugs you've found to the project, that's actually a useful step, but it does not come with any guarantee regarding resolution its eventual delivery time.
+
 ### Discussion
 
 The first item is normally achieved by open discussion: get on the GeoServer mailing lists and discuss the change, providing as much context as possible, and be open to others chiming in and providing improvements, perspectives on how it interacts with the other bits, and so on. 
