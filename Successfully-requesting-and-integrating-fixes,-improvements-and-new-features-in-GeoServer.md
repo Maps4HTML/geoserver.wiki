@@ -42,7 +42,7 @@ In case you cannot develop nor fully fund the change yourself, it's still a good
 
 Depending on the size and type of contribution different levels of discussion might be needed.
 
-For small improvements and isolated new features you can normally just get away with a mailing list discussion, making sure people are happy with the direction things are going, and in particular, in case of changes to a single module, it's important to make sure the module maintainer is ok with it.
+For fixes, small improvements and isolated new features, you can normally just get away with a mailing list discussion, making sure people are happy with the direction things are going, and in particular, in case of changes to a single module, it's important to make sure the module maintainer is ok with it.
 
 A feature could be its own plugin module, in that case you can just ask to create such module and code your way in without much red tape (you will be the maintainer of said module).
 
