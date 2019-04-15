@@ -8,7 +8,7 @@ When considering a new feature or an improvement to an existing functionality th
 
 Bug fixing wise, normally only the second item applies, even thought sometimes what looks like a bug some some is an intended feature for others, so a bit of discussion never hurts.
 
-If the above is a surprise to you, especially regarding bug fixing, please remember that the [GPL license](https://www.gnu.org/licenses/gpl-2.0.en.html) is clear about that (verbatim copy here, just removed the all caps):
+If the above is a surprise to you, especially regarding bug fixing, please remember that the [GPL license](https://www.gnu.org/licenses/gpl-2.0.en.html) states (verbatim copy here, just removed the all caps):
 
 ``The entire risk as to the quality and performance of the program is with you. Should the program prove defective, you assume the cost of all necessary servicing, repair or correction``
 
