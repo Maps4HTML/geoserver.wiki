@@ -12,7 +12,7 @@ If the above is a surprise to you, especially regarding bug fixing, please remem
 
 ``The entire risk as to the quality and performance of the program is with you. Should the program prove defective, you assume the cost of all necessary servicing, repair or correction``
 
-This should not stop you from reporting bugs you've found to the project, that's actually a useful step, but it does not come with any guarantee regarding resolution and associated delivery time.
+This should not stop you from [reporting bugs](https://osgeo-org.atlassian.net/projects/GEOS/summary) you've found to the project, that's actually a useful step, but it does not come with any guarantee regarding resolution and associated delivery time.
 
 ### Discussion
 
