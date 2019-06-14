@@ -28,10 +28,15 @@ Resources:
 
 This activity is difficult enough that it has not attracted a contributor, and our previous 2012 CITE Test automation was good enough that no funding a replacement has been forthcoming.
 
+This is intended as a sponsored activity:
+   
+* Gathering sponsorship from interested parties
+* [GeoServer Budget 2019](https://wiki.osgeo.org/wiki/GeoServer_Budget_2019) identified this as a priority
+
 Propose the following:
 
 1. A short term contract to setup the test harness and build scripts to automat cite tests on build.geosever.org.
-   
+    
 2. A team code sprint to pass the tests once infrastructure support is in place
 
 3. Work with OSGeo to achieve certification once tests results are available.
