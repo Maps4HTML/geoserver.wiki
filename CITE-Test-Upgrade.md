@@ -13,21 +13,32 @@ Armed with a positive test result we can as an OSGeo Project ask for OGC certifi
 
 This activity is difficult enough that it has not attracted a contributor, and our previous 2012 CITE Test automation was good enough that no funding a replacement has been forthcoming.
 
-Resource Planning:
+Activities:
 
-* 2019 Contract + Code sprint 
 * 2017 Code sprint - design and approached discussed
+proof of concept of git submodule approach
 * [[FOSS4G NA 2014 CITE Sprint]] - foss4gna activity to get developers set up to run cite tests locally
+
+Resources:
+
+* [TEAM Engine](https://github.com/opengeospatial/teamengine)
+* [geoserver-cite-tools](https://github.com/geoserver/geoserver-cite-tools) - Justin's fork from 2013
+* [geoserver-cite-tools te-2015](https://github.com/geoserver/geoserver-cite-tools/tree/te-2015) - Andrea's 
+* [geoserver data](https://github.com/geoserver/geoserver/tree/master/data) - cite data directory configurations
 
 # Approach
 
+* Use git submodule to to manage CITE data directory configurations
+  
 * Setup CITE TEAM Engine as a submodule
   
-  We can control which revision exactly we run against using this approach.
-  
-  We want to avoid making our own fork and contribute any and all test fixes to the upstream project.
+  Control which revision exactly we run against using this approach. Avoid making our own fork and contribute any and all test fixes to the upstream project.
 
-* Start up a local geoserver to test against
+* Build support scripts
+  
+  * scripts to manage temporary GeoServer in build directory
+  * scripts to manage CITE Test Database (assume PostGIS but hsql possible)
+
 * Take advantage of the CITE TEAM Engine's new REST API to run tests
 
 # CITE-Automation Contract
@@ -40,13 +51,13 @@ Setup a short-term contract, to set up the following:
  
 * Set up build jobs to test existing tests
 
-  * WCS 1.0
+  * WCS 1.0 - previously certified
   * WCS 1.1
-  * WFS 1.0
+  * WFS 1.0 - previously certified
   * WFS 1.1
-  * WMS 1.1
+  * WMS 1.1 - previously certified
   * WMS 1.3
-
+  
 # Code Sprint on Certification
 
 In the latter part of the year set up a code sprint to work on passing the tests:
@@ -62,10 +73,10 @@ In the latter part of the year set up a code sprint to work on passing the tests
 
 * Add new test that we are missing
 
-  * WFS 2.0
+  * WFS 2.0 - passed in isolation
   * WCS 2.0
   * CSW
-  * WMTS 1.0
+  * WMTS 1.0 - passed in isolation
   * WPS 1.0
   * Maybe GML and KML and GeoPackage
 
