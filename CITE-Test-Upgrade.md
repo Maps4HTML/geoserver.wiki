@@ -11,8 +11,6 @@ The OGC provide the CITE Team Engine both as a web service and as an open source
 
 Armed with a positive test result we can as an OSGeo Project ask for OGC certification, allowing us to update our website. Open source projects also have the option to be listed as a "reference implementation" (providing an instance of the server is available online for potential clients to test against).
 
-This activity is difficult enough that it has not attracted a contributor, and our previous 2012 CITE Test automation was good enough that no funding a replacement has been forthcoming.
-
 Activities:
 
 * 2017 Code sprint - design and approached discussed
@@ -26,7 +24,21 @@ Resources:
 * [geoserver-cite-tools te-2015](https://github.com/geoserver/geoserver-cite-tools/tree/te-2015) - Andrea's 
 * [geoserver data](https://github.com/geoserver/geoserver/tree/master/data) - cite data directory configurations
 
-# Approach
+# How to fix this?
+
+This activity is difficult enough that it has not attracted a contributor, and our previous 2012 CITE Test automation was good enough that no funding a replacement has been forthcoming.
+
+Propose the following:
+
+1. A short term contract to setup the test harness and build scripts to automat cite tests on build.geosever.org.
+   
+2. A team code sprint to pass the tests once infrastructure support is in place
+
+3. Work with OSGeo to achieve certification once tests results are available.
+
+4. Work with OSGeo SAC or OGC to host GeoServer configurations to act as a reference implementation.
+
+# Test Harness and Build Automation
 
 * Use git submodule to to manage CITE data directory configurations
   
