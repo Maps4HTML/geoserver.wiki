@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-
+* [GSIP 174 - Promote authkey module to Extension](GSIP-174)
 * [GSIP 167 - Log4j Upgrade](GSIP-167)
 * [GSIP 163 - Internal Documentation Provider](GSIP-163)
 
