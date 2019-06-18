@@ -53,14 +53,14 @@ At this point, the module already satisfy many of the requirements for promotion
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
-* Andrea Aime: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
 * Brad Hards: +1
 * Ian Turton: 
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 
 ## Links
 
