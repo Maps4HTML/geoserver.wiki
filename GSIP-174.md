@@ -55,7 +55,7 @@ Project Steering Committee:
 
 * Alessio Fabiani: 
 * Andrea Aime: 
-* Brad Hards: 
+* Brad Hards: +1
 * Ian Turton: 
 * Jody Garnett: 
 * Jukka Rahkonen: 
