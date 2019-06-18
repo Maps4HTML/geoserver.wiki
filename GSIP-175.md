@@ -70,6 +70,6 @@ Project Steering Committee:
 
 ## Links
 
-* Email Discussion - WIP
-* Pull Request - WIP
-* Jira issue - WIP
+* [Email Discussion](https://sourceforge.net/p/geoserver/mailman/message/36697152/)
+* [Pull Request](https://github.com/geoserver/geoserver/pull/3590)
+* [Jira issue](https://osgeo-org.atlassian.net/browse/GEOS-9258)
