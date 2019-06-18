@@ -1,4 +1,4 @@
-# GSIP 175 - Promote status monitoring module from Community to Extension
+# GSIP 175 - Promote status-monitoring module from Community to Extension
 
 ## Overview
 
