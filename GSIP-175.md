@@ -44,7 +44,7 @@ At this point, the module already satisfy many of the requirements for promotion
 - [ ] The module is considered "stable" by the majority of the PSC.
 - [x] The module maintains 40% test coverage: The package scores a 96% line coverage with Jacoco.
 
-![JaCoCo Coverage](https://lh3.googleusercontent.com/rFia1gJgI6kJGDKYslBCMEE3EczcAupOIuD7ILMtqg7hthGZgNA4uHJ1bF45XPlnpoMDSGkdPPESoE9SoC1YhFpkGHRFJuwb2H7cUCrEij0S2xh7qIc1KZt3zxdMnG7JWaCbfhNaL671nuEU3mpCbRpX-NUlJK3Y43p_Nc-lfdKnzNnoQUBP89COCFEGNxjtXHNTRR7y9RQ5l3EGqJ77izejvBrMl7qeWiRby6KTC6Bco3PNbs_7cLZS9VITeErc_HPFnXN2NaYj7CjgS1yThnF-fY_lC-uDIxyO9m3BZokOmpHHnmUpR64L0AfMVx_2CN0o8CpyDcDtkMscFu51ahM8AO2A34iwgeAe0c8PSKpCWJGV7M4slLCrUsgOwvn1yBVJdNcsQRDna4D2Z_VbVn1xu7fR5uCgP0B9fcoe031QcC_s7QEG44_ZJZFYhXc_OTkUDKtN9bzjkmjMUBABm-lW5gWJYe1dYpHA7usXmphYee0BRHOxQNdc04mPHkqJsXoNzYjuabMvJL5BrgkFlZITAZFBmnmfE3Ndm2cN9Wr6z3fYTPmGmymu-VoRzxcb3WcbQVD09OzZJFxkaBDzZBk0mBm6kfWORumVnDhrBu6vu5qavpXswbFZK03Wwsct4thR7JhttbUXnxk_vrt8jszmksVKzlg=w1188-h179-no)
+![JaCoCo Coverage](https://github.com/nmco/wiki-images/blob/master/GSIP-175/status-monitoring-jacoco.png)
 
 - [x] The module has no IP violations.
 - [x] The module has a page in the user manual, [Status Monitoring](https://docs.geoserver.org/latest/en/user/community/status-monitoring/index.html)
