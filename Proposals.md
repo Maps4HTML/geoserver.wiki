@@ -26,7 +26,7 @@ public release.
 
 GeoServer 2.15
 
-
+* [GSIP 173 - GetLegendGraphic JSON output format](GSIP-173)
 * [GSIP 172 - Allow configuring services on a per layer basis](GSIP-172)
 * [GSIP 171 - Java 18.9 Compatibility](GSIP-171)
 * [GSIP 170 - Promote SLDservice module to Extension](GSIP-170)
@@ -35,7 +35,6 @@ GeoServer 2.15
 
 GeoServer 2.14
 
-* [GSIP 173 - GetLegendGraphic JSON output format](GSIP-173)
 * [GSIP 166 - Nearest match support in WMS dimension implementation](GSIP-166)
 * [GSIP 168 - Skip beta releases and remove feature freeze](GSIP-168)
 
