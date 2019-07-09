@@ -26,12 +26,14 @@ Request for proposals to be sent to geoserver-devel:
 >
 > GeoServer Project Steering Committee
 
-### Budget and Sponsorship
+### Budget
 
 Budget for this activity:
 
 * $5000 - OSGeo [GeoServer Budget 2019](https://wiki.osgeo.org/wiki/GeoServer_Budget_2019) 
 * $5000 - Sponsorship fundraising target
+
+### Sponsorship
 
 As this activity covers operational improvements sponsorship structure is limited in number, and set at higher level than our traditional code-sprint activities:
 
