@@ -2,19 +2,40 @@
 
 ## Overview
 
-Request for proposal to automated CITE tests on build.geoserver.org, seeking automated testing of nightly builds using OGC [TEAM Engine[(https://github.com/opengeospatial/teamengine). 
+This proposal is to announce a "request for proposal" seeking a solution for automated CITE [TEAM Engine[(https://github.com/opengeospatial/teamengine) tests for build.geoserver.org within a budget of approximately $10,000 USD.
 
-As per [[CITE-Test-Upgrade]]:
+This approach is divided into three phases:
 
-1. Phase I: RFP for CITE test automation
+1. GSIP-176 Request for Proposal for CITE test automation. 
 
-2. Phase II: Code sprint activity to pass tests
+2. Implementation and delivery of Automated CITE tests.
 
-Note that *build.geoserver.org* orchestration is managed by planet.federal.com, proposals should include some time to assist with deployment into this environment.
+3. Code sprint activity to pass tests.
 
-### Request for Proposal
+This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] which were unsuccessful.
 
-Request for proposals to be sent to geoserver-devel:
+### Requirements
+
+* Required: Proposals are REQUIRED to run CITE [TEAM Engine[(https://github.com/opengeospatial/teamengine) tests against a "nightly build" of GeoServer.
+* Required: Proposal MUST provide testing of WMS, WFS and WCS CITE tests to match the capabilities of the system we are replacing. Special care is required for the WFS-T tests which cover transactions that modify a local database.
+* Optional: Proposals MAY include testing of additional protocols (WMTS, WPS) tests.
+* Recommended: Proposals SHOULD describe how the testing of additional protocols (WMTS, WPS) may be added as part of the design.
+* Required: Delivery is REQUIRED to meet GeoServer code contribution guidelines and include all scripts, source code, and documentation required for automated testing.
+* Required: Delivery is REQUIRED in the form Jenkins jobs on *build.geoserver.org* showing the results of CITE testing.
+* Recommended: Jobs are recommended to to delegate to scripts as shown in the [geoserver/build](https://github.com/geoserver/geoserver/tree/master/build) folder.
+* Optional: Any build scripts added as MAY be documented developer manual with instructions for running locally.
+* Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
+
+### Applications
+
+* Applicants are asked to send a quote to geoserver-devel describing their approach in sufficient detail for review.
+* GeoServer GSIP proposals are welcome for applicants wishing feedback on their proposal prior to quoting
+* During the selection process applicants are encouraged to attend bi-weekly GeoServer meeting for discussion and review.
+* GeoServer PSC is responsible for the review and selection of applications
+
+### Request for Proposal Announcement
+
+Announcement to be sent to geoserver-devel:
 
 > CITE Test Automation RFP
 > 
@@ -25,6 +46,8 @@ Request for proposals to be sent to geoserver-devel:
 > For details see [[CITE-Test-Upgrade]] and [[GISP-176]].
 >
 > GeoServer Project Steering Committee
+
+Applicants are welcome to attend bi-weekly GeoServer meeting for clarification of requirements and participate in the review process.
 
 ### Budget
 
