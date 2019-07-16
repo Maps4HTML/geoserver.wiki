@@ -25,15 +25,33 @@ This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] whi
 
 * Required: Proposals are REQUIRED to run CITE [TEAM Engine](https://github.com/opengeospatial/teamengine) tests against a "nightly build" of GeoServer.
 * Required: Proposal MUST provide testing of WMS, WFS and WCS CITE tests to match the capabilities of the system we are replacing. Special care is required for the WFS-T tests which cover transactions that modify a local database.
-* Optional: Proposals MAY include testing of additional protocols (WMTS, WPS) tests.
-* Recommended: Proposals SHOULD make use of 
-* Recommended: Proposals SHOULD describe how the testing of additional protocols (WMTS, WPS) may be added as part of the design.
+* Recommended: Poprosals SHOULD cover tests which we have passed in isolation (WFS 2.0, WMTS 1.0).
+* Optional: Proposals MAY include testing of additional protocols (WPS 1.0, GeoPkg, ...) tests.
+* Recommended: Proposals SHOULD describe how the testing of additional protocols may be added as part of the design.
 * Required: Delivery is REQUIRED to meet GeoServer code contribution guidelines and include all scripts, source code, and documentation required for automated testing.
 * Required: Delivery is REQUIRED in the form Jenkins jobs on *build.geoserver.org* showing the results of CITE testing.
 * Recommended: Jobs with any logic SHOULD delegate to scripts as shown in the [geoserver/build](https://github.com/geoserver/geoserver/tree/master/build) folder.
 * Optional: Any build scripts added as MAY be documented developer manual with instructions for running locally.
 * Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
 
+
+
+| SPECIFICATION | REQUIRED | RECOMMENDED | OPTIONAL |
+|---------------|----------|-------------|----------|
+| CSW           |          |             | optional |
+| WCS 1.0       | required |             |          |
+| WCS 1.1       | required |             |          |
+| WCS 2.0       |          | recommended |          |
+| WFS 1.0       | required |             |          |
+| WFS 1.1       | required |             |          |
+| WFS 2.0       |          | recommended |          |
+| WPS 1.0       |          |             | optional |
+| WMTS 1.0      |          | recommended |          |
+| WMS 1.1       | required |             |          |
+| WMS 1.3       | required |             |          |
+| GML           |          |             | optional |
+| KML           |          |             | optional |
+| GeoPackage    |          |             | optional |
 
 ### Clarifications, Discussion and Feedback
 
