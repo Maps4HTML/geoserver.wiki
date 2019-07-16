@@ -61,9 +61,8 @@ This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] whi
 
 * This proposal does not assume or recommend an approach, we are open to your ideas and experience!
 * The GeoServer [data](https://github.com/geoserver/geoserver/tree/master/data) folder includes configurations for many CITE tests. This may be easier to manage and reuse via a git submodule?
-* If considering use of the Team Engine Docker image and REST API, keeping in mind that this approach does not yet cover [all protocols](https://github.com/opengeospatial/teamengine-docker/issues/11).
-* This may be broken off into a distinct repository and included as a submodule 
-* We do not wish to maintain a fork of the Team Engine or tests. On the rare occasions we cannot use an official releases we would like to ensure these are managed as a submodule so we can manage exactly what revision used.
+* If considering use of the Team Engine Docker image and REST API, keeping in mind that this approach does not yet cover [all protocols](https://github.com/opengeospatial/teamengine-docker/issues/11) required.
+* We do not wish to maintain a fork of the Team Engine or tests. On the rare occasions we cannot use an official releases we would like to ensure these are managed as a submodule so we can manage exactly what revision used while we wait for a pull-request to be accepted.
 
 ### Request for Proposal Announcement
 
