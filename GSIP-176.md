@@ -23,14 +23,14 @@ This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] whi
 
 ### Requirements
 
-* Required: Proposals are REQUIRED to run CITE [TEAM Engine[(https://github.com/opengeospatial/teamengine) tests against a "nightly build" of GeoServer.
+* Required: Proposals are REQUIRED to run CITE [TEAM Engine](https://github.com/opengeospatial/teamengine) tests against a "nightly build" of GeoServer.
 * Required: Proposal MUST provide testing of WMS, WFS and WCS CITE tests to match the capabilities of the system we are replacing. Special care is required for the WFS-T tests which cover transactions that modify a local database.
 * Optional: Proposals MAY include testing of additional protocols (WMTS, WPS) tests.
 * Recommended: Proposals SHOULD make use of 
 * Recommended: Proposals SHOULD describe how the testing of additional protocols (WMTS, WPS) may be added as part of the design.
 * Required: Delivery is REQUIRED to meet GeoServer code contribution guidelines and include all scripts, source code, and documentation required for automated testing.
 * Required: Delivery is REQUIRED in the form Jenkins jobs on *build.geoserver.org* showing the results of CITE testing.
-* Recommended: Jobs are recommended to to delegate to scripts as shown in the [geoserver/build](https://github.com/geoserver/geoserver/tree/master/build) folder.
+* Recommended: Jobs with any logic SHOULD delegate to scripts as shown in the [geoserver/build](https://github.com/geoserver/geoserver/tree/master/build) folder.
 * Optional: Any build scripts added as MAY be documented developer manual with instructions for running locally.
 * Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
 
