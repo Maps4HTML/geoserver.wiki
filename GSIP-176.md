@@ -2,7 +2,7 @@
 
 ## Overview
 
-This proposal is to announce a "request for proposal" seeking a solution for automated CITE [TEAM Engine[(https://github.com/opengeospatial/teamengine) tests for build.geoserver.org within a budget of approximately $10,000 USD.
+This proposal is to announce a "request for proposal" seeking a solution for automated CITE [TEAM Engine](https://github.com/opengeospatial/teamengine) tests for build.geoserver.org within a budget of approximately $10,000 USD.
 
 This approach is divided into three phases:
 
@@ -14,11 +14,19 @@ This approach is divided into three phases:
 
 This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] which were unsuccessful.
 
+### Applications
+
+* Applicants are asked to send a quote to geoserver-devel describing their approach in sufficient detail for review.
+* GeoServer GSIP proposals are welcome for applicants wishing feedback on their proposal prior to quoting
+* During the selection process applicants are encouraged to attend bi-weekly GeoServer meeting for discussion and review.
+* GeoServer PSC is responsible for the review and selection of applications
+
 ### Requirements
 
 * Required: Proposals are REQUIRED to run CITE [TEAM Engine[(https://github.com/opengeospatial/teamengine) tests against a "nightly build" of GeoServer.
 * Required: Proposal MUST provide testing of WMS, WFS and WCS CITE tests to match the capabilities of the system we are replacing. Special care is required for the WFS-T tests which cover transactions that modify a local database.
 * Optional: Proposals MAY include testing of additional protocols (WMTS, WPS) tests.
+* Recommended: Proposals SHOULD make use of 
 * Recommended: Proposals SHOULD describe how the testing of additional protocols (WMTS, WPS) may be added as part of the design.
 * Required: Delivery is REQUIRED to meet GeoServer code contribution guidelines and include all scripts, source code, and documentation required for automated testing.
 * Required: Delivery is REQUIRED in the form Jenkins jobs on *build.geoserver.org* showing the results of CITE testing.
@@ -26,12 +34,14 @@ This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] whi
 * Optional: Any build scripts added as MAY be documented developer manual with instructions for running locally.
 * Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
 
-### Applications
 
-* Applicants are asked to send a quote to geoserver-devel describing their approach in sufficient detail for review.
-* GeoServer GSIP proposals are welcome for applicants wishing feedback on their proposal prior to quoting
-* During the selection process applicants are encouraged to attend bi-weekly GeoServer meeting for discussion and review.
-* GeoServer PSC is responsible for the review and selection of applications
+### Clarifications, Discussion and Feedback
+
+* This proposal does not assume or recommend an approach, we are open to your ideas and experience!
+* The GeoServer [data](https://github.com/geoserver/geoserver/tree/master/data) folder includes configurations for many CITE tests. This may be easier to manage and reuse via a git submodule?
+* If considering use of the Team Engine Docker image and REST API, keeping in mind that this approach does not yet cover [all protocols](https://github.com/opengeospatial/teamengine-docker/issues/11).
+* This may be broken off into a distinct repository and included as a submodule 
+* We do not wish to maintain a fork of the Team Engine or tests. On the rare occasions we cannot use an official releases we would like to ensure these are managed as a submodule so we can manage exactly what revision used.
 
 ### Request for Proposal Announcement
 
