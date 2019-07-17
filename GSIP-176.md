@@ -2,7 +2,7 @@
 
 ## Overview
 
-This proposal is to announce a "request for proposal" seeking a solution for automated CITE [TEAM Engine](https://github.com/opengeospatial/teamengine) tests for build.geoserver.org within a budget of approximately $10,000 USD.
+This proposal is to announce a "request for proposal" seeking a solution for automated CITE [TEAM Engine](https://github.com/opengeospatial/teamengine) tests for build.geoserver.org within a budget of approximately $10-20k USD.
 
 This approach is divided into three phases:
 
@@ -13,6 +13,30 @@ This approach is divided into three phases:
 3. Code sprint activity to pass tests.
 
 This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] which were unsuccessful.
+
+### Proposed By
+
+Jody Garnett
+
+### Assigned to Release
+
+This proposal is not assigned to a release.
+
+### State
+
+* [x] Under Discussion
+* [ ] In Progress
+* [ ] Completed
+* [ ] Rejected
+* [ ] Deferred
+
+### Motivation
+
+* Functional motivation is to improve GeoServer interoperability
+* Procedural motivation is to increase confidence in each release of GeoServer
+* Product motivation is to obtain CITE certification
+
+## Proposal
 
 ### Applications
 
@@ -82,10 +106,11 @@ Applicants are welcome to attend bi-weekly GeoServer meeting for clarification o
 
 ### Budget
 
-Budget for this activity:
+Budget for this activity is to $10-20k USD:
 
 * $5000 - OSGeo [GeoServer Budget 2019](https://wiki.osgeo.org/wiki/GeoServer_Budget_2019) 
-* $5000 - Sponsorship fundraising target
+* $5000 - Base fundraising target
+* $10000 - Second fundraising target
 
 ### Sponsorship
 
@@ -96,7 +121,7 @@ As this activity covers operational improvements sponsorship structure is limite
 
 To participate please email treasurer@osgeo.org to express your interest. As GeoServer is an OSGeo project your support does count towards the OSGeo sponsorship level. Keep in mind that the primary benefit of sponsoring this activity is supporting the GeoServer development team in reaching standards compliance:
 
-* This opportunity is provided for organization that can benefit from standards compliance.
+* This opportunity is provided for organizations that can benefit from standards compliance.
 
   Sponsors will be acknowledged at FOSS4G "State of GeoServer" presentations and during the OSGeo AGM. 
 
@@ -108,29 +133,18 @@ To participate please email treasurer@osgeo.org to express your interest. As Geo
 
 As with any open source activity the hands-on "in-kind" participation shown during code-sprints and ongoing commitment of our core-contributors exceed any financial contribution. Sponsorship is an opportunity to thank those who can contribute financially when we have these opportunities to do so.
 
-### Proposed By
-
-Jody Garnett
-
-### Assigned to Release
-
-This proposal is for GeoServer 2.16.
-
-### State
-
-* [x] Under Discussion
-* [ ] In Progress
-* [ ] Completed
-* [ ] Rejected
-* [ ] Deferred
-
-### Motivation
-
-## Proposal
-
 ### Backwards Compatibility
 
+This is an additional quality assurance step and can be used as quality assurance check for all active branches of GeoServer.
+
 ## Feedback
+
+* Budget has been adjusted to a range of $10-20k as we are not confident on the amount of effort required
+* Problem scope has been rephrased as requirements (required, recommended,optional) to support the request for proposal process
+* The proposal does not cover a solution
+  
+  * Ideas considered have been listed along with their known limitations
+  * CITE Team Engine Docker container REST API approach limited to to a subset of required protocols
 
 ## Voting
 
