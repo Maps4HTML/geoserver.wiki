@@ -12,7 +12,7 @@ Sponsorship and associated recognition is an opportunity for the team to thank t
 
 Sponsorship via invoice: email treasurer@osgeo.org:
 
-> *Subject:* GeoServer CITE Automation Sponsorship
+> *Subject:* GeoServer Sponsorship
 > Treasurer:
 > 
 > We would like to sponsor the GeoServer Project, as a member of the GeoServer community we recognize the value in supporting open source.
@@ -27,7 +27,7 @@ Sponsorship via invoice: email treasurer@osgeo.org:
 
 Sponsorship via invoice: email treasurer@osgeo.org:
 
-> *Subject:* GeoServer CITE Automation Sponsorship
+> *Subject:* GeoServer Sponsorship
 > Treasurer:
 > 
 > I would like to support the GeoServer Team, please send an invoice for $2000 USD.
