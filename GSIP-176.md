@@ -76,20 +76,27 @@ This proposal is not assigned to a release.
   | KML           |          |             | optional |
   | GeoPackage    |          |             | optional |
 
-* Required: Delivery is REQUIRED to meet GeoServer code contribution guidelines and include all scripts, source code, and documentation required for automated testing.
 * Required: Delivery is REQUIRED in the form Jenkins jobs on *build.geoserver.org* showing the results of CITE testing.
+  
+  * Required: Test results only are REQUIRED, tests are not expected to pass.
+
+* Required: Delivery is REQUIRED to meet GeoServer code contribution guidelines and include all scripts, source code, and documentation required for automated testing.
+
 * Recommended: Jobs with any logic SHOULD delegate to scripts as shown in the [geoserver/build](https://github.com/geoserver/geoserver/tree/master/build) folder.
 
   * Optional: Any build scripts added MAY be documented in developer manual with instructions for running  locally.
 
-* Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
+* Required: Delivery is REQUIRED to include the system prerequisites and environment setup in the form of a bash script executable on Ubuntu 18.
 
+  * Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
+  
 ### Clarifications, Discussion and Feedback
 
 * This proposal does not assume or recommend an approach, we are open to your ideas and experience!
 * The GeoServer [data](https://github.com/geoserver/geoserver/tree/master/data) folder includes configurations for many CITE tests. This may be easier to manage and reuse via a git submodule?
 * If considering use of the Team Engine Docker image and REST API, keeping in mind that this approach does not yet cover [all protocols](https://github.com/opengeospatial/teamengine-docker/issues/11) required.
 * We do not wish to maintain a fork of the Team Engine or tests. On the rare occasions we cannot use an official releases we would like to ensure these are managed as a submodule so we can manage exactly what revision used while we wait for a pull-request to be accepted.
+* Only test results are required, we do not expect tests to pass at this time, a subsequent code sprint will work on passing tests.
 
 ### Request for Proposal Announcement
 
