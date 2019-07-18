@@ -14,6 +14,10 @@ This approach is divided into three phases:
 
 This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] which were unsuccessful.
 
+![](GSIP-176/cite-team-engine.png)
+
+![](GSIP-176/cite-jobs.png)
+
 ### Proposed By
 
 Jody Garnett
@@ -38,7 +42,7 @@ This proposal is not assigned to a release.
 
 ## Proposal
 
-### Applications
+### Applicants
 
 * Applicants are asked to send a quote to geoserver-devel describing their approach in sufficient detail for review.
 * GeoServer GSIP proposals are welcome for applicants wishing feedback on their proposal prior to quoting
@@ -79,7 +83,6 @@ This proposal is not assigned to a release.
   * Optional: Any build scripts added MAY be documented in developer manual with instructions for running  locally.
 
 * Recommended: Proposals SHOULD take into account that *build.geoserver.org* orchestration is managed by planet.federal.com, any changes to Jenkins configuration should be clearly described, and time allocated support deployment into this environment.
-
 
 ### Clarifications, Discussion and Feedback
 
