@@ -176,7 +176,7 @@ Sponsorship via invoice: email treasurer@osgeo.org:
 >
 > *tabulae_geographicae.svg*
 
-Sponsorship via PayPal:
+Donation via PayPal:
 
 > 1. PayPal donate button: <br/> [![](paypal_donate.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4XZ76BZMEWZ24&source=url)
 > 2. Check the currency when donating (USD rates are provided above). <br/> ![](paypal_geoserver_donate.png)
@@ -192,12 +192,17 @@ This is an additional quality assurance step and can be used as quality assuranc
 
 ## Feedback
 
+The following feedback is now included in the above proposal:
+
 * Budget has been adjusted to a range of $10-20k as we are not confident on the amount of effort required
 * Problem scope has been rephrased as requirements (required, recommended,optional) to support the request for proposal process
 * The proposal does not cover a solution
   
   * Ideas considered have been listed along with their known limitations
   * CITE Team Engine Docker container REST API approach limited to to a subset of required protocols
+
+* Include detailed sponsorship instructions
+* Require a description of system requirements for script execution environment
 
 ## Voting
 
