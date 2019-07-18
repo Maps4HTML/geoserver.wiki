@@ -93,6 +93,9 @@ This proposal is not assigned to a release.
 ### Clarifications, Discussion and Feedback
 
 * This proposal does not assume or recommend an approach, we are open to your ideas and experience!
+  
+  * This activity does not provide a deadline, it is a suitable RnD project to fit in between short-term contracts.
+
 * The GeoServer [data](https://github.com/geoserver/geoserver/tree/master/data) folder includes configurations for many CITE tests. This may be easier to manage and reuse via a git submodule?
 * If considering use of the Team Engine Docker image and REST API, keeping in mind that this approach does not yet cover [all protocols](https://github.com/opengeospatial/teamengine-docker/issues/11) required.
 * We do not wish to maintain a fork of the Team Engine or tests. On the rare occasions we cannot use an official releases we would like to ensure these are managed as a submodule so we can manage exactly what revision used while we wait for a pull-request to be accepted.
@@ -118,8 +121,8 @@ Applicants are welcome to attend bi-weekly GeoServer meeting for clarification o
 
 Budget for this activity is to $10-20k USD:
 
-* $5000 - OSGeo [GeoServer Budget 2019](https://wiki.osgeo.org/wiki/GeoServer_Budget_2019) 
-* $5000 - Base fundraising target
+* $5000 - Initial funding from OSGeo [GeoServer Budget 2019](https://wiki.osgeo.org/wiki/GeoServer_Budget_2019) 
+* $5000 - First fundraising target
 * $10000 - Second fundraising target
 
 ### Sponsorship
