@@ -165,9 +165,11 @@ Sponsorship via invoice: email treasurer@osgeo.org:
 
 Sponsorship via PayPal:
 
+
+
 > 1. Check the currency when donating (USD rates are provided above)
 > 2. Use the "Add special instructions to the seller" field on the confirmation page to mention the activity (example "GeoServer CITE Automation")
-> 3. PayPal donate button: <br/> [![https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6Q44UMRKFDY7G)
+> 3. PayPal donate button: <br/> [![https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=4XZ76BZMEWZ24&source=url)
 
 The OSGeo Treasurer will contact both you and the GeoServer PSC to acknowledge your sponsorship:
 
