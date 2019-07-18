@@ -30,7 +30,7 @@ Sponsorship via invoice: email treasurer@osgeo.org:
 > *Subject:* GeoServer CITE Automation Sponsorship
 > Treasurer:
 > 
-> I would like to support the GeoServer CITE Automation activity, please send an invoice for $2000 USD.
+> I would like to support the GeoServer Team, please send an invoice for $2000 USD.
 >
 > I would also like to be added to the OSGeo sponsorship page as a Bronze sponsor using the attached logo.
 > 
