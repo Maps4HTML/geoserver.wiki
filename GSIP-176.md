@@ -108,10 +108,10 @@ Announcement to be sent to geoserver-devel:
 > CITE Test Automation RFP
 > 
 > GeoServer PSC has an outstanding maintenance activity to automate CITE testing for our build server
-> and have put together a budget (committee + sponsorship) of $10,000 USD towards this activity.
+> and have put together a budget (committee + sponsorship) of between $10,000 and $20,000 USD towards this activity.
 > 
 > If you are in interested in this work please respond to the geoserver-devel email list with your proposal.
-> For details see [[CITE-Test-Upgrade]] and [[GISP-176]].
+> For details, including detailed requirements, see [[GISP-176]].
 >
 > GeoServer Project Steering Committee
 
@@ -207,7 +207,7 @@ Project Steering Committee:
 * Andrea Aime: 
 * Brad Hards: +0
 * Ian Turton: 
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
