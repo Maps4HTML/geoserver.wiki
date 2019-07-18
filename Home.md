@@ -5,6 +5,7 @@ Contents:
 * [[Proposals]]
 * [[GSOC Ideas]]
 * [[Maintenance]]
+* [[Sponsor]]
 
 ## Wiki Tips and Instructions
 
