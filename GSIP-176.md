@@ -216,3 +216,4 @@ Project Steering Committee:
 
 * [CITE Test Upgrade](CITE-Test-Upgrade) - Wiki Maintenance Page
 * [GeoTools / GeoServer PMC meeting - 2019-06-25](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-PMC-meeting-2019-06-25-tt5408942.html)
+* [GSIP-176 CITE Test Automation RFP](https://sourceforge.net/p/geoserver/mailman/message/36712911/) - geoserver-devel discussion
