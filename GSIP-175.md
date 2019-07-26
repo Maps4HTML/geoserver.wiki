@@ -55,6 +55,13 @@ At this point, the module already satisfy many of the requirements for promotion
 
 ## Feedback
 
+Feedback has focused on renaming to "system" (as monitoring already in use) and adding this to "core" rather than as extension (given its maturity and usefulness):
+
+* System status to gs-main package org.geoserger.systemstatus
+* Web classes to gs-web-core package org.geoserver.web.systemstatus
+* Rest classes to gs-restconfig package org.geoserver.rest.systemstatus
+* Move documentation to configuration/status.rst
+
 ## Voting
 
 Project Steering Committee:
@@ -63,7 +70,7 @@ Project Steering Committee:
 * Andrea Aime: 
 * Brad Hards: +0
 * Ian Turton: +1
-* Jody Garnett: 
+* Jody Garnett: +1 pending feedback above
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini: 
