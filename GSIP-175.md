@@ -70,7 +70,7 @@ Project Steering Committee:
 * Andrea Aime: +1 
 * Brad Hards: +0
 * Ian Turton: +1
-* Jody Garnett: +1 pending feedback above
+* Jody Garnett: +1
 * Jukka Rahkonen: +1
 * Kevin Smith: +1
 * Simone Giannecchini: +1 
