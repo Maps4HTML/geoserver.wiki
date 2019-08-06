@@ -7,8 +7,6 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
 * [GSIP 174 - Promote authkey module to Extension](GSIP-174)
-* [GSIP 167 - Log4j Upgrade](GSIP-167)
-* [GSIP 163 - Internal Documentation Provider](GSIP-163)
 * [GSIP 175 - Promote status-monitoring module to Extension](GSIP-175)
 
 Active Proposals
@@ -239,5 +237,7 @@ during the submission process.
 * [GSIP 140 - Coverage statistics calculation](GSIP-140)
 * [GSIP 150 - Support for jsonb fields in PostGIS tables as FeatureType attributes](GSIP-150)
 * [GSIP 156 - Upgrade to Jettison 1.2](GSIP-156)
+* [GSIP 167 - Log4j Upgrade](GSIP-167)
+* [GSIP 163 - Internal Documentation Provider](GSIP-163)
 
 These proposals may be resubmitted when their concerns have been addressed (ie timing for deferred proposals, or corrections for rejected proposals). Some of the proposals were not ready when they were submitted in terms of resourcing backing them or proposed technical solution, however, it might the the same topic has been successfully covered by a later completed GSIP, so don't read the above list as a set of missing functionalities, various of them have actually been implemented later.
