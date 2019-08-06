@@ -5,7 +5,7 @@ each release.
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
-2019-08-18  | 22-RC            | 2.16-RC           | 1.16-RC        |             | 8, 11     | release candidate
+2019-08-18  | 22-RC            | 2.16-RC           | 1.16-RC        |   Torben, Kevin          | 8, 11     | release candidate
 2019-08-18  | 21.3            | 2.15.3           | 1.15.3        |             | 8, 11     | stable release
 2019-07-18  | 20.5            | 2.14.5           | 1.14.5        |  Ian, Andrea           | 8     | maintenance release
 2019-06-18  | 21.2            | 2.15.2           | 1.15.2        | Torben         | 8, 11 | stable release
