@@ -6,7 +6,6 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
-* [GSIP 174 - Promote authkey module to Extension](GSIP-174)
 * [GSIP 175 - Promote status-monitoring module to Extension](GSIP-175)
 
 Active Proposals
@@ -22,6 +21,10 @@ Completed Proposals
 
 These proposals have been completed, and have been made available in a
 public release.
+
+GeoServer 2.16
+
+* [GSIP 174 - Promote authkey module to Extension](GSIP-174)
 
 GeoServer 2.15
 
