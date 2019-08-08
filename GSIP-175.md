@@ -66,7 +66,7 @@ Feedback has focused on renaming to "system" (as monitoring already in use) and 
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +1 
 * Andrea Aime: +1 
 * Brad Hards: +0
 * Ian Turton: +1
