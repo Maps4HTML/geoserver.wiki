@@ -6,6 +6,7 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
+* [GSIP 177 - Support for vector custom dimensions](GSIP 177)
 
 Active Proposals
 ================
