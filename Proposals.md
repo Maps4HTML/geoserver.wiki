@@ -8,6 +8,7 @@ The following proposals are currently being set up and/or voted on.
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
 * [GSIP 177 - Support for vector custom dimensions](GSIP-177)
 * [GSIP 178 - Extra metadata for single and opaque layers groups (enabled and advertised)](GSIP-178)
+* [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
 
 Active Proposals
 ================
