@@ -16,7 +16,7 @@ Having those options checked will have the same impact that they have on single 
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.17.x and backport to 2.16.x.
+This proposal is for GeoServer 2.17.0 and backport to 2.16.1.
 
 ### State
 
