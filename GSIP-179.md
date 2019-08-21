@@ -13,7 +13,7 @@ The piratical goal of this to add ``Date Created`` and ``Date Modified`` columns
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.17.x and 2.16.x.
+This proposal is for GeoServer 2.17.0 and 2.16.1.
 
 ### State
 
