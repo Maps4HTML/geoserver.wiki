@@ -97,5 +97,5 @@ Project Steering Committee:
 ## Links
 
 * [Email Discussion](...)
+* [JIRA Ticket](...)
 * [Pull Request](...)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](...)
