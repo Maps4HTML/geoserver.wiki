@@ -56,7 +56,7 @@ We don't foreseen any backwards compatibility, if no time stamp are available th
 
 ## Feedback
 
-* This flags shoudl go under _other settings_.
+* This flags shoudl go under _Other Settings_.
 
 * Both timestamps display shoudl be controlled independently, e.g. modified timestamp is usually more useful than created time stamp.
 
