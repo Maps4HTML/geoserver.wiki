@@ -124,6 +124,6 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion]()
-* [Pull Request]()
-* [Jira issue]()
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-177-Support-for-vector-custom-dimensions-td5413164.html)
+* [Pull Request](https://github.com/geoserver/geoserver/pull/3732)
+* [Jira issue](https://osgeo-org.atlassian.net/browse/GEOS-9316)
