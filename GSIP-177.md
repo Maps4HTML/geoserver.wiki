@@ -71,19 +71,19 @@ A mockup of the UI follows in Figure 3:
 For example, creating an integer custom dimension with name ```population```, Geoserver WMS can be requested like:
 
 ```
-http://localhost:8080/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&bbox=-180,-90,180,90&styles=&Format=image/png&width=80&height=40&srs=EPSG:4326&layers=st:states&time=2012-10-13T00:00:00.000Z&elevation=1233.47&population=100
+http://localhost:8080/geoserver/wms?service=WMS&version=1.1.1&request=GetMap&bbox=-180,-90,180,90&styles=&Format=image/png&width=80&height=40&srs=EPSG:4326&layers=st:states&time=2012-10-13T00:00:00.000Z&elevation=1233.47&dim_population=100
 ```
 
 Separating the dimensions parameters:
 
 ```
-&time=2012-10-13T00:00:00.000Z&elevation=1233.47&population=100
+&time=2012-10-13T00:00:00.000Z&elevation=1233.47&dim_population=100
 ```
 
 Custom dimension in use:
 
 ```
-&population=100
+&dim_population=100
 ```
 
 #### Implementation notes
