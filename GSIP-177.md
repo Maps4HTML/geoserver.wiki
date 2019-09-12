@@ -8,7 +8,7 @@ Fernando Mino
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.16-beta.
+This proposal is for GeoServer 2.17-RC and 2.16.1.
 
 ### State
 
@@ -113,14 +113,14 @@ Geoserver documentation will be updated to cover the new functionality.
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +1 
 * Andrea Aime: 
 * Brad Hards: 
-* Ian Turton: 
-* Jody Garnett: 
+* Ian Turton: +1 
+* Jody Garnett: +1 
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini: +1  
 
 ## Links
 
