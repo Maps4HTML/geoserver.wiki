@@ -114,7 +114,7 @@ Geoserver documentation will be updated to cover the new functionality.
 Project Steering Committee:
 
 * Alessio Fabiani: +1 
-* Andrea Aime: 
+* Andrea Aime: +1
 * Brad Hards: 
 * Ian Turton: +1 
 * Jody Garnett: +1 
