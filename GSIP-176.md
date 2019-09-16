@@ -122,8 +122,8 @@ Applicants are welcome to attend bi-weekly GeoServer meeting for clarification o
 Budget for this activity is to $10-20k USD:
 
 * $5000 - Initial funding from OSGeo [GeoServer Budget 2019](https://wiki.osgeo.org/wiki/GeoServer_Budget_2019) 
-* $5000 - First fundraising target
-* $10000 - Second fundraising target
+* $10000 - First fundraising target
+* $15000 - Second fundraising target
 
 ### Sponsorship
 
