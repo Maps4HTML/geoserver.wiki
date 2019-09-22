@@ -35,7 +35,107 @@ As a further requirement for committers, we would mandate subscription to the th
 * geoserver-builds, to be notified of build failure and pro-actively fix anything related to own activity
 * geoserver-users, to help users with any issue related to code that the committer have been working on
 
-Failure to subscribe to the lists would also cause commit access removal.
+Failure to subscribe to the lists would also cause commit access removal (what to do with committers that only work on a community module though?).
+
+### Implementation
+
+The list of people making any commit in the last year (either directly or by PR) can be obtained by using:
+
+```
+git shortlog -nsu --since "one year ago"  | cut -f2 | sort
+```
+
+Cleaning up for obvious duplicates the current result (as of September 22nd) is:
+
+```
+Aegman
+alesauvage
+Alessandro Parma
+Alessio Fabiani
+Alex van den Hoogen
+Andrea Aime
+Andrea Antonello
+Andreas Schmitz
+Artem Groznykh
+Ben Caradoc-Davies
+Brad Hards
+chosenegbe
+Chris Hodgson
+Damiano Albani
+Daniele Romagnoli
+Devon Tucker
+dollarklavs
+Emanuele Tajariol
+Fernando Mino
+François Dodé
+Frank Gasdorf
+Gabriel Roldan
+GCOGit
+gioscarda
+hisham waleed karam
+Ian Turton
+Imran
+James Hughes
+JFBorsodi
+Jody Garnett
+johngschulz
+Jorge Gustavo Rocha
+Kevin Smith
+Lorenzo Pini
+Lubomír Bucek
+Luca Morandini
+Marcus Sen
+Mauro Bartolomeoli
+Meine Toonen
+Michi, der
+Morgan Thompson
+Niels Charlier
+Nuno Oliveira
+Peter Rushforth
+Peter Smythe
+Raymond Nijssen
+R. Hoek
+Simone Giannecchini
+Steve Ikeoka
+Taba90
+Tiago Vieira
+tlann
+Torben Barsballe
+vickdw
+Víctor González
+```
+
+Intersecting with the existing committer list results in the following active committers in the last year:
+
+```
+Alessandro Parma
+Alessio Fabiani
+Andrea Aime
+Ben Caradoc-Davies
+Brad Hards
+Chris Hodgson
+Damiano Albani
+Daniele Romagnoli
+Devon Tucker
+Emanuele Tajariol
+Fernando Mino
+Frank Gasdorf
+Gabriel Roldan
+Ian Turton
+James Hughes
+Jody Garnett
+Kevin Smith
+Mauro Bartolomeoli
+Morgan Thompson
+Niels Charlier
+Nuno Oliveira
+Peter Rushforth
+Simone Giannecchini
+Steve Ikeoka
+Torben Barsballe
+vickdw
+Víctor González
+```
 
 ### Backwards Compatibility
 
