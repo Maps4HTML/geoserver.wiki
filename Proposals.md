@@ -14,8 +14,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 174 - Promote authkey module to Extension](GSIP-174)
-
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
 Completed Proposals
@@ -27,6 +25,7 @@ public release.
 GeoServer 2.16
 
 * [GSIP 175 - Promote status-monitoring module to Extension](GSIP-175)
+* [GSIP 174 - Promote authkey module to Extension](GSIP-174)
 
 GeoServer 2.15
 
