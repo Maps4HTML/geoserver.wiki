@@ -147,14 +147,18 @@ No backwards compatibility issues.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
-* Jody Garnett:
-* Jukka Rahkonen:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ian Turton: +1
+* Jody Garnett: +1
+* Jukka Rahkonen: 
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 
+Community:
+
+* Nuno Oliveira: +1
+* Gabriel Roldan: +1
 ## Links
 
 Will add links as need be.
