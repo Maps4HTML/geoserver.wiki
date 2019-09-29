@@ -1,4 +1,4 @@
-# GSIP 180 - Committer list cleanup and rules refresh
+# GSIP 180 - Committer and SF admin cleanup and rules refresh
 
 ## Overview
 
@@ -24,6 +24,8 @@ This proposal is not related to a specific GeoServer version.
 
 The current committer list has 44 members, including several people that have not been active in the project in a long while. Also, achieving committer status goes through a vote but comes with no requirements on the committer, in a time when we need more participation in the project.
 
+The SourceForge project admins have access to the file release process and can manage mailing lists. Similar to committers, we have a long list with many inactive members, that need a clean up.
+
 ## Proposal
 
 The suggestion is to remove commit access from all members that have been completely inactive in the last year,
@@ -35,9 +37,9 @@ As a further requirement for committers, we would mandate subscription to the th
 * geoserver-builds, to be notified of build failure and pro-actively fix anything related to own activity
 * geoserver-users, to help users with any issue related to code that the committer have been working on
 
-Failure to subscribe to the lists would also cause commit access removal (what to do with committers that only work on a community module though?).
+Failure to subscribe to the lists would also cause commit access removal.
 
-### Implementation
+### GitHub committer cleanup implementation
 
 The list of people making any commit in the last year (either directly or by PR) can be obtained by using:
 
@@ -136,6 +138,33 @@ Torben Barsballe
 vickdw
 Víctor González
 ```
+
+### Sourceforce admin cleanup implementation
+
+The current list of SourceForge admins contains the following:
+
+* Mike Pumphrey (mpumphrey)
+* Arne Kepp (arneke)
+* Ian Turton (ianturton)
+* Brent Owens (sploreg)
+* Chris Holmes (cholmesny)
+* Andrea Aime (aaime)
+* Mark Leslie (markles55)
+* jive (jive)
+* Gabriel Raul Roldan (groldan)
+* Justin Deoliveira (jdeolive)
+* Kevin Michael Smith (hai-etlik)
+* Torben Barsballe (tbarsballe)
+* Ben Caradoc-Davies (bencd)
+* GeoTools Builder (gtbuilder)
+
+The idea is to leave only those that have been active doing any management in the last year, that is:
+
+* Ian Turton (ianturton)
+* Andrea Aime (aaime)
+* jive (jive)
+* Kevin Michael Smith (hai-etlik)
+* Torben Barsballe (tbarsballe)
 
 ### Backwards Compatibility
 
