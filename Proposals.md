@@ -13,7 +13,6 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 177 - Support for vector custom dimensions](GSIP-177)
 * [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
@@ -26,7 +25,7 @@ public release.
 
 GeoServer 2.17
 
-* TBD
+* [GSIP 177 - Support for vector custom dimensions](GSIP-177)
 
 GeoServer 2.16
 
