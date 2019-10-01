@@ -85,14 +85,14 @@ We don't foreseen any backwards compatibility issue:
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime:
 * Brad Hards:
 * Ian Turton:
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 
 ## Links
 
