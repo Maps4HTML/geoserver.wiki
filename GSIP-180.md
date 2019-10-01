@@ -165,6 +165,9 @@ The idea is to leave only those that have been active doing any management in th
 * jive (jive)
 * Kevin Michael Smith (hai-etlik)
 * Torben Barsballe (tbarsballe)
+* GeoTools Builder (gtbuilder) - required for build.geoserver.org access
+
+See [GeoServer Source Forge Page)(https://sourceforge.net/projects/geoserver/)
 
 ### Backwards Compatibility
 
