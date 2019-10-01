@@ -7,13 +7,13 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
 * [GSIP 178 - Extra metadata for single and opaque layers groups (enabled and advertised)](GSIP-178)
-* [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
+* [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
