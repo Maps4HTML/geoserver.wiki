@@ -64,17 +64,17 @@ We don't foreseen any backwards compatibility, if no time stamp are available th
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime:
-* Brad Hards:
+* Brad Hards: +1
 * Ian Turton:
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 
 ## Links
 
 * [Email Discussion](...)
-* [JIRA Ticket](...)
-* [Pull Request](...)
+* [GEOS-9337](https://osgeo-org.atlassian.net/browse/GEOS-9337)
+* [Pull Request #3777](https://github.com/geoserver/geoserver/pull/3777)
