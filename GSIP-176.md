@@ -129,7 +129,7 @@ Budget for this activity is to $10-20k USD:
 
 As this activity covers operational improvements sponsorship structure is limited in number, and set at higher level than our traditional code-sprint activities:
 
-* 3000 CITE Automation Sponsorship
+* 1000 CITE Automation Sponsorship
 * 2000 CITE Automation Sponsorship
 
 To participate please email treasurer@osgeo.org to express your interest. As GeoServer is an OSGeo project your support does count towards the OSGeo sponsorship level. Keep in mind that the primary benefit of sponsoring this activity is supporting the GeoServer development team in reaching standards compliance:
