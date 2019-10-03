@@ -96,6 +96,6 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](...)
-* [JIRA Ticket](...)
-* [Pull Request](...)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-178-Extra-metadata-for-single-and-opaque-layers-groups-enabled-and-advertised-td5413735.html#a5413788)
+* [JIRA Ticket](https://osgeo-org.atlassian.net/browse/GEOS-9340)
+* [Pull Request](https://github.com/geoserver/geoserver/pull/3807)
