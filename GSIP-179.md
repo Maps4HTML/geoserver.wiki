@@ -75,6 +75,6 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](...)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-179-Add-Date-Created-and-Date-Modified-in-administration-UI-lists-layers-styles-td5413744.html)
 * [GEOS-9337](https://osgeo-org.atlassian.net/browse/GEOS-9337)
 * [Pull Request #3777](https://github.com/geoserver/geoserver/pull/3777)
