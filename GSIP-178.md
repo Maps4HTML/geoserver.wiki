@@ -59,7 +59,7 @@ Is worth mentioning that the advertised behavior is handled by `AdvertisedCatalo
 
 ### Proposed Changes
 
-Both advertised and enable behavior will all be added to the ``PublishedInfo`` interface, making them available for both layers and layers groups.
+Both advertised and enable behavior will be added to the ``PublishedInfo`` interface, making them available for both layers and layers groups.
 
 #### Using the two new attributes
 
