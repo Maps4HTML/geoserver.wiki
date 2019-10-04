@@ -81,6 +81,8 @@ We don't foreseen any backwards compatibility issue:
 
 ## Feedback
 
+Option 2: Move the properties (enabled and advertised) up into CatalogInfo so that both branches can provide implementations of the required methods
+
 ## Voting
 
 Project Steering Committee:
