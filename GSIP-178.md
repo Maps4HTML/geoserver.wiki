@@ -102,7 +102,7 @@ Taking into account Andrea feedback:
 >    * make sure the properties do not end up showing in the REST API for objects that have it read only, or change the REST API documentation stating
 >    * in which objects the values cannot be changed
 
-We switched from ``Option 1`` to ``Option 2``.
+So we refactor the PR to put the properties in ``PublishedInfo``, thsi seems indeed to fit better GeoServer design.
 
 ## Voting
 
