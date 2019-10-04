@@ -208,13 +208,13 @@ The following feedback is now included in the above proposal:
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +0
 * Andrea Aime: +1
 * Brad Hards: +0
 * Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen: +1
-* Kevin Smith: 
+* Kevin Smith: +1
 * Simone Giannecchini: +0
 
 ## Links
