@@ -81,14 +81,35 @@ We don't foreseen any backwards compatibility issue:
 
 ## Feedback
 
-Option 2: Move the properties (enabled and advertised) up into CatalogInfo so that both branches can provide implementations of the required methods
+Taking into account Andrea feedback:
+
+> Sorry I could not participate much to the original discussion, the proposal was sent during FOSS4G, and with the
+> build server still storming the devel list (I see I added a few comments, but I did not understand the proposal well)
+
+> For this one, and within the limits of the current implementation (as per PR) I have to cast a -1.
+> The current implementation changes CatalogInfo with two new bean properties,  some of them are not making 
+> sense for all cases, for example, advertised is for OGC services (the REST configuration API shows all 
+> items the admin is allowed to see) , stores are not visible, workspaces not directly,
+> barring any change in the general GeoServer behavior, advertised will never make sense for those.
+
+> The default setter implementations in CatalogInfo does nothing, breaking the bean behavior pattern 
+> (a setter has to change the value of the property).
+
+> If the getters are to stay there, at the very minimum:
+
+>    * remove the setters default implementation
+>    * clearly advertise the enabled/advertised property can be read only (it's not common for catalog objects, it will surprise developers and REST API users alike)
+>    * make sure the properties do not end up showing in the REST API for objects that have it read only, or change the REST API documentation stating
+>    * in which objects the values cannot be changed
+
+We switched from ``Option 1`` to ``Option 2``.
 
 ## Voting
 
 Project Steering Committee:
 
 * Alessio Fabiani: +1
-* Andrea Aime:
+* Andrea Aime: -1
 * Brad Hards:
 * Ian Turton:
 * Jody Garnett:
