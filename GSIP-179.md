@@ -65,7 +65,7 @@ We don't foreseen any backwards compatibility, if no time stamp are available th
 Project Steering Committee:
 
 * Alessio Fabiani: +1
-* Andrea Aime:
+* Andrea Aime: +1
 * Brad Hards: +1
 * Ian Turton:
 * Jody Garnett:
