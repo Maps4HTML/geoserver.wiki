@@ -59,11 +59,7 @@ Is worth mentioning that the advertised behavior is handled by `AdvertisedCatalo
 
 ### Proposed Changes
 
-We have two approaches of adding the two new required attributes:
-
-**Option 1:** Make the required properties (enabled and advertised) part of `LayerGroupInfo` just like `keywords`
-
-**Option 2:** Move the properties (enabled and advertised) up into  `CatalogInfo` so that both branches can provide implementations of the required methods
+Both advertised and enable behavior will all be added to the ``PublishedInfo`` interface, making them available for both layers and layers groups.
 
 #### Using the two new attributes
 
@@ -103,6 +99,12 @@ Taking into account Andrea feedback:
 >    * in which objects the values cannot be changed
 
 So we refactor the PR to put the properties in ``PublishedInfo``, this seems indeed to fit better GeoServer design.
+
+Before the mailing list discussion the following two approaches where proposed:
+
+**Option 1:** Make the required properties (enabled and advertised) part of `LayerGroupInfo` just like `keywords`
+
+**Option 2:** Move the properties (enabled and advertised) up into  `CatalogInfo` so that both branches can provide implementations of the required methods
 
 ## Voting
 
