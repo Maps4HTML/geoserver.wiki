@@ -6,6 +6,7 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
+* [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
 
 Active Proposals
 ================
