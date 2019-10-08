@@ -7,6 +7,7 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
 * [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
+* [GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace](GSIP-182)
 
 Active Proposals
 ================
