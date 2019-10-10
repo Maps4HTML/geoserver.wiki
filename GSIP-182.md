@@ -36,10 +36,14 @@ The two classes will be in a dependency relation with the new Panel class.
 
 Regarding Workspace, it should be straightforward to integrate the new Panel class in existing wicket Page classes.
 
+Finally it would be necessary to enable and disable the new tab according to geofence respectively not being or being active. To avoid looking explicitly for geofence in a core module, we have foreseen the possibility to create the concept of ModuleCapabilities, as an interface with an Enum Capability which will include the AdvancedSecurityConfiguration capability . The interface would then be extended by module status and will declare a single method `boolean hasCapability(Capability capability)`.  Thus, this will make possible to look for the advancedSecurity capability instead of searching explicitly for geofence.
+
 Summarizing, changes in the following classes are foreseen:
 
 * [PublishedConfigurationPage.java](https://github.com/geoserver/geoserver/blob/master/src/web/core/src/main/java/org/geoserver/web/publish/PublishedConfigurationPage.java) will get the new Panel added as a tab to current tab list;
 * [WorkspaceEditPage.java](https://github.com/geoserver/geoserver/blob/master/src/web/core/src/main/java/org/geoserver/web/data/workspace/WorkspaceEditPage.java) and [WorkspaceNewPage.java](https://github.com/geoserver/geoserver/blob/master/src/web/core/src/main/java/org/geoserver/web/data/workspace/WorkspaceNewPage.java) will be modified to get the new panel class and made tabbed.
+* [ModuleStatus.java](https://github.com/geoserver/geoserver/blob/master/src/platform/src/main/java/org/geoserver/platform/ModuleStatus.java)will extend the above mentioned ModuleCapabilities interface.
+* [ModuleStatusImpl.java](https://github.com/geoserver/geoserver/blob/master/src/platform/src/main/java/org/geoserver/platform/ModuleStatusImpl.java) will implement hasCapabilityMethod.
 
 ### Backwards Compatibility
 We don't foreseen any backwards compatibility issue: 
