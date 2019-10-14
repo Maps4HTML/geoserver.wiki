@@ -68,5 +68,6 @@ Project Steering Committee:
 ## Links
 * [Ticket](https://osgeo-org.atlassian.net/browse/GEOS-9358)
 * [PullRequest](https://github.com/geoserver/geoserver/pull/3809)
+* [Mailing list discussion] (http://osgeo-org.1560.x6.nabble.com/GSIP-182-Show-a-tab-and-table-of-roles-for-each-layer-layer-group-workspace-td5418664.html)
 
 ***
