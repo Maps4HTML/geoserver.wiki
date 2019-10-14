@@ -1,4 +1,4 @@
-# GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace
+# GSIP 182 - Add a security tab and table of roles for each layer, layer group, workspace
 
 ## Overview
 
