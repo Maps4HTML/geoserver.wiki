@@ -23,7 +23,12 @@ This proposal is for GeoServer 2.16; backport to 2.15 is needed also.
 * [ ] Deferred
 
 ### Motivation
+
 The enhancement will allow the use of Math functions directly inside free marker templates.
+
+```
+Difference: ${Math.abs( variable )}
+```
 
 ## Proposal
 
@@ -43,6 +48,8 @@ No backwards compatibility issues are foreseen.
 
 ## Feedback
 
+Jody requests example and documentation.
+
 ## Voting
 
 Project Steering Committee:
@@ -59,3 +66,5 @@ Project Steering Committee:
 ## Links
 
 * [FreeMarkerTemplate](https://freemarker.apache.org/docs/pgui_misc_beanwrapper.html#autoid_60)
+* [#3814](https://github.com/geoserver/geoserver/pull/3814)
+* [GEOS-9361](https://osgeo-org.atlassian.net/browse/GEOS-9361)
