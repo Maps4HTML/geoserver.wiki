@@ -54,14 +54,13 @@ Jody requests example and documentation.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Brad Hards:
-* Ian Turton:
-* Jody Garnett:
+* Alessio Fabiani:+1
+* Andrea Aime: +0
+* Ian Turton: +1
+* Jody Garnett: 
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 
 ## Links
 
