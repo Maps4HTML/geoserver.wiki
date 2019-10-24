@@ -13,6 +13,7 @@ These proposals have been accepted, and now include a JIRA number to track their
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
 * [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
+* [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -27,7 +28,6 @@ GeoServer 2.17
 * [GSIP 177 - Support for vector custom dimensions](GSIP-177)
 * [GSIP 178 - Extra metadata for single and opaque layers groups (enabled and advertised)](GSIP-178)
 * [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
-* [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
 
 GeoServer 2.16
 
