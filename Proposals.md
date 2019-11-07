@@ -6,6 +6,7 @@ Design and Discussion
 The following proposals are currently being set up and/or voted on.
 
 * [GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace](GSIP-182)
+* [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 
 Active Proposals
 ================
