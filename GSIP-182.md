@@ -57,13 +57,13 @@ We don't foreseen any backwards compatibility issue:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Brad Hards:
-* Ian Turton:
+* Ian Turton:+1
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 
 ## Links
 * [Ticket](https://osgeo-org.atlassian.net/browse/GEOS-9358)
