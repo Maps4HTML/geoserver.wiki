@@ -64,6 +64,8 @@ Project Steering Committee:
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini: +1
+* Torben Barsballe:
+* Nuno Oliveira: 
 
 ## Links
 * [Ticket](https://osgeo-org.atlassian.net/browse/GEOS-9358)
