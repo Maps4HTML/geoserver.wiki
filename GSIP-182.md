@@ -56,7 +56,7 @@ We don't foreseen any backwards compatibility issue:
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton:+1
 * Jody Garnett:
@@ -64,7 +64,7 @@ Project Steering Committee:
 * Kevin Smith:
 * Simone Giannecchini: +1
 * Torben Barsballe:
-* Nuno Oliveira: 
+* Nuno Oliveira: +0
 
 ## Links
 * [Ticket](https://osgeo-org.atlassian.net/browse/GEOS-9358)
