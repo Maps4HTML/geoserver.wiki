@@ -58,7 +58,13 @@ Propose the following:
   * scripts to manage temporary GeoServer in build directory
   * scripts to manage CITE Test Database (assume PostGIS but hsql possible)
 
-* Take advantage of the CITE TEAM Engine's new REST API to run tests
+* Alternatives for running tests:
+
+  * Option: Take advantage of the CITE TEAM Engine's new REST API to run tests
+
+  * Option: CITE TEAM Engine may be available to run as a Docker container
+
+  * Option: Run using a script (same as 2012 approach)
 
 # CITE-Automation Contract
 
