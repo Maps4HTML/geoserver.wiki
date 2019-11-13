@@ -107,15 +107,15 @@ Announcement to be sent to geoserver-devel:
 
 > CITE Test Automation RFP
 > 
-> GeoServer PSC has an outstanding maintenance activity to automate CITE testing for our build server
-> and have put together a budget (committee + sponsorship) of between $10,000 and $20,000 USD towards this activity.
+> GeoServer PSC has an outstanding [maintenance activity](https://github.com/geoserver/geoserver/wiki/CITE-Test-Upgrade) to automate CITE testing for our build server
+> and have put together a budget (committee + sponsorship) of between $10,000 and $12,000 USD towards this activity.
 > 
-> If you are in interested in this work please respond to the geoserver-devel email list with your proposal.
+> If you are in interested in this work please respond to the geoserver-devel email list with your
+> proposal by the end of November. Applicants are welcome to attend bi-weekly GeoServer meeting for
+> any clarification of requirements and participate in the review process.
 > For details, including detailed requirements, see [[GISP-176]].
 >
 > GeoServer Project Steering Committee
-
-Applicants are welcome to attend bi-weekly GeoServer meeting for clarification of requirements and participate in the review process.
 
 ### Budget
 
