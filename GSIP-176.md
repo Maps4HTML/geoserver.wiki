@@ -125,6 +125,11 @@ Budget for this activity is to $10-20k USD:
 * $10000 - First fundraising target
 * $15000 - Second fundraising target
 
+Final budget:
+
+* Fundraising: 5660
+* GeoServer PSC: 5000
+
 ### Sponsorship
 
 As this activity covers operational improvements sponsorship structure is limited in number, and set at higher level than our traditional code-sprint activities:
