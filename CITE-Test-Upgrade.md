@@ -36,6 +36,8 @@ This is intended as a sponsored activity:
 Propose the following:
 
 1. A short term contract to setup the test harness and build scripts to automat cite tests on build.geosever.org.
+  
+  * [GSIP 176 CITE Automation RFP](GSIP-176)
     
 2. A team code sprint to pass the tests once infrastructure support is in place
 
