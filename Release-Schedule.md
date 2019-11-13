@@ -7,8 +7,8 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2020-01-18  | 22.2            | 2.16.2           | 1.16.2        |   | 8, 11     | stable release
 2019-12-18  | 21.4            | 2.15.4           | 1.15.4        | Gabriel / Jody  | 8, 11     | maintenance release
-2019-11-18  | 22.1            | 2.16.1           | 1.16.1        | Jody / James.          | 8, 11     | release candidate
-2019-09-24  | 21.3            | 2.15.3           | 1.15.3        |  Andrea / GeoSolutions | 8, 11     | stable release
+2019-11-18  | 22.1            | 2.16.1           | 1.16.1        | Jody / James.          | 8, 11     | stable release
+2019-09-24  | 21.3            | 2.15.3           | 1.15.3        |  Andrea / GeoSolutions | 8, 11     | maintenace release
 2019-09-18  | 22.0            | 2.16.0           | 1.16.0        | Andrea / GeoSolutions | 8, 11     | release candidate
 2019-08-29  | 22-RC            | 2.16-RC           | 1.16-RC        |   Torben, Kevin          | 8, 11     | release candidate
 2019-07-18  | 20.5            | 2.14.5           | 1.14.5        |  Ian, Andrea           | 8     | maintenance release
