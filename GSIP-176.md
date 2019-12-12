@@ -218,6 +218,15 @@ Project Steering Committee:
 * Kevin Smith: +1
 * Simone Giannecchini: +0
 
+## Tasks
+
+1. GSIP-176 approved
+2. Fundraising donate and sponsorship (website, linkedin, twitter). Twitter direct had the best response.
+3. RFP announced (sent to geoserver-devel, discuss, sac)
+4. Email interest: GeoSolutions, Gabriel, GeoCat
+5. Recieved proposal: [GeoSolutions CITE automation proposal-v01.00.pdf](GSIP-176/automation_proposal.pdf)
+6. GeoSolutions proposal reviewed, clarified, and accepted
+
 ## Links
 
 * [CITE Test Upgrade](CITE-Test-Upgrade) - Wiki Maintenance Page
@@ -225,6 +234,7 @@ Project Steering Committee:
 * [GSIP-176 CITE Test Automation RFP](https://sourceforge.net/p/geoserver/mailman/message/36712911/) - geoserver-devel discussion
 * [GeoTools / GeoServer PMC meeting - 2019-12-10](https://sourceforge.net/p/geoserver/mailman/message/36876095/)
 * [Accept GeoSolutions CITE automation proposal" with 50% / 50% variation to compensation schedule](https://sourceforge.net/p/geoserver/mailman/message/36877366/)
+
 
 ## CITE TEAM ENGINE
 
