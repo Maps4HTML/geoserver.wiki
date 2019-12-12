@@ -6,17 +6,13 @@ This proposal is to announce a "request for proposal" seeking a solution for aut
 
 This approach is divided into three phases:
 
-1. GSIP-176 Request for Proposal for CITE test automation. 
+* [x] GSIP-176 Request for Proposal for CITE test automation. 
 
-2. Implementation and delivery of Automated CITE tests.
+* [ ] Implementation and delivery of Automated CITE tests.
 
-3. Code sprint activity to pass tests.
+* [ ] Code sprint activity to pass tests.
 
 This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] which were unsuccessful.
-
-![](GSIP-176/cite-team-engine.png)
-
-![](GSIP-176/cite-jobs.png)
 
 ### Proposed By
 
@@ -29,7 +25,7 @@ This proposal is not assigned to a release.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -227,3 +223,13 @@ Project Steering Committee:
 * [CITE Test Upgrade](CITE-Test-Upgrade) - Wiki Maintenance Page
 * [GeoTools / GeoServer PMC meeting - 2019-06-25](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-PMC-meeting-2019-06-25-tt5408942.html)
 * [GSIP-176 CITE Test Automation RFP](https://sourceforge.net/p/geoserver/mailman/message/36712911/) - geoserver-devel discussion
+* [GeoTools / GeoServer PMC meeting - 2019-12-10](https://sourceforge.net/p/geoserver/mailman/message/36876095/)
+* [Accept GeoSolutions CITE automation proposal" with 50% / 50% variation to compensation schedule](https://sourceforge.net/p/geoserver/mailman/message/36877366/)
+
+## CITE TEAM ENGINE
+
+![](GSIP-176/cite-team-engine.png)
+
+## Jenkins CITE jobs
+
+![](GSIP-176/cite-jobs.png)
