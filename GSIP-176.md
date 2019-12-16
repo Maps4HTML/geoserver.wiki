@@ -10,6 +10,10 @@ This approach is divided into three phases:
 
 * [ ] Implementation and delivery of Automated CITE tests.
 
+  * [GeoSolutions CITE automation proposal-v01.00.pdf](GSIP-176/automation_proposal.pdf)
+  * December 2019 Start
+  * February 2020 Deliverable
+
 * [ ] Code sprint activity to pass tests.
 
 This proposal is in response to prior efforts noted at [[CITE-Test-Upgrade]] which were unsuccessful.
@@ -220,12 +224,14 @@ Project Steering Committee:
 
 ## Tasks
 
-1. GSIP-176 approved
-2. Fundraising donate and sponsorship (website, linkedin, twitter). Twitter direct had the best response.
-3. RFP announced (sent to geoserver-devel, discuss, sac)
-4. Email interest: GeoSolutions, Gabriel, GeoCat
-5. Recieved proposal: [GeoSolutions CITE automation proposal-v01.00.pdf](GSIP-176/automation_proposal.pdf)
-6. GeoSolutions proposal reviewed, clarified, and accepted
+1. ✅ GSIP-176 approved
+2. ✅ Fundraising donate and sponsorship (website, linkedin, twitter). Twitter direct had the best response.
+3. ✅ RFP announced (sent to geoserver-devel, discuss, sac)
+4. ✅ Email interest: GeoSolutions, Gabriel, GeoCat
+5. ✅ Recieved proposal: [GeoSolutions CITE automation proposal-v01.00.pdf](GSIP-176/automation_proposal.pdf)
+6. ✅ GeoSolutions proposal reviewed, clarified, and accepted
+7. December 2019, Sign contract, $5000 payment
+8. February 2020, Deliverable
 
 ## Links
 
