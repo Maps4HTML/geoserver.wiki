@@ -231,7 +231,7 @@ Project Steering Committee:
 5. ✅ Recieved proposal: [GeoSolutions CITE automation proposal-v01.00.pdf](GSIP-176/automation_proposal.pdf)
 6. ✅ GeoSolutions proposal reviewed, clarified, and accepted
 7. December 2019, Sign contract, $5000 payment
-8. February 2020, Deliverable
+8. February 2020, Deliverable, $5000 payment
 
 ## Links
 
