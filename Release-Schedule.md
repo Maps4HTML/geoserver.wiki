@@ -1,11 +1,16 @@
 This page is a time table for future releases (see [geoserver community process](http://docs.geoserver.org/latest/en/developer/policies/community-process.html#release-cycle) ). It is used to track dates and volunteers for 
 each release.
 
-## 2019
+## 2020
 
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2020-01-18  | 22.2            | 2.16.2           | 1.16.2        |   | 8, 11     | stable release
+
+## 2019
+
+Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
+------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2019-12-18  | 21.4            | 2.15.4           | 1.15.4        | Gabriel / Jody  | 8, 11     | maintenance release
 2019-11-18  | 22.1            | 2.16.1           | 1.16.1        | Jody / James.          | 8, 11     | stable release
 2019-09-24  | 21.3            | 2.15.3           | 1.15.3        |  Andrea / GeoSolutions | 8, 11     | maintenance release
