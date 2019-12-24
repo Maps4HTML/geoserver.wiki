@@ -2,7 +2,7 @@
 
 ## Overview
 
-The community module [web-resource](https://github.com/geoserver/geoserver/tree/master/src/community/web-resource/src/main/java/org/geoserver/web)to an extension. 
+The community module [web-resource](https://github.com/geoserver/geoserver/tree/master/src/community/web-resource/src/main/java/org/geoserver/web) to an extension. 
 
 ### Proposed By
 
