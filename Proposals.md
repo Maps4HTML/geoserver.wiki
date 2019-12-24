@@ -13,7 +13,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
-* [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -25,10 +24,11 @@ public release.
 
 GeoServer 2.17
 
-* [GSIP 177 - Support for vector custom dimensions](GSIP-177)
-* [GSIP 178 - Extra metadata for single and opaque layers groups (enabled and advertised)](GSIP-178)
-* [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
 * [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
+* [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
+* [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
+* [GSIP 178 - Extra metadata for single and opaque layers groups (enabled and advertised)](GSIP-178)
+* [GSIP 177 - Support for vector custom dimensions](GSIP-177)
 
 GeoServer 2.16
 
@@ -46,8 +46,8 @@ GeoServer 2.15
 
 GeoServer 2.14
 
-* [GSIP 166 - Nearest match support in WMS dimension implementation](GSIP-166)
 * [GSIP 168 - Skip beta releases and remove feature freeze](GSIP-168)
+* [GSIP 166 - Nearest match support in WMS dimension implementation](GSIP-166)
 
 GeoServer 2.13
 
@@ -64,22 +64,22 @@ GeoServer 2.12
 
 GeoServer 2.11
 
-* [GSIP 151 - Pluggable Login Web Component](GSIP-151)
-* [GSIP 152 - Layer Group Security](GSIP-152)
-* [GSIP 153 - "Opaque container" layer group type](GSIP-153)
-* [GSIP 154 - Promote YSLD Styling module from Community to Extension](GSIP-154)
 * [GSIP 155 - Core improvements for large catalogs](GSIP-155)
+* [GSIP 154 - Promote YSLD Styling module from Community to Extension](GSIP-154)
+* [GSIP 153 - "Opaque container" layer group type](GSIP-153)
+* [GSIP 152 - Layer Group Security](GSIP-152)
+* [GSIP 151 - Pluggable Login Web Component](GSIP-151)
 
 GeoServer 2.10
 
-* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
-* [GSIP 143 - Module Status](GSIP-143)
-* [GSIP 144 - LDAP UserGroupService](GSIP-144)
-* [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
-* [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
-* [GSIP 147 - Align with Geotools copyright header management practices](GSIP-147)
-* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP-148)
 * [GSIP 149 - GeoServer Styling Page Improvements](GSIP-149)
+* [GSIP 148 - Absorb 2.9 release delay within the 2.10 and 2.11 releases](GSIP-148)
+* [GSIP 147 - Align with Geotools copyright header management practices](GSIP-147)
+* [GSIP 146 - WMS GetLegendGraphic layout improvements](GSIP-146)
+* [GSIP 145 - Back-up and Restore Extension for GeoServer Configuration](GSIP-145)
+* [GSIP 144 - LDAP UserGroupService](GSIP-144)
+* [GSIP 143 - Module Status](GSIP-143)
+* [GSIP 138 - Promote Vector Tiles from Community](GSIP-138)
 
 GeoServer 2.9
 
