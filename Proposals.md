@@ -5,7 +5,6 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace](GSIP-182)
 * [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 
 Active Proposals
@@ -24,6 +23,7 @@ public release.
 
 GeoServer 2.17
 
+* [GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace](GSIP-182)
 * [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
 * [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
 * [GSIP 179 - Add Date Created and Date Modified in administration UI lists (layers, styles, ...)](GSIP-179)
