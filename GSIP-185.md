@@ -30,13 +30,19 @@ Proposal covers:
 
 #. Moving the module from community to extension in the build system
 #. Updating the website template to make the extension easy to evaluate
-#. Move the existing documentation from community to extension
+#. Updating the pom.xml contract information
+#. Writing documentation for the extension
+   
+   * Installation
+   * Reference page for the user interface
+   * Example of uploading an icon to a styles folder
+   * Example of editing an app-schema configuration file
+   * Example of editing control-flow configuration file
 
-The module itself meetings its objectives:
+The module is successful in meetings its objectives:
 
 * The primary motivation is to manage icons, fonts and symbology associated with the the style editor.
 * The secondary motivation is to directly edit configuration files such as image mosaic, app-schema and free marker templates to do not provide their own user interface.
-
 
 ### Backwards Compatibility
 
