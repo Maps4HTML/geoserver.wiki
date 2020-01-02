@@ -30,9 +30,9 @@ The MBStyle extension is a great addition to this workflow, enabling the same st
 
 Preflight check:
 
-* Proposal to GeoTools PMC to take *mbstyle* unsupported module to *plugin* status.
+0. Proposal to GeoTools PMC to take *mbstyle* unsupported module to *plugin* status.
   
-  * Move GeoServer "Specification" docs to GeoTools user manual.
+   * Double check the duplication between GeoTools and GeoServer "specification" documentation.
 
 Proposal covers:
 
