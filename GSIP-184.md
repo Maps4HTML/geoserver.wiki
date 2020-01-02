@@ -31,6 +31,8 @@ The MBStyle extension is a great addition to this workflow, enabling the same st
 Preflight check:
 
 * Proposal to GeoTools PMC to take *mbstyle* unsupported module to *plugin* status.
+  
+  * Move GeoServer "Specification" docs to GeoTools user manual.
 
 Proposal covers:
 
@@ -40,17 +42,20 @@ Proposal covers:
 
 3. Updating the pom.xml contract information.
 
-4. Updating documentation for this extension.
+4. Updating documentation for this extension:
+   
+   * Remove removing duplication of specification, provide a link to GeoTools docs
+   * Maintain Reference Manual in GeoServer
 
 ### Backwards Compatibility
 
 ## Feedback
 
-The Mapbox Style Specification is quite active, during life as a community module we have seen *expression* support added (deprecating *filter* in the process). Staying "current" is likely to require ongoing effort, interest and investment.
+The Mapbox Style Specification is quite active ("unstable" by design). During life as a community module we have seen *expression* support added (deprecating *filter* in the process). Staying "current" is likely to require ongoing effort, interest and investment.
 
 On the positive side the standard is documented with these concerns in mind, each feature being marked as available in Mapbox GL JS, Android SDK,	iOS SDK, or macOS SDK. Our own copy of the documentation reflects this approach indicating what capabilities are supported.
 
-The standard is "open" in the same way that OGC standards are "open" ... they are freely available to read. Stepping back it is of concern that the standard is now formally part of Mapbox GL JS documentation (and no longer maintained neutral to a specific SDK). This tends to imply the standard will change more over time, and become more of a "boutique" document over time as it aligns with the needs of a specific library.
+The standard is "open specification" in that it is freely available to read. Stepping back it is of concern that the standard is now formally part of Mapbox GL JS documentation (and no longer maintained neutral to a specific SDK). MapBox spec is no longer standalone and subject to weekly updates. This tends to imply the standard will change more over time, and become more of a "boutique" document over time as it aligns with the needs of a specific library.
 
 ## Voting
 
@@ -69,6 +74,8 @@ Project Steering Committee:
 ## Links
 
 * [Style Specification](https://docs.mapbox.com/mapbox-gl-js/style-spec/) (Mapbox GL JS)
+* [Mapbox Style Specification](https://docs.geotools.org/latest/userguide/unsupported/mbstyle/spec.html) (GeoTools User Manual)
+* [Mapbox Style Specification]{https://docs.geoserver.org/latest/en/user/styling/mbstyle/reference/spec.html) (GeoServer User Guide)
 * [MBStyle Styling](https://docs.geoserver.org/latest/en/user/styling/mbstyle/index.html) (User Guide)
 * [MBStyle Styling Workbook](https://docs.geoserver.org/latest/en/user/styling/workshop/mbstyle/index.html)
 * [GeoTools / GeoServer Meeting 2019-03-01](https://sourceforge.net/p/geoserver/mailman/message/36876095/)
