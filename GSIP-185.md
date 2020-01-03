@@ -1,4 +1,4 @@
-# GSIP 1234 - Promote Web Resource to Extension
+# GSIP 185 - Promote Web Resource to Extension
 
 ## Overview
 
