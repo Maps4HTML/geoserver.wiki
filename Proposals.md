@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 185 - Promote Resource-GUI to Extension](GSIP-185)
+* [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
 * [GSIP 184 - Promote MBStyle to Extension](GSIP-184)
 * [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 
