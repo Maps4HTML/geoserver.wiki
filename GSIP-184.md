@@ -75,7 +75,7 @@ Project Steering Committee:
 
 * [Style Specification](https://docs.mapbox.com/mapbox-gl-js/style-spec/) (Mapbox GL JS)
 * [Mapbox Style Specification](https://docs.geotools.org/latest/userguide/unsupported/mbstyle/spec.html) (GeoTools User Manual)
-* [Mapbox Style Specification]{https://docs.geoserver.org/latest/en/user/styling/mbstyle/reference/spec.html) (GeoServer User Guide)
+* [Mapbox Style Specification](https://docs.geoserver.org/latest/en/user/styling/mbstyle/reference/spec.html) (GeoServer User Guide)
 * [MBStyle Styling](https://docs.geoserver.org/latest/en/user/styling/mbstyle/index.html) (User Guide)
 * [MBStyle Styling Workbook](https://docs.geoserver.org/latest/en/user/styling/workshop/mbstyle/index.html)
 * [GeoTools / GeoServer Meeting 2019-03-01](https://sourceforge.net/p/geoserver/mailman/message/36876095/)
