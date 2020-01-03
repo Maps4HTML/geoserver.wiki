@@ -32,6 +32,10 @@ The *web-resource* extension is successful in meetings its objectives:
 
 ## Proposal
 
+Preflight:
+
+0. Move from *Tools* to *Data*, and test functionality.
+
 Proposal covers:
 
 1. Moving the module from community to extension in the build system.
