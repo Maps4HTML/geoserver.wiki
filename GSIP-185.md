@@ -29,7 +29,7 @@ The *web-resource* extension is successful in meetings its objectives:
 * The primary motivation is to manage icons, fonts and symbology associated with the the style editor.
 * The secondary motivation is to directly edit configuration files such as image mosaic, app-schema and free marker templates to do not provide their own user interface.
 
-![GSIP-185/web-resource.png]
+![screen snap](GSIP-185/web-resource.png)
 
 ## Proposal
 
