@@ -56,15 +56,15 @@ This proposal is fully backward compatible, users will not be affected by this u
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Alessio Fabiani: +0
+* Andrea Aime: +0
+* Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe
-* Nuno Oliveira: +1
+* Nuno Oliveira: +0
 
 ## Links
 
