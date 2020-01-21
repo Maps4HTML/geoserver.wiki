@@ -7,13 +7,13 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
 * [GSIP 184 - Promote MBStyle to Extension](GSIP-184)
-* [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 
 Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
+* [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
