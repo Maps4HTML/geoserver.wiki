@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 186 - GSIP 186 - Allow for community/extension modules contributed without CLA]
+* [GSIP 186 - GSIP 186 - Allow for community/extension modules contributed without CLA](GSIP-186)
 * [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
 * [GSIP 184 - Promote MBStyle to Extension](GSIP-184)
 
