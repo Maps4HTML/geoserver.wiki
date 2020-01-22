@@ -6,7 +6,7 @@ Allow third party to contribute code without signing a CLA, as long as the code 
 
 ### Proposed By
 
-John Doe
+Andrea Aime
 
 ### Assigned to Release
 
