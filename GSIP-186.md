@@ -43,6 +43,7 @@ While anyone will be allowed to contribute code to these modules, extraction of 
 
 This will influence also pull request review, reviewers will have to verify that code coming from extensions and community modules can indeed be moved, and otherwise reject the request.
 
+The relaxed CLA does not apply to any code contribution hitting existing core or extension modules that already have full OSGeo copyright. It will apply only to entirely new modules that don't need changes in core or extensions, and to PRs against modules that have been previously contributed under relaxed CLA requirements.
 
 ### Backwards Compatibility
 
