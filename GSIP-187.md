@@ -52,7 +52,9 @@ public interface RetypeFeatureTypeCallback {
      * @param featureType non NULL GeoTools data source feature type
      * @return retyped feature type or the unchanged provided feature type
      */
-    FeatureType retypeFeatureType(FeatureTypeInfo featureTypeInfo, FeatureType featureType);
+    default FeatureType retypeFeatureType(FeatureTypeInfo featureTypeInfo, FeatureType featureType) {
+        return featureType;
+    }
 
     /**
      * Gives a chance to this callback to wrap the provided feature source, if this callback has no
@@ -63,8 +65,10 @@ public interface RetypeFeatureTypeCallback {
      * @param featureSource non NULL GeoTools feature source
      * @return wrapped feature source or the unchanged provided feature source
      */
-    <T extends FeatureType, U extends Feature> FeatureSource<T, U> wrapFeatureSource(
-            FeatureTypeInfo featureTypeInfo, FeatureSource<T, U> featureSource);
+    default <T extends FeatureType, U extends Feature> FeatureSource<T, U> wrapFeatureSource(
+            FeatureTypeInfo featureTypeInfo, FeatureSource<T, U> featureSource) {
+        return featureSource;
+    }
 } 
 ```
 
