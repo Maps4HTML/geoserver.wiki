@@ -15,7 +15,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
-* [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -27,6 +26,7 @@ public release.
 
 GeoServer 2.17
 
+* [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 * [GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace](GSIP-182)
 * [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
 * [GSIP 180 - Committer list cleanup and rules refresh](GSIP-180)
