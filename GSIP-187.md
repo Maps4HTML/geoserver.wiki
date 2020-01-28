@@ -85,14 +85,14 @@ Mailing list discussion available [here](http://osgeo-org.1560.x6.nabble.com/Pro
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Andrea Aime:+0
+* Ian Turton:+1
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
-* Torben Barsballe:
-* Nuno Oliveira: 
+* Simone Giannecchini:+0
+* Torben Barsballe:+1
+* Nuno Oliveira:+0 
 
 ## Links
 
