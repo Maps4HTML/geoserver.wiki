@@ -10,7 +10,7 @@ Andrea Aime
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.15-beta.
+This proposal is for GeoServer 2.17-beta.
 
 ### State
 
@@ -27,7 +27,7 @@ This in turns makes it possible for GeoServer developers to donate code back to 
 
 At the same time, this sometimes limits code we can include in our project, if the author is unavailable, or unwilling, to grant OSGeo additional permissions. Searching on the internet it's possible to find growing opinions against the concept of CLA itself, see for example [Why CLAs aren't good for open source](https://opensource.com/article/19/2/cla-problems).
 
-This proposal aims at relaxing the CLA requirements so that code can be contributed without signing a CLA.The community or extension README will clearly indicate that use of GeoServer LICENSE (GPL w/ EPL library use), and the headers of the files affected will be maintained.
+This proposal aims at relaxing the CLA requirements so that code can be contributed without signing a CLA. The community or extension README will clearly indicate that use of GeoServer LICENSE (GPL w/ EPL library use), and the headers of the files affected will be maintained.
 
 ## Proposal
 
@@ -58,7 +58,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
@@ -68,3 +68,4 @@ Project Steering Committee:
 ## Links
 
 * [GeoTools / GeoServer Meeting 2019-12-10 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-PMC-meeting-2019-12-10-td5424815.html)
+* [email discussion](https://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CA%2BnxMTsuYucTNSxkRsyJEpnmF2Hnp5BbRYOh5NnFHR-WtOvb%2BA%40mail.gmail.com/#msg36906575)
