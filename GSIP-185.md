@@ -75,46 +75,45 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 2. The module has a designated and active maintainer
 
-   Jody Garnett (GeoCat) is willing to act in this capacity, would prefer to see two maintainers of course.
+   * [x] Jody Garnett (GeoCat) is willing to act in this capacity, would prefer to see two maintainers of course.
 
 3. The module is considered “stable” by the majority of the PSC
 
-   The module has been unchanged and working for several releases.
+   * [x] The module has been unchanged and working for several releases.
 
 4. The module maintains 40% test coverage
 
-   Not sure about test coverage
+   * [ ] Not sure about test coverage
 
 5. The module has no IP violations
 
-   Module was largely written by Niels under contract to Boundless, with appropriate OSGeo CLA signed.
+   * [x] Module was largely written by Niels under contract to Boundless, with appropriate OSGeo CLA signed.
 
-   It is worth checking headers as part of this activity.
+   * [ ] It is worth checking headers as part of this activity.
 
 6. The module has a page in the user manual
 
-   Requirement noted in proposal plan. Intend to have reference material and a couple of examples.
+   * [ ] Requirement noted in proposal plan. Intend to have reference material and a couple of examples.
 
 7. The maintainer has signed the GeoServer Contributor Agreement
 
-   OSGeo CLA signed, GeoServer Contributor Agreement no longer used.
+   * [x] OSGeo CLA signed, GeoServer Contributor Agreement no longer used.
 
 Additional graduation considerations:
 
 8. User interface review
    
-   The user interface is functional, the tree-view has caused some upgrade concerns when updating wicket.
+   * [x] The user interface is functional, the tree-view has caused some upgrade concerns when updating wicket.
    
-   The text editor provider should be reviewed for consistency with the style editor.
+   * [ ] The text editor provider should be reviewed for consistency with the style editor.
 
 9. REST API review
 
-   The Resource REST API is already part of GeoServer. This user interface should offer 
+   * [x] The Resource REST API is already part of GeoServer. This user interface should offer web admin users the same level of configuration access provided by REST API.
 
 10. Security considerations
 
-    By its nature this module allows some visibility to administrators confident with accessing the data directory file system directly. The contents of the security folder, and workspace folders are available. Any credentials stored in data store configurations would be visible for example.
-
+   * [x] By its nature this module allows some visibility to administrators confident with accessing the data directory file system directly. The contents of the security folder, and workspace folders are available. Any credentials stored in data store configurations would be visible for example.
 
 ## Voting
 
@@ -123,11 +122,11 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
-* Torben Barsballe:
+* Torben Barsballe: +1
 * Nuno Oliveira:
 
 ## Links
