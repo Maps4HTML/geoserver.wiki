@@ -32,7 +32,11 @@ Preflight check:
 
 0. Proposal to GeoTools PMC to take *mbstyle* unsupported module to *plugin* status.
   
-   * Double check the duplication between GeoTools and GeoServer "specification" documentation.
+   * [x] Double check the duplication between GeoTools and GeoServer "specification" documentation.
+         
+         GeoTools specification was the same
+
+   * [ ] [GEOT-6494 - MBStyle extension](https://osgeo-org.atlassian.net/browse/GEOT-6493) and [pull-request](https://github.com/geotools/geotools/pull/2743)
 
 Proposal covers:
 
@@ -66,50 +70,50 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 1. The module has at least a “handful” of users
 
-   * It was include in Boundless Suite, not sure how many users?
-   * GeoCat is committed to supporting our customers use of this module, but wishes to see the functionaly incorporated into core or set up as an extension first.
+   * [x] It was include in Boundless Suite, not sure how many users?
+   * [x] GeoCat is committed to supporting our customers use of this module, but wishes to see the functionaly incorporated into core or set up as an extension first.
 
 2. The module has a designated and active maintainer
 
-   Jody Garnett (GeoCat) is willing to act in this capacity, would prefer to see two maintainers of course.
+   * [x] Jody Garnett (GeoCat) is willing to act in this capacity
+
+   * [ ] Would prefer to see two maintainers of course.
 
 3. The module is considered “stable” by the majority of the PSC
 
-   The module has been unchanged and working for several releases.
+   * [x] The module been working for several releases, recently the underlying GeoTools implementation has seen a host of fixes and improvements.
 
 4. The module maintains 40% test coverage
 
-   Not sure about test coverage
+   * [ ] Not sure about test coverage.
 
 5. The module has no IP violations
 
-   This community module was developed by Boundless from the start and is covered under their CLA.
+   * [x] This community module was developed by Boundless from the start and is covered under their CLA.
    
-   The documentation contains a duplication of the mapbox style specification to document the capabilities of our implementation. This was within the license terms at the time, that story is more complicated with the specification being moved into the MapBox GL client.
+   * [x] The documentation contains a duplication of the mapbox style specification to document the capabilities of our implementation. This is within the BSD license terms of MapBox GL client.
 
 6. The module has a page in the user manual
 
-   Requirement noted in proposal plan. Intend to have reference material and a couple of examples.
+   * [x] Requirement noted in proposal plan. Intend to have reference material and a couple of examples.
 
 7. The maintainer has signed the GeoServer Contributor Agreement
 
-   Jody Garnett and GeoCat have signed OSGeo CLA, GeoServer Contributor Agreement no longer used.
+   * [x] Jody Garnett and GeoCat have signed OSGeo CLA, GeoServer Contributor Agreement no longer used.
 
 Additional graduation considerations:
 
 8. User interface review
    
-   The style editor is already shown to be compatible with this additional style format.
-
-   Indeed the style editor "group mode" was setup with this format in mind.
+   * [x] The style editor is already shown to be compatible with this additional style format. Indeed the style editor "group mode" was setup with this format in mind.
 
 9. REST API review
 
-   The REST API endpoint is already shown to be compatible with this additional style format.
+   * [x] The REST API endpoint is already shown to be compatible with this additional style format.
 
 10. Security considerations
 
-    The MBStyle is eventually processed into normal GeoTools Style data structures. No additional security vulnerabilities are expected as we are avoiding a lot of XML parsing.
+   * [x] The MBStyle is eventually processed into normal GeoTools Style data structures. No additional security vulnerabilities are expected as we are avoiding a lot of XML parsing.
 
 ## Voting
 
@@ -118,7 +122,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
