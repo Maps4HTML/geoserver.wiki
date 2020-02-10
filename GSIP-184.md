@@ -38,6 +38,8 @@ Preflight check:
 
    * [ ] [GEOT-6494 - MBStyle extension](https://osgeo-org.atlassian.net/browse/GEOT-6493) and [pull-request](https://github.com/geotools/geotools/pull/2743)
 
+   * [ ] Fix tests and measure test coverage
+
 Proposal covers:
 
 1. Moving the module from community to extension in the build system.
@@ -85,7 +87,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [ ] Not sure about test coverage.
+   * [ ] Fixing tests and measuring test coverage is identified as a task for this proposal.
 
 5. The module has no IP violations
 
