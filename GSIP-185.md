@@ -116,6 +116,8 @@ Additional graduation considerations:
 10. Security considerations
 
    * [x] By its nature this module allows some visibility to administrators confident with accessing the data directory file system directly. The contents of the security folder, and workspace folders are available. Any credentials stored in data store configurations would be visible for example.
+     
+     This is no different from the capabilities of the REST API Resource endpoint.
 
 ## Voting
 
