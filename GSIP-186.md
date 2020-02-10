@@ -56,7 +56,7 @@ No backwards compatibility issues have been identified.
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
 * Jukka Rahkonen:
