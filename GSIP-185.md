@@ -83,7 +83,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [ ] Not sure about test coverage
+   * [x] Module has 86% test coverage
 
 5. The module has no IP violations
 
@@ -106,6 +106,8 @@ Additional graduation considerations:
    * [x] The user interface is functional, the tree-view has caused some upgrade concerns when updating wicket.
    
    * [ ] The text editor provider should be reviewed for consistency with the style editor.
+         
+         May end up creating a feature request to work on later.
 
 9. REST API review
 
