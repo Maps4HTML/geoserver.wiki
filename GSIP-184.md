@@ -122,7 +122,7 @@ Additional graduation considerations:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
+* Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
 * Jukka Rahkonen:
