@@ -55,15 +55,15 @@ No backwards compatibility issues have been identified.
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani:+1
 * Andrea Aime: +1
-* Ian Turton:
+* Ian Turton: +1
 * Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 
 ## Links
 
