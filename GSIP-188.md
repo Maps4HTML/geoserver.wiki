@@ -41,24 +41,25 @@ In addition to accepting the input String, the `CoverageInfo` and `Hints` object
  * {@link org.geotools.coverage.grid.io.AbstractGridFormat#getReader(Object)} implementations to instantiate the
  * appropriate GridCoverageReader and by {@link javax.imageio.spi.ImageInputStreamSpi#getInputClass()} implementations
  * to support the accurate selection of {@link javax.imageio.stream.ImageInputStream} implementations.
+ *
+ * @author joshfix
+ * Created on 2/13/20
  */
-public interface CoverageReaderInputObjectConverter<T> {
- 
+@FunctionalInterface
+public interface CoverageReaderInputObjectConverter<T, U> {
+
     /**
-     * This method inspects the provided input String in an attempt to convert it to a custom class. Any of the 
-     * additional method parameters may optionally be used to better inform the decision making logic.  If an 
-     * implementation does not support conversion for the given input string, the method should return null.
+     * This method inspects the provided input object in an attempt to convert it to a custom class. Any of the
+     * accompanying method parameters may optionally be used to better inform the decision making logic.  If an
+     * implementation does not support conversion for the given input object, the method should return an empty
+     * {@link Optional}.
      *
-     * @param input The input string.
-     * @param coverageInfo The grid coverage metadata.
+     * @param input The input object.
+     * @param coverageInfo The grid coverage metadata, may be <code>null</code>.
      * @param hints Hints to use when loading the coverage, may be <code>null</code>.
-     * @return The Object that was created from the input String.
+     * @return an {@link Optional} containing the converted value.
      */
-    default Optional<T> convert(String input, @Nullable CoverageInfo coverageInfo, @Nullable Hints hints) {
-        return Optional.empty();
-    }
- 
-}
+    Optional<U> convert(T input, @Nullable CoverageInfo coverageInfo, @Nullable Hints hints);
 ```
 ​
 ​
