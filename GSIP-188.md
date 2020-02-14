@@ -54,7 +54,7 @@ public interface CoverageReaderInputObjectConverter<T> {
      * @param hints Hints to use when loading the coverage, may be <code>null</code>.
      * @return The Object that was created from the input String.
      */
-    default Optional<T> convert(String input, CoverageInfo coverageInfo, @Nullable Hints hints) {
+    default Optional<T> convert(String input, @Nullable CoverageInfo coverageInfo, @Nullable Hints hints) {
         return Optional.empty();
     }
  
