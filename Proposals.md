@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object type](GSIP-188)
 * [GSIP 187 - New extension point in ResourcePool for retyping feature types and features](GSIP-187)
 * [GSIP 186 - Allow for community/extension modules contributed without CLA](GSIP-186)
 * [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
