@@ -46,8 +46,7 @@ In addition to accepting the input String, the `CoverageInfo` and `Hints` object
  * Created on 2/13/20
  */
 @FunctionalInterface
-public interface CoverageReaderInputObjectConverter<T, U> {
-
+public interface CoverageReaderInputObjectConverter<T> {
     /**
      * This method inspects the provided input object in an attempt to convert it to a custom class. Any of the
      * accompanying method parameters may optionally be used to better inform the decision making logic.  If an
@@ -59,7 +58,8 @@ public interface CoverageReaderInputObjectConverter<T, U> {
      * @param hints Hints to use when loading the coverage, may be <code>null</code>.
      * @return an {@link Optional} containing the converted value.
      */
-    Optional<U> convert(T input, @Nullable CoverageInfo coverageInfo, @Nullable Hints hints);
+    Optional<T> convert(Object input, @Nullable CoverageInfo coverageInfo, @Nullable Hints hints);
+}
 ```
 ​
 ​
