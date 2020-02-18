@@ -1,5 +1,4 @@
 # GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object types
-​
 ## Overview
 ​
 ImageInputStreamSpi implementations advertise an [inputClass](https://docs.oracle.com/javase/9/docs/api/javax/imageio/spi/ImageInputStreamSpi.html#getInputClass--).  When utilities like GeoTools' [ImageIOExt.getImageInputStreamSPI()](https://github.com/geotools/geotools/blob/master/modules/library/coverage/src/main/java/org/geotools/image/io/ImageIOExt.java#L238) are invoked, they try to match the provided input object class to the advertised inputClass of the ImageInputStreamSpi.  When [creating a GridCoverageReader in the ResourcePool](https://github.com/geoserver/geoserver/blob/2.16.2/src/main/src/main/java/org/geoserver/catalog/ResourcePool.java#L1553), GeoServer only supplies the GridCoverageReaders with URLs in the form of Strings, with one exception.  There is a [single method](https://github.com/geoserver/geoserver/blob/2.16.2/src/main/src/main/java/org/geoserver/catalog/ResourcePool.java#L1628) to check if the input String represents a File URL, and if so, it converts the input String to a File.
@@ -84,7 +83,6 @@ Project Steering Committee:
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini:  
-​
+
 ## Links
-​
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-New-ResourcePool-extension-point-td5430042.html)
+​* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-New-ResourcePool-extension-point-td5430042.html)
