@@ -9,7 +9,7 @@ Imran Rajjad
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.18.0 and 2.16.3
+This proposal is for GeoServer 2.18-RC, 2.17.1 and 2.16.4
 
 ### State
 
