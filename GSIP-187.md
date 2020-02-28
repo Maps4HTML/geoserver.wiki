@@ -97,3 +97,5 @@ Project Steering Committee:
 ## Links
 
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Propose-a-new-extension-point-in-ResourcePool-for-retyping-feature-types-and-features-td5427760.html)
+* [JIRA Ticket]{https://osgeo-org.atlassian.net/browse/GEOS-9487}
+* [Pull Request]{https://github.com/geoserver/geoserver/pull/4031}
