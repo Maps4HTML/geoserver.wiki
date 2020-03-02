@@ -312,7 +312,13 @@ Below URLs were found in XML and XSD documents found across GS and GT code base.
 
 ### Backwards Compatibility
 
-There are no backward compatibility issues foreseen. 
+There are no backward compatibility issues foreseen. If no 
+
+#### Geotools
+if there is no implementation of URLChecker interface, all URLs will go un-evaluated
+
+#### Geoserver
+if user has not configured any Regex,  all URLs will go un-evaluated
 
 ## Feedback
 
