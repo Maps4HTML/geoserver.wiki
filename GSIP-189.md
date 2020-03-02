@@ -315,7 +315,7 @@ Below URLs were found in XML and XSD documents found across GS and GT code base.
 There are no backward compatibility issues foreseen. If no 
 
 #### Geotools
-if there is no implementation of URLChecker interface, all URLs will go un-evaluated
+if there is no implementation of `URLChecker` interface registering through SDI or directly in `URLCheckerFactory`, all URLs will go un-evaluated
 
 #### Geoserver
 if user has not configured any Regex,  all URLs will go un-evaluated
