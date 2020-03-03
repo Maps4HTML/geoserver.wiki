@@ -124,15 +124,16 @@ Additional graduation considerations:
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Andrea Aime: +1
+* Ian Turton: +1
 * Jody Garnett: +1
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +0
 * Torben Barsballe: +1
-* Nuno Oliveira:
+* Nuno Oliveira: +1
 
 ## Links
 
 * [GeoTools / GeoServer Meeting 2019-03-01 ](https://sourceforge.net/p/geoserver/mailman/message/36876095/)
+* [GEOS-9524](https://osgeo-org.atlassian.net/browse/GEOS-9524)
