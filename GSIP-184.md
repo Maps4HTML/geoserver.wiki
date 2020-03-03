@@ -10,7 +10,7 @@ Note this proposal uses "MBStyle" to avoid making use of MapBox trademark.
 
 ### Assigned to Release
 
-This proposal is for GeoServer 2.17-beta.
+This proposal is for GeoServer 2.17-RC1, see [GEOS-9523](https://osgeo-org.atlassian.net/browse/GEOS-9523)
 
 ### State
 
