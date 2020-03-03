@@ -36,7 +36,7 @@ Preflight check:
          
          GeoTools specification was the same
 
-   * [ ] [GEOT-6494 - MBStyle extension](https://osgeo-org.atlassian.net/browse/GEOT-6493) and [pull-request](https://github.com/geotools/geotools/pull/2743)
+   * [ ] [GEOT-6493 - MBStyle extension](https://osgeo-org.atlassian.net/browse/GEOT-6493) and [pull-request](https://github.com/geotools/geotools/pull/2743)
 
    * [ ] Fix tests and measure test coverage
 
@@ -133,6 +133,7 @@ Project Steering Committee:
 
 ## Links
 
+* https://github.com/geoserver/geoserver/pull/4098
 * [Style Specification](https://docs.mapbox.com/mapbox-gl-js/style-spec/) (Mapbox GL JS)
 * [Mapbox Style Specification](https://docs.geotools.org/latest/userguide/unsupported/mbstyle/spec.html) (GeoTools User Manual)
 * [Mapbox Style Specification](https://docs.geoserver.org/latest/en/user/styling/mbstyle/reference/spec.html) (GeoServer User Guide)
