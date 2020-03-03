@@ -135,6 +135,7 @@ Project Steering Committee:
 
 ## Links
 
+* [GEOS-9523](https://osgeo-org.atlassian.net/browse/GEOS-9523)
 * https://github.com/geoserver/geoserver/pull/4098
 * [Style Specification](https://docs.mapbox.com/mapbox-gl-js/style-spec/) (Mapbox GL JS)
 * [Mapbox Style Specification](https://docs.geotools.org/latest/userguide/unsupported/mbstyle/spec.html) (GeoTools User Manual)
