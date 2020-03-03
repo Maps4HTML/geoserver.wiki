@@ -15,7 +15,7 @@ This proposal is for GeoServer 2.17-beta.
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -36,9 +36,9 @@ Preflight check:
          
          GeoTools specification was the same
 
-   * [ ] [GEOT-6493 - MBStyle extension](https://osgeo-org.atlassian.net/browse/GEOT-6493) and [pull-request](https://github.com/geotools/geotools/pull/2743)
+   * [x] [GEOT-6493 - MBStyle extension](https://osgeo-org.atlassian.net/browse/GEOT-6493) and [pull-request](https://github.com/geotools/geotools/pull/2743)
 
-   * [ ] Fix tests and measure test coverage
+   * [x] Fix tests and measure test coverage
 
 Proposal covers:
 
@@ -52,6 +52,8 @@ Proposal covers:
    
    * Remove removing duplication of specification, provide a link to GeoTools docs
    * Maintain Reference Manual in GeoServer
+
+5. Updating the release packaging
 
 ### Backwards Compatibility
 
@@ -79,7 +81,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
    * [x] Jody Garnett (GeoCat) is willing to act in this capacity
 
-   * [ ] Would prefer to see two maintainers of course.
+   * [x] Torben is available as co-maintainer
 
 3. The module is considered “stable” by the majority of the PSC
 
@@ -87,7 +89,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 4. The module maintains 40% test coverage
 
-   * [ ] Fixing tests and measuring test coverage is identified as a task for this proposal.
+   * [x] Coverage of 87% reported by Andrea
 
 5. The module has no IP violations
 
@@ -125,11 +127,11 @@ Project Steering Committee:
 * Andrea Aime: +1
 * Ian Turton:
 * Jody Garnett: +1
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
 * Simone Giannecchini:
-* Torben Barsballe:
-* Nuno Oliveira:
+* Torben Barsballe: +1
+* Nuno Oliveira: +1
 
 ## Links
 
