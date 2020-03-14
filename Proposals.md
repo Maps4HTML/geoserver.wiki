@@ -13,7 +13,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
-* [GSIP 187 - New extension point in ResourcePool for retyping feature types and features](GSIP-187)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -25,6 +24,7 @@ public release.
 
 GeoServer 2.17
 
+* [GSIP 187 - New extension point in ResourcePool for retyping feature types and features](GSIP-187)
 * [GSIP 186 - Allow for community/extension modules contributed without CLA](GSIP-186)
 * [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
 * [GSIP 184 - Promote MBStyle to Extension](GSIP-184)
