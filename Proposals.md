@@ -7,8 +7,6 @@ The following proposals are currently being set up and/or voted on.
 
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
 * [GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object type](GSIP-188)
-* [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
-* [GSIP 184 - Promote MBStyle to Extension](GSIP-184)
 
 Active Proposals
 ================
@@ -28,6 +26,8 @@ public release.
 GeoServer 2.17
 
 * [GSIP 186 - Allow for community/extension modules contributed without CLA](GSIP-186)
+* [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
+* [GSIP 184 - Promote MBStyle to Extension](GSIP-184)
 * [GSIP 183 - Add per-workspace Stored Queries for WFS 2.0](GSIP-183)
 * [GSIP 182 - Show a tab and table of roles for each layer, layer group, workspace](GSIP-182)
 * [GSIP 181 - Add Math support on Freemarker Template](GSIP-181)
