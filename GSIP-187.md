@@ -18,7 +18,7 @@ This proposal is for GeoServer:
 
 * [x] Under Discussion
 * [x] In Progress
-* [ ] Completed
+* [x] Completed
 * [ ] Rejected
 * [ ] Deferred
 
