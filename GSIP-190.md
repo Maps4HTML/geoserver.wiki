@@ -52,5 +52,6 @@ Project Steering Committee:
 
 ## Links
 
+* [GeoServer Improvement Proposals](https://docs.geoserver.org/latest/en/developer/policies/gsip.html)
 * [GeoTools / GeoServer PMC meeting - 2020-03-03](https://sourceforge.net/p/geoserver/mailman/message/36937956/)
 * [proposal: increase GSIP voting limit to 10 days](https://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CAOhbgAnyxABRQ1Co-oD%3D5YN0c-ZpibPY0wKwewz7XRswmb6hTA%40mail.gmail.com/#msg36938012) (Geoserver-devel)
