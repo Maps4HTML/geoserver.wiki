@@ -4,8 +4,6 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
-
-* [GSIP 190 - Revise GSIP voting limit to 10 days](GSIP-190)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
 * [GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object type](GSIP-188)
 
@@ -25,6 +23,7 @@ public release.
 
 GeoServer 2.17
 
+* [GSIP 190 - Revise GSIP voting limit to 10 days](GSIP-190)
 * [GSIP 187 - New extension point in ResourcePool for retyping feature types and features](GSIP-187)
 * [GSIP 186 - Allow for community/extension modules contributed without CLA](GSIP-186)
 * [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
