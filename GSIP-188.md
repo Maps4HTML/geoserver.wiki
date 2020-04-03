@@ -88,3 +88,4 @@ Project Steering Committee:
 
 * [Pull Request](https://github.com/geoserver/geoserver/pull/4157)
 * [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-New-ResourcePool-extension-point-td5430042.html)
+* [Jira Ticket](https://osgeo-org.atlassian.net/browse/GEOS-9563)
