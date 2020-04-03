@@ -1,0 +1,1 @@
+h1. Revise GSIP voting limit to 10 days
