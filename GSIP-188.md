@@ -85,5 +85,6 @@ Project Steering Committee:
 * Simone Giannecchini:  
 
 ## Links
-​* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-New-ResourcePool-extension-point-td5430042.html)
+
 * [Pull Request](https://github.com/geoserver/geoserver/pull/4157)
+* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/Proposal-New-ResourcePool-extension-point-td5430042.html)
