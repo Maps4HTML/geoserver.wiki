@@ -1,12 +1,16 @@
 This page is devoted to upcoming maintenance, version upgrades and cleanup activities (sometimes the results of incomplete [Proposals](Proposals)).
 
+Technical Debt:
+
+* [Migrate to repo.osgeo.org]]
+* [[Consistent Event Notification]]
+
 Inspiration:
 * [[UI improvements]] - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
 
-Technical Debt:
+## GeoServer 2.18
 
 * [[CITE Test Upgrade]] - fork cite engine now that it is in github and work on certification
-* [[Consistent Event Notification]]
 
 ## GeoServer 2.15
 
