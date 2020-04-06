@@ -1,4 +1,4 @@
-After many years of support from OpenPlans, OpenGeo, Boundless and then Planet Federal we are now in a position to migrate to OSGeo infrastrucrture.
+After many years of support from OpenPlans, OpenGeo, Boundless and then Planet Federal we are now in a position to migrate to OSGeo infrastructure.
 
 # build.geoserver.org
 
