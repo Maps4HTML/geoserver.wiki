@@ -4,12 +4,13 @@ After many years of support from OpenPlans, OpenGeo, Boundless and then Planet F
 
 GeoCat has offered to host a jenkins build box for the project.
 
-Contacts: Torben, Juan
+Contacts: Torben, Juan, Tom
 
 Tasks:
 
 * [ ] Juan: to setup VM and Jenkins
 * [ ] Torben: migrate configuration
+* [ ] Tom: Transfer domain name to OSGeo
 
 References:
 
