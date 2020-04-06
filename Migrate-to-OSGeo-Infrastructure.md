@@ -17,6 +17,7 @@ References:
 * https://build.geoserver.org/
 * https://git.osgeo.org/gitea/GeoServer/geoserver-build.git (requires access)
 * [Jenkins build server to replace build.geoserver.org](https://trac.osgeo.org/osgeo/ticket/2411)
+* [GEOS-9566](https://osgeo-org.atlassian.net/browse/GEOS-9566)
 
 # repo.boundlessgeo.com
 
