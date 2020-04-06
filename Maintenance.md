@@ -2,7 +2,7 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 
 Technical Debt:
 
-* [Migrate to repo.osgeo.org]]
+* [[Migrate to OSGeo Infrastructure]]
 * [[Consistent Event Notification]]
 
 Inspiration:
