@@ -34,7 +34,7 @@ ImageI/O-Ext has recently introduced a new image reader that supports [Cloud Opt
 The extension code will replace the current logic in the [`getObjectToRead` method of `ResourcePool`](https://github.com/geoserver/geoserver/blob/2.16.2/src/main/src/main/java/org/geoserver/catalog/ResourcePool.java#L1621-L1661).  The code will simply loop through all implementations of the `CoverageReaderInputObjectConverter` interface provided by [GeoServerExtensions](https://github.com/geoserver/geoserver/blob/2.16.2/src/platform/src/main/java/org/geoserver/platform/GeoServerExtensions.java) and attempt to convert the input String to some other object.  A single implementation will be provided with GeoServer that contains the existing logic found in the aforementioned `getObjectToRead` method of `ResourcePool` to check and convert the the input String to File.
 ​
 
-In addition to accepting the input String, the `CoverageInfo` and `Hints` objects are to be passed to the method.  This empowers implementers by providing as much information as possible to be used in the decision to convert or not. The return type is a generic type object defined by the implementation.  Any implementation of the proposed interface that cannot convert the input String should return the input String unaltered.
+In addition to accepting the input String, the `CoverageInfo` and `Hints` objects are to be passed to the method.  This empowers implementers by providing as much information as possible to be used in the decision to convert or not. The return type is an {@link java.util.Optional} containing the converted object.  Any implementation of the proposed interface that cannot convert the input object should return an empty {@link java.util.Optional}.
 ​
 ```java
 /**
