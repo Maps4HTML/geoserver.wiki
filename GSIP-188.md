@@ -76,13 +76,13 @@ No backwards compatibility issues are foreseen.  The implementation will replace
 ​
 Project Steering Committee:
 ​
-* Alessio Fabiani: 
-* Andrea Aime: 
-* Ian Turton: 
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ian Turton: +0
 * Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini:  
+* Simone Giannecchini: +0
 
 ## Links
 
