@@ -31,7 +31,16 @@ Tasks:
 * [x] Jody: Setup repo.osgeo.org users and groups (login with [OSGeo userid used](https://www.osgeo.org/community/getting-started-osgeo/osgeo_userid/) please)
 * [x] Jody: Setup release and snapshot repositories
 * [x] Tom: Transfer repo.boundlessgeo.com contents
-* [ ] Jody: Transfer geotools webdav contents
+* [x] Jody: Transfer geotools webdav contents
+* [x] Update builds
+      
+      * GeoTools: [#2863](https://github.com/geotools/geotools/pull/2863) 
+      * GeoTools: [#845](https://github.com/GeoWebCache/geowebcache/pull/845) 
+      * GeoServer: [#4165](https://github.com/geoserver/geoserver/pull/4165)
+
+* [x] Upload missing gov.nasa:worldwind:jar:0.6, org.beanshell:bsh:jar:2.1b5 and jython:jython:jar:2.5.2 release jars 
+* [x] Upload geoscript-py-1.5-SNAPSHOT snapshot jars
+
 
 Repositories:
 
