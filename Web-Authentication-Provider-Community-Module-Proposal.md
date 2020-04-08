@@ -1,4 +1,4 @@
-# GSIP 191 - Community Module-Basic Authentication with external HTTP Authentication service.
+#Community Module-Basic Authentication with external HTTP Authentication service.
 
 ## Overview
 A new community module providing an authentication provider that can be used to authenticate user through an external web service.
