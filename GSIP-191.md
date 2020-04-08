@@ -5,8 +5,8 @@ A new community module providing an authentication provider that can be used to 
 
 ### Proposed By
 
-Imran Rajjad
-Nuno Oliveira 
+* Imran Rajjad
+* Nuno Oliveira 
 
 ### Assigned to Release
 
