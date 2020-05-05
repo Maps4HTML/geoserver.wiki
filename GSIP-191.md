@@ -65,7 +65,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: -1, expect geotools proposal needed to define callback
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
