@@ -4,6 +4,7 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
+* [GSIP 191 - New extension point in WMS rendering to enrich style symbolizers](GSIP-191)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
 * [GSIP 188 - New extension point in ResourcePool for determining GridCoverageReader input object type](GSIP-188)
 
