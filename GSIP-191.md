@@ -12,8 +12,9 @@ This is a proposal for adding a new extension point to enrich and process style 
 ### Assigned to Release
 
 This proposal is for:
-* Geoserver 2.17-RC
-* GeoServer 2.16.3
+* Geoserver 2.18 RC
+* Geoserver 2.17.1
+* GeoServer 2.16.4
 
 ### State
 
