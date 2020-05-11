@@ -30,27 +30,19 @@ This is a proposal for adding an extension point for processing and enriching st
 
 ## Proposal
 
-A Java interface named ```SymbolizersCallback``` will be added to GeoServer WMS module, on ```org.geoserver.wms``` package with the following signature:
+A Java interface named ```SymbolizersPreProcessor``` will be available in Geotools via a new proposal and PR.
+The modules implementing SymbolizersPreProcessor interface will register the extension points in GeoServer Spring application context (via the applicationContext xml file).
 
-```java
-    interface SymbolizersCallback {
-	    /** Can modify the list of symbolizers to be painted */
-	    List<Symbolizer> apply(Feature feature, List<Symbolizer> symbolizers);
-	}
-```
+On rendering stage, GeoServer will fetch all the registered Java beans implementing SymbolizersPreProcessor interface using the extensions API, and will execute them providing the current Feature and list of symbolizers to be rendered.  This process will be executed before the features/symbolizers are drawn.
 
-The modules implementing SymbolizersCallback interface will register the extension point in GeoServer Spring application context (via the applicationContext xml file).
-
-On rendering stage, GeoServer will fetch all the registered Java beans implementing SymbolizersCallback interface using the extensions API, and will execute them providing the current Feature and list of symbolizers to be rendered.  This process will be executed before the features/symbolizers are drawn.
-
-To achieve this, this extension point mechanism will be executed before every code point where the ```StreamingRenderer``` Geotools class is instanced on GeoServer WMS, thus on classes:
+To achieve this, this extension point mechanism will be executed after every code point where the ```StreamingRenderer``` Geotools class is instanced on GeoServer WMS, thus on classes:
 - RenderedImageMapOutputFormat
 - IconRenderer
 - PDFMapResponse
 - SVGBatikMapOutputFormat
 - CRSAreaOfValidityMapBuilder
 
-For intercepting the about to render feature and Symbolizers list, the ```StreamingRenderer.processSymbolizers``` method will be extended, process the feature and symbolizers on callbacks found (if any) and return to the default execution method chain (the super method) with the resulting feature/symbolizers.  Currently this method is private so we will need to change it to protected or add a new protected method intercepting the feature/symbolizers values before continuing with the render process.
+For adding the registered SymbolizersPreProcessor extensions list to the StreamingRenderer instance, the ```StreamingRenderer::addSymbolizersPreProcessors``` method will be used. Internally this will make StreamingRenderer process the feature and symbolizers on extension instances found (if any) and return to the  rendering logic the resulting symbolizers list.
 
 ### Backwards Compatibility
 
