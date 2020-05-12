@@ -40,7 +40,6 @@ To achieve this, this extension point mechanism will be executed after every cod
 - IconRenderer
 - PDFMapResponse
 - SVGBatikMapOutputFormat
-- CRSAreaOfValidityMapBuilder
 
 For adding the registered SymbolizersPreProcessor extensions list to the StreamingRenderer instance, the ```StreamingRenderer::addSymbolizersPreProcessors``` method will be used. Internally this will make StreamingRenderer process the feature and symbolizers on extension instances found (if any) and return to the  rendering logic the resulting symbolizers list.
 
