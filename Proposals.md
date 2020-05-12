@@ -22,9 +22,12 @@ Completed Proposals
 These proposals have been completed, and have been made available in a
 public release.
 
-GeoServer 2.17
+GeoServer 2.18
 
 * [GSIP 190 - Revise GSIP voting limit to 10 days](GSIP-190)
+
+GeoServer 2.17
+
 * [GSIP 187 - New extension point in ResourcePool for retyping feature types and features](GSIP-187)
 * [GSIP 186 - Allow for community/extension modules contributed without CLA](GSIP-186)
 * [GSIP 185 - Promote Web-Resource to Extension](GSIP-185)
