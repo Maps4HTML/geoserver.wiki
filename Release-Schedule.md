@@ -6,7 +6,7 @@ each release.
 Date        | GeoTools        | GeoServer        | GWC           | Responsible            | Java  | Note
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2020-05-18  | 23.1            | 2.17.1           | 1.17.1        | Jody Garnett | 8, 11     | stable release 
-2020-04-18  | 22.3            | 2.16.3           | 1.16.4        |   | 8, 11     | maintenance release
+2020-04-18  | 22.3            | 2.16.3           | 1.16.3        |   | 8, 11     | maintenance release
 2020-04-09  | 23.0            | 2.17.0           | 1.17.0        | Ian Turton, Andrea for GWC?  | 8, 11     | initial release
 2020-03-16  | 23-RC           | 2.17-RC          | 1.17-RC       | Jody Garnett, Andrea for GWC  | 8, 11     | release candidate
 2020-02-18  | 21.5            | 2.15.5           | 1.15.5        | Ian Turton, Andrea for GWC  | 8, 11     | final release, EOL
