@@ -13,8 +13,7 @@ This is a proposal for adding a new extension point to enrich and process style 
 
 This proposal is for:
 * Geoserver 2.18 RC
-* Geoserver 2.17.1
-* GeoServer 2.16.4
+* Geoserver 2.17.2
 
 ### State
 
