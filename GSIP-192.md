@@ -42,7 +42,7 @@ The image should be based on an [official tomcat docker image](https://hub.docke
 
 In particular, at least the following should be implemented:
 
-* Use of Oracle JRE 8
+* Use of OpenJDK 8
   * maybe with on option for Java 11 for versions > v2.15.x ([see here](https://docs.geoserver.org/stable/en/user/production/java.html))
   * option to control tomcat version?
 * Use of specific JVM startup parameters ([see here](https://docs.geoserver.org/stable/en/user/production/container.html))
