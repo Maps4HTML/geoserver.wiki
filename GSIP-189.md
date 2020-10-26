@@ -14,7 +14,7 @@ This proposal is for GeoServer 2.18-RC, 2.17.1 and 2.16.4
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -40,6 +40,7 @@ Some example scenarios that have drawn attention to this new SPI interface
 ### High Level Plan
 
 ![high_level](https://user-images.githubusercontent.com/11514936/74126636-41703000-4bfa-11ea-8e9e-eceff51a1ab4.png)
+
 
 
 
