@@ -39,11 +39,7 @@ Some example scenarios that have drawn attention to this new SPI interface
 
 ### High Level Plan
 
-![high_level](https://drive.google.com/file/d/18o507oiZdI2qhSpyvyc61kK2wiinnAp3/view?usp=sharing)
-
-
-
-
+![high_level](https://user-images.githubusercontent.com/11514936/97141046-cb0f6000-177f-11eb-9191-a5dad3d2143c.png)
 
 To validate HTTP requests, the following new interfaces and implementations are proposed along with their scope.
 ### New Interfaces and Classes
@@ -71,7 +67,7 @@ The Geoserver implementation of `URLChecker `will read `URLEntry` from Geoserver
 
 
 
-#### URLCheckerFactory
+#### URLCheckers
 
 A factory class which will scan for all known implementation of URLChecker  and will provide access to these instances.
 
@@ -79,11 +75,11 @@ A factory class which will scan for all known implementation of URLChecker  and 
 
 A utility class that will make use of `URLCheckerFactory` and will provide utility methods to work with implementations of `URLChecker`
 
-#### SecuredHttpClient
+#### ControlledHttpClient
 A wrapper class that will delegate any HttpClient implementation and perform URL validation before issuing requests.
 
-#### SecuredHttpClientFactory
-A utility class that will return instance of `SecuredHttpClient` configured to evaluate URLs using all available `URLChecker` implementations.
+#### ControlledHttpClientFactory
+A utility class that will return instance of `ControlledHttpClient` configured to evaluate URLs using all available `URLChecker` implementations.
 
 ### Managing Urls through GUI
 Under the security tab, a new menu button will be added called **URL Validation**.
