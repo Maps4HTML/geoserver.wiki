@@ -39,7 +39,7 @@ Some example scenarios that have drawn attention to this new SPI interface
 
 ### High Level Plan
 
-![high_level](https://user-images.githubusercontent.com/11514936/74126636-41703000-4bfa-11ea-8e9e-eceff51a1ab4.png)
+![high_level](https://drive.google.com/file/d/18o507oiZdI2qhSpyvyc61kK2wiinnAp3/view?usp=sharing)
 
 
 
