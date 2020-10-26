@@ -1,4 +1,4 @@
-# GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer
+# GSIP 189 - Control remote HTTP requests sent by GeoTools \ GeoServer
 
 ## Overview
 A new SPI interface that will evaluate external HTTP/HTTPS requests used to access XSD, SLD, Images etc.
