@@ -4,8 +4,10 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
+* [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
+
 
 Active Proposals
 ================
