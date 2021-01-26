@@ -34,32 +34,58 @@ Alos, [the module already has documentation](https://docs.geoserver.org/latest/e
 Actions needed for graduation:
 
 * Moving the module from community to extension in the build system.
+* Cleaning up eventual QA failures
 * Updating the website template to make the extension available.
 * Updating the pom.xml contact information.
 * Updating documentation location, remove warnings related to community status.
 
-### Backwards Compatibility
+### Extension status requirements
 
-No backwards compatibility concerns are known.
+The developers guide lists [several requirements](https://docs.geoserver.org/latest/en/developer/policies/community-modules.html#id2) for community modules graduating to an extension:
 
-## Feedback
+1. The module has at least a “handful” of users
+
+   * GeoSolutions has observed a number of sites running the module, at least 3 recently.
+
+2. The module has a designated and active maintainer
+
+   * [x] Andrea Aime (GeoCat) is willing to act in this capacity.
+
+3. The module is considered “stable” by the majority of the PSC
+
+   * [x] The module has been unchanged and working for several releases.
+
+4. The module maintains 40% test coverage
+
+   * [x] Module has 84% test coverage as reported by IntelliJ "run with coverage"
+
+5. The module has no IP violations
+
+   * [x] Module was largely written by Niels in 2015, he signed the CLA
+
+6. The module has a page in the user manual
+
+   * [x] It does indeed
+
+7. The maintainer has signed the GeoServer Contributor Agreement
+
+   * [x] OSGeo CLA signed
+
 
 ## Voting
 
 Project Steering Committee:
 
 * Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Andrea Aime: 
+* Ian Turton: 
 * Jody Garnett:
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
 * Torben Barsballe:
-* Nuno Oliveira:
+* Nuno Oliveira: 
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
+* [GEOS-9877](https://osgeo-org.atlassian.net/browse/GEOS-9877)
