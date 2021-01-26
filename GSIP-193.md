@@ -29,7 +29,7 @@ as officially supported extensions. GWC S3 blobstore has been used in a number o
 
 The GeoServer module only contains a web UI to configure the blobstore, the actual machinery is in GWC already and [part of the released WAR file](https://github.com/GeoWebCache/geowebcache/blob/master/geowebcache/web/pom.xml#L82).
 
-Alos, [the module already has documentation](https://docs.geoserver.org/latest/en/user/community/gwc-s3/index.html).
+Also, [the module already has documentation](https://docs.geoserver.org/latest/en/user/community/gwc-s3/index.html).
 
 Actions needed for graduation:
 
