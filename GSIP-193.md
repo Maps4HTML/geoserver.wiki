@@ -76,7 +76,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 Project Steering Committee:
 
-* Alessio Fabiani:
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: +1
 * Jody Garnett:
