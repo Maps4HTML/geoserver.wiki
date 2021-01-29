@@ -62,7 +62,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 6. The module has a page in the user manual
 
-   * [x] It does indeed
+   * [x] It does indeed. [Current docs link](https://docs.geoserver.org/latest/en/user/community/params-extractor/index.html) (will become outdated once the ugrade is complete)
 
 7. The maintainer has signed the GeoServer Contributor Agreement
 
