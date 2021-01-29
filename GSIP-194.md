@@ -77,7 +77,7 @@ Project Steering Committee:
 * Andrea Aime: +1
 * Ian Turton: 
 * Jody Garnett: 
-* Jukka Rahkonen: 
+* Jukka Rahkonen: +0
 * Kevin Smith:
 * Simone Giannecchini: +1
 * Torben Barsballe: 
