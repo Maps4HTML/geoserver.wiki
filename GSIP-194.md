@@ -86,3 +86,4 @@ Project Steering Committee:
 ## Links
 
 * [GEOS-9877](https://osgeo-org.atlassian.net/browse/GEOS-9877)
+* [Pull request](https://github.com/geoserver/geoserver/pull/4686)
