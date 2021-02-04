@@ -4,6 +4,7 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
+* [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
 * [GSIP 194 - Promote params-extractor to extension](GSIP-194)
 * [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
 * [GSIP 192 - Official Docker GeoServer Image](GSIP-192)
