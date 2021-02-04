@@ -81,13 +81,13 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 Project Steering Committee:
 
-* Alessio Fabiani: 
+* Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: 
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
-* Simone Giannecchini: 
+* Simone Giannecchini: +1
 * Torben Barsballe: 
 * Nuno Oliveira: +1
 
