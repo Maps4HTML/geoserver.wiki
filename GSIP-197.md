@@ -67,7 +67,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 6. The module has a page in the user manual
 
-   * [x] [It does indeed](https://docs.geoserver.org/stable/en/user/community/wmts-multidimensional/index.html)
+   * [x] [It does indeed](https://docs.geoserver.org/latest/en/user/community/wps-jdbc/index.html)
 
 7. The maintainer has signed the GeoServer Contributor Agreement
 
