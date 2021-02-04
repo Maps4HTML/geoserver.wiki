@@ -4,7 +4,7 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
-* [GSIP 197 - GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
+* [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
 * [GSIP 196 - Promote WMTS multidim to extension](GSIP-196)
 * [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
 * [GSIP 194 - Promote params-extractor to extension](GSIP-194)
