@@ -51,7 +51,7 @@ The developers guide lists [several requirements](https://docs.geoserver.org/lat
 
 2. The module has a designated and active maintainer
 
-   * [x] Andrea Aime (GeoSolutions) is willing to act in this capacity.
+   * [x] Andrea Aime (GeoSolutions) is willing to act in this capacity, with Ian Turton, the original module developer, acting as co-maintainer.
 
 3. The module is considered “stable” by the majority of the PSC
 
@@ -80,7 +80,7 @@ Project Steering Committee:
 
 * Alessio Fabiani: +1
 * Andrea Aime: +1
-* Ian Turton: 
+* Ian Turton: +1
 * Jody Garnett: 
 * Jukka Rahkonen: 
 * Kevin Smith: 
