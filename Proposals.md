@@ -16,7 +16,6 @@ Active Proposals
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
 * [GSIP 176 - CITE Automation RFP](GSIP-176)
-* [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
@@ -29,6 +28,7 @@ public release.
 GeoServer 2.19
 
 * [GSIP 194 - Promote params-extractor to extension](GSIP-194)
+* [GSIP 193 - Promote GWC-S3 to extension](GSIP-193)
 
 GeoServer 2.18
 
