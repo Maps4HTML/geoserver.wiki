@@ -21,6 +21,7 @@ Sponsorship via invoice:
 3. Example email sponsoring GeoServer:
 
    > *Subject:* GeoServer Sponsorship
+   >
    > *To:* treasurer@osgeo.org
    > 
    > Treasurer:
@@ -51,6 +52,7 @@ Easy for one-time donations, although PayPal takes a small overhead:
 4. Example email requesting listing on the OSGeo sponsorship page.
 
    > *Subject:* GeoServer Sprint Sponsorship
+   >
    > *To:* treasurer@osgeo.org
    > 
    > Treasurer:
@@ -59,12 +61,9 @@ Easy for one-time donations, although PayPal takes a small overhead:
    >
    > We like to be added to the OSGeo sponsorship page as a Bronze sponsor using the attached logo.
    > 
-   > Scincerly,
-   > 
-   > Albert Mercator
+   > Posidonius
    >
-   > *tabulae_geographicae.svg*
-
+   > *stadia.svg*
 
 ## Donate via GitHub Sponsors
 
@@ -78,3 +77,19 @@ Great for monthly donations, provides some sponsorship matching, a github sticke
 
    * Please have a logo ready for your organization if you wish to be recognized publicly
    * As with any OSGeo activity your sponsorship (at your request) will be cross listed on the OSGeo [sponsorship page](http://osgeo.org/sponsors/).
+
+4. Example email requesting listing on the OSGeo sponsorship page.
+
+   > *Subject:* setting up geoserver sponsorship
+   >
+   > *To:* treasurer@osgeo.org
+   > 
+   > Treasurer:
+   > 
+   > I have used GitHub Sponsors page to setup a monthly donation of $50 to the GeoServer project.
+   >
+   > Please observe the attached logo for OSGeo Bronze sponsorship.
+   > 
+   > Anaximander
+   >
+   > *milesian.svg*
