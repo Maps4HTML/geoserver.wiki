@@ -1,4 +1,4 @@
-The GeoServer project steering committee seeks an annual budget used to fund maintenance activities, code sprints, and research and development that is beyond the reach of an individual contributor. We will also announce specific activities throughout the year, being sure to thank sponsors when describing functionality in release notes and presentations.
+The GeoServer project steering committee seeks an [annual budget](https://wiki.osgeo.org/wiki/GeoServer_Budget_2021) used to fund maintenance activities, code sprints, and research and development that is beyond the reach of an individual contributor. We will also announce specific activities throughout the year, being sure to thank sponsors when describing functionality in release notes and presentations.
 
 The GeoServer project would like to ask for your financial assistance at this time. 
 
