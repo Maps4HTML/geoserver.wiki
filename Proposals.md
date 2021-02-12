@@ -5,7 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
-* [GSIP 100 - Update commercial support categories](GISP-199)
+* [GSIP 199 - Update commercial support categories](GISP-199)
 * [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
 * [GSIP 196 - Promote WMTS multidim to extension](GSIP-196)
