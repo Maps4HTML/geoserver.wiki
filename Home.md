@@ -3,6 +3,7 @@ GeoServer maintains a small GitHub wiki to document our change control process.
 Contents:
 
 * [[Proposals]]
+* [[Release-Schedule]]
 * [[GSOC Ideas]]
 * [[Maintenance]]
 * [[Sponsor]]
