@@ -30,25 +30,23 @@ If there is indeed maintenance funding available we can use this experience to m
 
 From email:
 
-```
-GeoServer PSC:
-
-During this week's PSC meeting we had a number of ideas for maintenance activities that could be performed with our 2020 budget.
-
-I have confirmed with my employer GeoCat that we would be in position to restore the much beloved windows installer:
-1. Updating to the latest NSIS
-2. Setting up a build chain from build.geoserver.org for active master/stable/maintenance branches targeting release and nightly jobs.
-3. Making sure the installer is signed with OSGeo certificate
-4. Making sure the uninstaller is also signed
-
-We have some recent experience making an installer for the GeoNetwork opensource project (see "third-party distributions" here). We would require the OSGeo certificate to complete the signing activities above.
-
-We would like to propose a contract with two milestones:
-
-1. $1500 USD installer nightly/release build chains (payment on initial use in a release)
-
-2. $500 USD installer support/maintenance addressing any issues coming up in the first year of public availability (payment on completion of support period)
-```
+> GeoServer PSC:
+> 
+> During this week's PSC meeting we had a number of ideas for maintenance activities that could be performed with our 2020 budget.
+> 
+> I have confirmed with my employer GeoCat that we would be in position to restore the much beloved windows installer:
+> 1. Updating to the latest NSIS
+> 2. Setting up a build chain from build.geoserver.org for active master/stable/maintenance branches targeting release and nightly jobs.
+> 3. Making sure the installer is signed with OSGeo certificate
+> 4. Making sure the uninstaller is also signed
+> 
+> We have some recent experience making an installer for the GeoNetwork opensource project (see "third-party distributions" here). We would require the OSGeo certificate to complete the signing activities above.
+> 
+> We would like to propose a contract with two milestones:
+> 
+> 1. $1500 USD installer nightly/release build chains (payment on initial use in a release)
+> 
+> 2. $500 USD installer support/maintenance addressing any issues coming up in the first year of public availability (payment on completion of support period)
 
 Notes:
 
