@@ -4,6 +4,8 @@ Design and Discussion
 =====================
 
 The following proposals are currently being set up and/or voted on.
+
+* [GSIP 198 - NSIS Windows Installer Contract](GSIP-198)
 * [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
 * [GSIP 196 - Promote WMTS multidim to extension](GSIP-196)
 * [GSIP 195 - Promote WPS-Download to extension](GSIP-195)
@@ -15,7 +17,7 @@ Active Proposals
 ================
 These proposals have been accepted, and now include a JIRA number to track their progress.
 
-* [GSIP 176 - CITE Automation RFP](GSIP-176)
+* [GSIP 176 - CITE Automation RFP Contract](GSIP-176)
 
 If you get a chance please update your proposal overview excerpt to include a link to the associated JIRA number. Any email discussion or pull requests can be placed in the links section.
 
