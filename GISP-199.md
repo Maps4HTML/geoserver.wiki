@@ -72,15 +72,31 @@ This introduction, and the description of the *core-contributor*, *experienced-p
 >
 > For organizations interested in being listed above please see our developers guide for instructions.
 
-### Backwards Compatibility
-
 3. Write in the developers guide a checklist or something for organizations seeking to be listed:
 
-> core-contributors: organizations demonstrating an ongoing responsibility (security responsible disclosure response, releases, supported extension). Core contributors are signed up to the geoserver-devel and geoserver-user lists (and responsible disclosure list) and you can see their work week by week.
+> core-contributors:
+> * demonstrating an ongoing responsibility: security email list, releases, supported extension, regional email list.
+> * active development: geoserver-devel, review of pull-requests, bug-stomps and sprint participation
+> * community participation: geoserver-user, review of jira, gis.stackexchange.com, foss4g presentations
 >
-> experienced providers: Demonstrate the ability to contribute directly to project sustainability in some form (perhaps implemented a GSIP or proposal on behalf of their customer?). These folks work on geoserver when hired by their customers but are not always active. If you do hire an experienced provider they already have signed a contribution agreement and have experience writing a proposal to affect the roadmap. Chances are experienced providers have products based on GeoServer and help test release candidates.
+> experienced providers:
+> * Demonstrate the ability to contribute directly to project sustainability: GISP proposal, community module, code-sprint participation
+> * signed code contribution agreement
+> * Work on geoserver when hired by customers but are not always active
+> * GeoServer is an important aspect of their business: established customers using GeoServer, GeoServer based product or service
 > 
-> service provider: provide some consulting, training or assistance on geoserver use and integration to their customers. We are pretty sure these organizations are still operational, but maybe not?
+> service provider:
+> * ask to be listed
+> * provide a text description and icon
+> * write description in third-person as it part of the GeoServer website
+
+### Backwards Compatibility
+
+The existing breakdown of service providers is pretty good, we should also compare with:
+
+* https://www.osgeo.org/projects/geoserver/
+* https://www.osgeo.org/service-providers/?p=geoserver
+* https://www.qgis.org/en/site/forusers/commercial_support.html - uses core contributors, contributors, others which is nice and clear
 
 ## Feedback
 
@@ -91,7 +107,7 @@ Project Steering Committee:
 * Alessio Fabiani:
 * Andrea Aime:
 * Ian Turton:
-* Jody Garnett:
+* Jody Garnett: +1
 * Jukka Rahkonen:
 * Kevin Smith:
 * Simone Giannecchini:
@@ -100,6 +116,7 @@ Project Steering Committee:
 
 ## Links
 
-* [Email Discussion](http://osgeo-org.1560.x6.nabble.com/GSIP-1234-discussion-tt5135281.html)
-* [Pull Request 123](https://github.com/geoserver/geoserver/pull/123)
-* [GeoTools / GeoServer Meeting 2019-03-01 ](http://osgeo-org.1560.x6.nabble.com/GeoTools-GeoServer-Meeting-2019-03-02-tt5142734.html)
+* [commercial support](http://geoserver.org/support/)
+* [service provider clarifications
+](https://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CAOhbgAmq%2BqBw6NKXPZoubkhK%2BGODu-4ANH1jEF49%3DoXH_rHiLg%40mail.gmail.com/#msg37211294)
+* [PSC meeting notes, Feb 2nd 2021](https://sourceforge.net/p/geoserver/mailman/geoserver-devel/thread/CA%2BnxMTsBDXshDTzd_y2LPNX3UWaMEaTLdRfx7M8QCfCcH13R_A%40mail.gmail.com/#msg37211279)
