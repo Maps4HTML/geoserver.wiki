@@ -22,9 +22,7 @@ This proposal is for GeoServer 2.19.0.
 
 Our [commercial support](http://geoserver.org/support/) page was copied from the confluence wiki and originally written when the financial aspects of open source sustainability were still being developed.
 
-This introduction, and the description of the *core-contributor*, *experienced-providers, and *additional services* can now be updated.
-
-
+This introduction, and the description of the *core-contributor*, *experienced-providers, and *additional services* can be updated so that experienced providers are aligned with our community participation guidance ( [Earning your support instead of buying it](http://www.ianturton.com/talks/foss4g.html#/)) ).
 
 ## Proposal
 
@@ -39,6 +37,8 @@ This introduction, and the description of the *core-contributor*, *experienced-p
 > By choosing a service provider that helps directly as part of the leadership, or demonstrated capability to contribute as part of the team, you can help GeoServer continue to grow and thrive.
 >
 > We also wish to recognize importance of local and regional support. If you are working with a service provider not on our list please encourage them to contact us and take part in the GeoServer community.
+>
+> Update: See service provider description for new community participation tags!
 
 2. Being more focused on the category descriptions:
 
@@ -53,7 +53,7 @@ This introduction, and the description of the *core-contributor*, *experienced-p
 > 
 > h2. Experienced Providers
 >
-> Experienced providers demonstrate a successful history with the project and are recommended. These service providers work on GeoServer when hired by you, but are not active on an ongoing basis. 
+> Experienced providers participate in the GeoServer community on behalf of their customers. Through these relationships experienced providers are better able to provide timely and informed service.
 >
 > * The Where Group
 > * Geocursos
@@ -72,23 +72,26 @@ This introduction, and the description of the *core-contributor*, *experienced-p
 >
 > For organizations interested in being listed above please see our developers guide for instructions.
 
-3. Write in the developers guide a checklist or something for organizations seeking to be listed:
+3. Write in the developers guide a checklist or something for organizations seeking to be listed, this has been updated to define tags:
 
 > core-contributors:
-> * demonstrating an ongoing responsibility: security email list, releases, supported extension, regional email list.
-> * active development: geoserver-devel, review of pull-requests, bug-stomps and sprint participation
-> * community participation: geoserver-user, review of jira, gis.stackexchange.com, foss4g presentations
+> * `core` demonstrating an ongoing responsibility: security email list, releases, supported extension
+> * `committer` active development: geoserver-devel, review of pull-requests, assigned jira tickets, development activities such bug-stomps and sprint participation
+> * `community` community participation: geoserver-user, review of jira, gis.stackexchange.com, foss4g presentations
 >
-> experienced providers:
-> * Demonstrate the ability to contribute directly to project sustainability: GISP proposal, community module, code-sprint participation
-> * signed code contribution agreement
-> * Work on geoserver when hired by customers but are not always active
-> * GeoServer is an important aspect of their business: established customers using GeoServer, GeoServer based product or service
-> 
+> experienced providers: work on geoserver when hired by customers but are not always active
+> * `contributor` the ability to contribute directly to project sustainability: GISP proposal, community module, signed code contribution agreement
+> * `documentation` contributions to user guide or similar
+> * `translation` helped out translation of application or user guide
+> * `outreach` public presentations of geoserver at foss4g and regional events, public writing such as blog posts etc...
+> * `training` give us a geoserver training page to link to 
+> * `services` give us a geoserver consulting or service page to link to
+> * `product` give us a product page that uses geoserver
+>
 > service provider:
 > * ask to be listed
 > * provide a text description and icon
-> * write description in third-person as it part of the GeoServer website
+> * Please write description of services offered in third-person (as it part of the GeoServer website)
 
 ### Backwards Compatibility
 
