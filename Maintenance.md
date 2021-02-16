@@ -2,19 +2,22 @@ This page is devoted to upcoming maintenance, version upgrades and cleanup activ
 
 Technical Debt:
 
-* [[Migrate to OSGeo Infrastructure]]
 * [[Consistent Event Notification]]
 
 Inspiration:
 * [[UI improvements]] - as discussed at [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016)
 
-## GeoServer 2.18
+## GeoServer 2.19
 
 * [[CITE Test Upgrade]] - fork cite engine now that it is in github and work on certification
 
+## GeoServer 2.18
+
+* [[Migrate to OSGeo Infrastructure]]
+
 ## GeoServer 2.15
 
-* Java 9 - will require replacement of service provider registry (as used in GeoTools)
+* Java 11 - will require replacement of service provider registry (as used in GeoTools)
   
   * See [[GSIP 171]] for activity
 
