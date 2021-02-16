@@ -40,7 +40,7 @@ From email:
 > 3. Making sure the installer is signed with OSGeo certificate
 > 4. Making sure the uninstaller is also signed
 > 
-> We have some recent experience making an installer for the GeoNetwork opensource project (see "third-party distributions" here). We would require the OSGeo certificate to complete the signing activities above.
+> We have some recent experience making an installer for the GeoNetwork opensource project (see "third-party distributions" [here](https://geonetwork-opensource.org/downloads.html)). We would require the OSGeo certificate to complete the signing activities above.
 > 
 > We would like to propose a contract with two milestones:
 > 
