@@ -66,22 +66,24 @@ A: Sander: It's actually the opposite: the [Java Service Launcher](http://roesch
 
 Q: Discussion on different service provider wrappers
 
-* [Java Service Launcher](http://roeschter.de/): public domain license
-* Tanuki: 32-bit free to use, 64-bit commercial
-* [yajsw.sourceforge.net](http://yajsw.sourceforge.net/)
+* [Java Service Launcher](http://roeschter.de/): Wrapper mentioned above, the license is "public domain license" (so not strictly open source).
+* Tanuki: 32-bit free to use, 64-bit commercial. Used previously by GeoServer.
+* [yajsw.sourceforge.net](http://yajsw.sourceforge.net/) - was not easy to setup and did not get to work
 * [commons-daemon](https://commons.apache.org/proper/commons-daemon/) used by Tomcat
+
+See [comparison chart](http://yajsw.sourceforge.net/#mozTocId284533)
 
 ## Voting
 
 Project Steering Committee:
 
-* Alessio Fabiani:
-* Andrea Aime:
-* Ian Turton:
+* Alessio Fabiani: +1
+* Andrea Aime: +1
+* Ian Turton: +1
 * Jody Garnett: +0
-* Jukka Rahkonen:
+* Jukka Rahkonen: +1
 * Kevin Smith:
-* Simone Giannecchini:
+* Simone Giannecchini: +1
 * Torben Barsballe:
 * Nuno Oliveira:
 
