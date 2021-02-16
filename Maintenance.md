@@ -27,4 +27,4 @@ Inspiration:
 * [[Spring 4 Upgrade]] - required for Java 8 compatibility
 * Upgrade to Java 8 - thanks Justin
 * [[Wicket migration code sprint]] - see [2016 code sprint](https://wiki.osgeo.org/wiki/GeoServer_Code_Sprint_2016) for details and sponsors
-* [Cleaning up File References](Cleaning up File References) - follow up to resource store api work
+* [Cleaning up File References](Cleaning-up-File-References) - follow up to resource store api work
