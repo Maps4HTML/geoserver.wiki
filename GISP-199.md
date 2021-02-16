@@ -79,8 +79,9 @@ This introduction, and the description of the *core-contributor*, *experienced-p
 > * `committer` active development: geoserver-devel, review of pull-requests, assigned jira tickets, development activities such bug-stomps and sprint participation
 > * `community` community participation: geoserver-user, review of jira, gis.stackexchange.com, foss4g presentations
 >
-> experienced providers: work on geoserver when hired by customers but are not always active
-> * `contributor` the ability to contribute directly to project sustainability: GISP proposal, community module, signed code contribution agreement
+> experienced providers: work on GeoServer when hired by customers but are not always active
+> * `development` feature development: examples GISP proposal, community module
+> * `coding` work on java code, bug fix, signed code contribution agreement
 > * `documentation` contributions to user guide or similar
 > * `translation` helped out translation of application or user guide
 > * `outreach` public presentations of geoserver at foss4g and regional events, public writing such as blog posts etc...
