@@ -60,6 +60,16 @@ No backwards compatibility issues are anticipated, we have been using Java 8 and
 
 ## Feedback
 
+Q: Jukka: Would the new installer still requite 32 bit java because of the wrapper?
+
+A: Sander: It's actually the opposite: the [Java Service Launcher](http://roeschter.de/) requires 64-bits Java. But if I recall correctly, the wrapper supports both, so in theory we can build 32 and 64-bits installers, if needed.
+
+Q: Discussion on different service provider wrappers
+
+* [Java Service Launcher](http://roeschter.de/): public domain license
+* Tanuki: 32-bit free to use, 64-bit commercial
+* [yajsw.sourceforge.net](http://yajsw.sourceforge.net/)
+* [commons-daemon](https://commons.apache.org/proper/commons-daemon/) used by Tomcat
 
 ## Voting
 
