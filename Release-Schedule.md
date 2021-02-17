@@ -6,7 +6,7 @@ Date        | GeoTools        | GeoServer        | GWC           | Responsible  
 ------------|-----------------|------------------|---------------|------------------------|-------|-------------
 2021-03-18  | 25.0            | 2.19.0           | 1.19.0        |                        | 8, 11 | stable release
 2021-03-01  | 25-RC           | 2.19-RC          | 1.19-RC       | Jody Garnett           | 8, 11 | release candidate
-2021-02-18  | 23.5            | 2.17.5           | 1.17.5        |                        | 8, 11 | maintenance release
+2021-02-18  | 23.5            | 2.17.5           | 1.17.5        | Gabriel and Jody       | 8, 11 | maintenance release
 2021-01-18  | 24.2            | 2.18.2           | 1.18.2        | Alessandro Parma       | 8, 11 | stable release
 
 
