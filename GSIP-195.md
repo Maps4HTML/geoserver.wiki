@@ -34,7 +34,7 @@ The WPS-Download is going to satisfy all the requirements for graduation, so we 
 Actions needed for graduation:
 
 * Moving the module from community to extension in the build system.
-* Cleaning up eventual QA failures _(Still in progress)_
+* Cleaning up eventual QA failures.
 * Updating the website template to make the extension available.
 * Updating the pom.xml contact information.
 * Updating documentation location, remove warnings related to community status.
@@ -89,3 +89,4 @@ Project Steering Committee:
 ## Links
 
 * [GEOS-9887](https://osgeo-org.atlassian.net/browse/GEOS-9887)
+* [Pull Request](https://github.com/geoserver/geoserver/pull/4748)
