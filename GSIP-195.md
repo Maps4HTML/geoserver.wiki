@@ -15,7 +15,7 @@ This proposal is for GeoServer 2.19.0
 ### State
 
 * [x] Under Discussion
-* [ ] In Progress
+* [x] In Progress
 * [ ] Completed
 * [ ] Rejected
 * [ ] Deferred
@@ -79,7 +79,7 @@ Project Steering Committee:
 * Alessio Fabiani: +1
 * Andrea Aime: +1
 * Ian Turton: +1
-* Jody Garnett: 
+* Jody Garnett: +1
 * Jukka Rahkonen: 
 * Kevin Smith: 
 * Simone Giannecchini: +1
