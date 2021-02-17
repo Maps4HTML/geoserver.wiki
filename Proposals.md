@@ -5,6 +5,7 @@ Design and Discussion
 
 The following proposals are currently being set up and/or voted on.
 
+* [GSIP 200 - Promote MapML to extension status](GSIP-200)
 * [GSIP 199 - Update commercial support categories](GISP-199)
 * [GSIP 197 - Promote WPS-JDBC to extension status](GSIP-197)
 * [GSIP 189 - Control remote HTTP requests send by GeoTools \ GeoServer](GSIP-189)
